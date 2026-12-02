@@ -1,4 +1,4 @@
-Meta.DisplayName=Dune Awakening
+Meta.DisplayName=Dune Awakening [bot]
 Meta.Description=Dune Awakening Dedicated Server
 Meta.OS=Linux
 Meta.AarchSupport=Unknown
@@ -25,7 +25,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=20
 Meta.ReleaseNotes=RabbitMQ brokers now get 180 seconds to start (was 60), configurable with the new 'RabbitMQ startup timeout' setting. Fixes starts failing on slower hosts such as Docker on Windows.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=8d7e92b1-1f4a-4a26-9c7e-fdc3a04b1ce0
+Meta.AppConfigId=21212a1c-e772-4e96-b3be-121e486c70c8
 Meta.OriginalSource=CubeCoders-AMPTemplates-main
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
