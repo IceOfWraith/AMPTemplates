@@ -518,7 +518,7 @@
         "Keywords": "rabbitmq,mq,timeout,startup,broker,slow",
         "FieldName": "MqStartTimeout",
         "InputType": "number",
-        "MinValue": "30",
+        "MinValue": "1",
         "MaxValue": "1800",
         "IsFlagArgument": false,
         "ParamFieldName": "MqStartTimeout",
