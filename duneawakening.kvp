@@ -1,4 +1,4 @@
-Meta.DisplayName=Dune Awakening
+Meta.DisplayName=Dune Awakening [bot]
 Meta.Description=Dune Awakening Dedicated Server
 Meta.OS=Linux
 Meta.AarchSupport=Unknown
@@ -25,7 +25,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=20
 Meta.ReleaseNotes=Blood and Ice: Polar Sink (PolarCap_1), The Facility and the Halloween Shipwreck now get world partitions and server sets. Funcom adds these maps through its update_maps.sh migration rather than world-template.yaml, so they were dropped on every start and travel to them hung. The migration is now applied to world-template.yaml on each start, keeping any partition ids already in the database.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=8d7e92b1-1f4a-4a26-9c7e-fdc3a04b1ce0
+Meta.AppConfigId=7b25fb2e-5cf0-460e-8776-791d2c8c1c88
 Meta.OriginalSource=CubeCoders-AMPTemplates-main
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
