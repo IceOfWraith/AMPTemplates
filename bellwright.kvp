@@ -1,4 +1,4 @@
-Meta.DisplayName=Bellwright [bot]
+Meta.DisplayName=Bellwright
 Meta.Description=Bellwright Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=995e8ea0-9760-4e6b-add2-d7af291a5b9a
+Meta.AppConfigId=673317cd-87bb-4e3a-a857-f8e77ae29991
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Bellwright
@@ -36,10 +36,10 @@ App.ExecutableLinux=/usr/bin/wine
 App.WorkingDir=4664430
 App.LinuxCommandLineArgs="./Bellwright/Binaries/Win64/BellwrightServer-Win64-Shipping.exe"
 App.WindowsCommandLineArgs=
-App.CommandLineArgs={{$PlatformArgs}} Karvenia_08?listen?MaxPlayers={{$MaxUsers}} -log -stdout -FullStdOutLogOutput -Port={{$GamePort}} -QueryPort={{$QueryPort}} -PingPort={{$PingPort}} -ServerName="{{ServerName}}" -ServerPassword="{{ServerPassword}}" -SaveFile="{{SaveFile}}" {{$FormattedArgs}} {{CustomArgs}}
+App.CommandLineArgs={{$PlatformArgs}} Karvenia_08?listen?MaxSessionPlayers={{$MaxUsers}} -log -stdout -FullStdOutLogOutput -unattended -SteamServer=1 -SteamGSGameDir=Bellwright -SteamGSProductName=Bellwright -SteamGSGameDesc=Bellwright -Port={{$GamePort}} -QueryPort={{$QueryPort}} -PingPort={{$PingPort}} -ServerName="{{ServerName}}" -SaveFile="{{SaveFile}}" {{$FormattedArgs}} {{CustomArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
-App.EnvironmentVariables={"SteamAppId":"1812450","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all"}
+App.EnvironmentVariables={"SteamAppId":"1812450","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all","MIST_SERVER_PASSWORD":"{{ServerPassword}}"}
 App.CommandLineParameterFormat=-{0}={1}
 App.CommandLineParameterDelimiter= 
 App.ExitMethod=OS_CLOSE
@@ -59,7 +59,7 @@ App.AdminPortRef=0
 App.PrimaryApplicationPortRef=GamePort
 App.UniversalSleepApplicationUDPPortRef=0
 App.UniversalSleepSteamQueryPortRef=0
-App.MaxUsers=20
+App.MaxUsers=10
 App.UseRandomAdminPassword=False
 App.PersistRandomPassword=False
 App.RemoteAdminPassword=
@@ -88,8 +88,8 @@ App.MonitorDirectChildOnly=False
 App.SupportsUniversalSleep=False
 App.WakeupMode=Any
 App.ApplicationReadyMode=RegexMatch
-Console.FilterMatchRegex=-ServerPassword="[^"]*"
-Console.FilterMatchReplacement=-ServerPassword="********"
+Console.FilterMatchRegex=
+Console.FilterMatchReplacement=
 Console.ThrowawayMessageRegex=^(WARNING|ERROR): Shader.+$
 Console.AppReadyRegex=^\[[\d.]+-[\d.:]+\]\[[\d ]+\]LogInit: Display: Engine is initialized\. Leaving FEngineLoop::Init\(\)$
 Console.UserJoinRegex=
