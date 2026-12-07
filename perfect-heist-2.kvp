@@ -1,4 +1,4 @@
-Meta.DisplayName=Perfect Heist 2
+Meta.DisplayName=Perfect Heist 2 [bot]
 Meta.Description=Perfect Heist 2 Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=8f3c2a6e-5b1d-4e7a-9c40-2d6b8e1f7a35
+Meta.AppConfigId=7b7b7b55-3106-4b8c-acad-555f521fa522
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Perfect Heist 2
