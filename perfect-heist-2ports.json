@@ -2,11 +2,9 @@
     {
         "Protocol": "UDP",
         "Port": 7777,
-        "Range": 2,
-        "MinListening": 1,
         "Ref": "GamePort",
-        "Name": "Game Ports",
-        "Description": "Game traffic. The server uses the first port and the next one (game port + 1) for its raw UDP socket"
+        "Name": "Game Port",
+        "Description": "Port for game traffic. The server also uses the next port up (game port + 1), so forward both and leave that one free"
     },
     {
         "Protocol": "UDP",
