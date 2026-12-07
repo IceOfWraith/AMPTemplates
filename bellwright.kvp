@@ -1,4 +1,4 @@
-Meta.DisplayName=Bellwright
+Meta.DisplayName=Bellwright [bot]
 Meta.Description=Bellwright Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=673317cd-87bb-4e3a-a857-f8e77ae29991
+Meta.AppConfigId=995e8ea0-9760-4e6b-add2-d7af291a5b9a
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Bellwright
