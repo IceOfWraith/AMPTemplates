@@ -1,4 +1,4 @@
-Meta.DisplayName=Bellwright [bot]
+Meta.DisplayName=Bellwright
 Meta.Description=Bellwright Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=07e6e40b-f147-46d4-9bb3-1baf24debedb
+Meta.AppConfigId=673317cd-87bb-4e3a-a857-f8e77ae29991
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Bellwright
@@ -42,8 +42,8 @@ App.AppSettings={}
 App.EnvironmentVariables={"SteamAppId":"1812450","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all","MIST_SERVER_PASSWORD":"{{ServerPassword}}"}
 App.CommandLineParameterFormat=-{0}={1}
 App.CommandLineParameterDelimiter= 
-App.ExitMethod=OS_CLOSE
-App.ExitTimeout=60
+App.ExitMethod=Kill
+App.ExitTimeout=30
 App.ExitString=
 App.ExitFile=app_exit.lck
 App.HasWriteableConsole=False
