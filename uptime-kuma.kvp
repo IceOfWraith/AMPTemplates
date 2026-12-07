@@ -1,4 +1,4 @@
-Meta.DisplayName=Uptime Kuma 1
+Meta.DisplayName=Uptime Kuma 1 [bot]
 Meta.Description=Uptime Kuma v1 Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=2
 Meta.ReleaseNotes=
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=73250188-786e-4547-9a1b-bcf5032fdd0d
+Meta.AppConfigId=c7761603-e87b-433e-a6df-51b4a9cde59c
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
 App.DisplayName=Uptime Kuma
