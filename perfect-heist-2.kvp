@@ -1,4 +1,4 @@
-Meta.DisplayName=Perfect Heist 2 [bot]
+Meta.DisplayName=Perfect Heist 2
 Meta.Description=Perfect Heist 2 Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=89874156-964c-448d-8539-0ba03a7f4a0c
+Meta.AppConfigId=8f3c2a6e-5b1d-4e7a-9c40-2d6b8e1f7a35
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Perfect Heist 2
@@ -36,7 +36,7 @@ App.ExecutableLinux=1964150/PerfectHeist2/Binaries/Linux/PerfectHeist2Server
 App.WorkingDir=1964150
 App.LinuxCommandLineArgs=
 App.WindowsCommandLineArgs=
-App.CommandLineArgs=PerfectHeist2 {{Map}} -Port={{$GamePort}} -QueryPort={{$QueryPort}} -MULTIHOME={{$ApplicationIPBinding}} -ini:Engine:[SystemSettings]:net.DisableIPv6=1 {{$FormattedArgs}} -stdout
+App.CommandLineArgs=PerfectHeist2 {{Map}} -Port={{$GamePort}} -QueryPort={{$QueryPort}} -MULTIHOME={{$ApplicationIPBinding}} {{$FormattedArgs}} -stdout
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"LD_LIBRARY_PATH":"{{$FullBaseDir}}linux64:%LD_LIBRARY_PATH%","SteamAppId":"1521580"}
