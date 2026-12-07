@@ -1,4 +1,4 @@
-Meta.DisplayName=Uptime Kuma 2
+Meta.DisplayName=Uptime Kuma 2 [bot]
 Meta.Description=Uptime Kuma v2 Server. Git must be installed on Windows hosts.
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=Iframe protection is now on by default. Install and update stages now stop with an error when a step fails.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=9e06935c-616e-4b07-a209-3e38fee9dcab
+Meta.AppConfigId=cfd24ab0-6f1c-4cdd-903e-9256e65aae0b
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
 App.DisplayName=Uptime Kuma 2
