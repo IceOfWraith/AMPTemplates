@@ -28,8 +28,8 @@
         "UpdateStageName": "Steamworks Library Copy 1",
         "UpdateSourcePlatform": "Windows",
         "UpdateSource": "CopyFilePath",
-        "UpdateSourceData": "{{$FullBaseDir}}steamworks/steamclient64.dll",
-        "UpdateSourceArgs": "{{$FullBaseDir}}server/runtime/Game2/steamclient64.dll",
+        "UpdateSourceData": "{{$FullBaseDir}}server/runtime/Game2/steamclient64.dll",
+        "UpdateSourceArgs": "{{$FullBaseDir}}steamworks/steamclient64.dll",
         "OverwriteExistingFiles": true,
         "SkipOnFailure": false
     },
@@ -37,8 +37,8 @@
         "UpdateStageName": "Steamworks Library Copy 2",
         "UpdateSourcePlatform": "Windows",
         "UpdateSource": "CopyFilePath",
-        "UpdateSourceData": "{{$FullBaseDir}}steamworks/tier0_s64.dll",
-        "UpdateSourceArgs": "{{$FullBaseDir}}server/runtime/Game2/tier0_s64.dll",
+        "UpdateSourceData": "{{$FullBaseDir}}server/runtime/Game2/tier0_s64.dll",
+        "UpdateSourceArgs": "{{$FullBaseDir}}steamworks/tier0_s64.dll",
         "OverwriteExistingFiles": true,
         "SkipOnFailure": false
     },
@@ -46,8 +46,8 @@
         "UpdateStageName": "Steamworks Library Copy 3",
         "UpdateSourcePlatform": "Windows",
         "UpdateSource": "CopyFilePath",
-        "UpdateSourceData": "{{$FullBaseDir}}steamworks/vstdlib_s64.dll",
-        "UpdateSourceArgs": "{{$FullBaseDir}}server/runtime/Game2/vstdlib_s64.dll",
+        "UpdateSourceData": "{{$FullBaseDir}}server/runtime/Game2/vstdlib_s64.dll",
+        "UpdateSourceArgs": "{{$FullBaseDir}}steamworks/vstdlib_s64.dll",
         "OverwriteExistingFiles": true,
         "SkipOnFailure": false
     },
