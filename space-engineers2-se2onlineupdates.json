@@ -16,6 +16,42 @@
         "SkipOnFailure": false
     },
     {
+        "UpdateStageName": "Steamworks Redistributable Download",
+        "UpdateSourcePlatform": "Windows",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "1007",
+        "UpdateSourceTarget": "steamworks",
+        "ForceDownloadPlatform": "Windows",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Steamworks Library Copy 1",
+        "UpdateSourcePlatform": "Windows",
+        "UpdateSource": "CopyFilePath",
+        "UpdateSourceData": "{{$FullBaseDir}}steamworks/steamclient64.dll",
+        "UpdateSourceArgs": "{{$FullBaseDir}}server/runtime/Game2/steamclient64.dll",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Steamworks Library Copy 2",
+        "UpdateSourcePlatform": "Windows",
+        "UpdateSource": "CopyFilePath",
+        "UpdateSourceData": "{{$FullBaseDir}}steamworks/tier0_s64.dll",
+        "UpdateSourceArgs": "{{$FullBaseDir}}server/runtime/Game2/tier0_s64.dll",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Steamworks Library Copy 3",
+        "UpdateSourcePlatform": "Windows",
+        "UpdateSource": "CopyFilePath",
+        "UpdateSourceData": "{{$FullBaseDir}}steamworks/vstdlib_s64.dll",
+        "UpdateSourceArgs": "{{$FullBaseDir}}server/runtime/Game2/vstdlib_s64.dll",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
         "UpdateStageName": "Runner Config Creation",
         "UpdateSourcePlatform": "Windows",
         "UpdateSource": "CreateFile",
