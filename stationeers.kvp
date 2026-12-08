@@ -1,4 +1,4 @@
-Meta.DisplayName=Stationeers
+Meta.DisplayName=Stationeers [bot]
 Meta.Description=Stationeers Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=9
 Meta.ReleaseNotes=Added Max Autosaves setting
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=e8a7327f-2b8d-4af7-8b98-38026fb60885
+Meta.AppConfigId=41bfd382-0251-4d11-b1d2-95ef4e758c07
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
 App.DisplayName=Stationeers
