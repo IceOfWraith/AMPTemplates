@@ -1,4 +1,4 @@
-Meta.DisplayName=Eco
+Meta.DisplayName=Eco [bot]
 Meta.Description=Eco Dedicated Server
 Meta.OS=Windows, Linux
 Meta.Arch=x86_64
@@ -14,7 +14,7 @@ Meta.SpecificDockerImage=cubecoders/ampbase:debian
 Meta.ContainerPolicy=Supported
 Meta.Prerequisites=[]
 Meta.ConfigReleaseState=NotSpecified
-Meta.AppConfigId=45876689-7f1f-4144-8c18-3ef93db2076f
+Meta.AppConfigId=aa9b5d58-c1f9-4974-8560-393b4cd99f71
 Meta.ConfigVersion=2
 App.DisplayName=Eco
 App.RootDir=./eco/
