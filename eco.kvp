@@ -1,4 +1,4 @@
-Meta.DisplayName=Eco
+Meta.DisplayName=Eco [bot]
 Meta.Description=Eco Dedicated Server
 Meta.OS=Windows, Linux
 Meta.Arch=x86_64
@@ -14,7 +14,7 @@ Meta.SpecificDockerImage=cubecoders/ampbase:debian
 Meta.ContainerPolicy=Supported
 Meta.Prerequisites=[]
 Meta.ConfigReleaseState=NotSpecified
-Meta.AppConfigId=45876689-7f1f-4144-8c18-3ef93db2076f
+Meta.AppConfigId=6d6931bb-fe3d-4c18-9549-220dccc824f6
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=Update ready detection to match German startup messages in version 14.3
 App.DisplayName=Eco
