@@ -1,4 +1,4 @@
-Meta.DisplayName=Assetto Corsa EVO
+Meta.DisplayName=Assetto Corsa EVO [bot]
 Meta.Description=Assetto Corsa EVO Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=eb656e59-2e8f-44ed-9857-677eda663c7d
+Meta.AppConfigId=394877cd-b028-4922-be8c-97c45f7df004
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Assetto Corsa EVO
