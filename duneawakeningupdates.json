@@ -1,0 +1,226 @@
+[
+    {
+        "UpdateStageName": "Create scripts directory",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"mkdir -p '{{$FullRootDir}}scripts/templates' && rm -f '{{$FullRootDir}}scripts.tar.gz' '{{$FullRootDir}}scripts.tar.gz.b64'\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/console.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-console.sh",
+        "UpdateSourceArgs": "console.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/dune-commands.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-dune-commands.sh",
+        "UpdateSourceArgs": "dune-commands.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/ini-merge.py",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-ini-merge.py",
+        "UpdateSourceArgs": "ini-merge.py",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/install.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-install.sh",
+        "UpdateSourceArgs": "install.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/lib.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-lib.sh",
+        "UpdateSourceArgs": "lib.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/migrate-db.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-migrate-db.sh",
+        "UpdateSourceArgs": "migrate-db.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/mock-k8s-go",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://raw.githubusercontent.com/CubeCoders/AMPTemplates/4269aa451bd8970c6b5fa3ea1ba19dc5ef1cbec2/duneawakening-mock-k8s-go",
+        "UpdateSourceArgs": "mock-k8s-go",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/prestart.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-prestart.sh",
+        "UpdateSourceArgs": "prestart.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/start-director.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-start-director.sh",
+        "UpdateSourceArgs": "start-director.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/start-gateway.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-start-gateway.sh",
+        "UpdateSourceArgs": "start-gateway.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/start-mock-k8s.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-start-mock-k8s.sh",
+        "UpdateSourceArgs": "start-mock-k8s.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/start-mq-admin.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-start-mq-admin.sh",
+        "UpdateSourceArgs": "start-mq-admin.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/start-mq-game.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-start-mq-game.sh",
+        "UpdateSourceArgs": "start-mq-game.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/start-pg.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-start-pg.sh",
+        "UpdateSourceArgs": "start-pg.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/start-text-router.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-start-text-router.sh",
+        "UpdateSourceArgs": "start-text-router.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/start-ue5.sh",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-start-ue5.sh",
+        "UpdateSourceArgs": "start-ue5.sh",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/templates/director.ini",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-templates-director.ini",
+        "UpdateSourceArgs": "director.ini",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts/templates",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Download scripts/world-template-maps.py",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/duneawakening-world-template-maps.py",
+        "UpdateSourceArgs": "world-template-maps.py",
+        "UpdateSourceTarget": "{{$FullRootDir}}scripts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Make scripts executable",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"cd '{{$FullRootDir}}scripts' && chmod +x *.sh *.py mock-k8s-go\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Download (Production)",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "4754530",
+        "UpdateSourceTarget": "{{$FullBaseDir}}",
+        "UpdateSourceConditionSetting": "ReleaseVersion",
+        "UpdateSourceConditionValue": "4754530",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Download (Public Test / PTC)",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "3104830",
+        "UpdateSourceTarget": "{{$FullBaseDir}}",
+        "UpdateSourceConditionSetting": "ReleaseVersion",
+        "UpdateSourceConditionValue": "3104830",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Extract + patchelf Funcom binaries",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"ln -snf '{{$FullBaseDir}}' '{{$FullRootDir}}depot' && '{{$FullRootDir}}scripts/install.sh' '{{$FullRootDir}}'\"",
+        "SkipOnFailure": false
+    }
+]
