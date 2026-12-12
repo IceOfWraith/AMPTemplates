@@ -1,4 +1,4 @@
-Meta.DisplayName=ARK: Survival Ascended (Minimal)
+Meta.DisplayName=ARK: Survival Ascended (Minimal) [bot]
 Meta.Description=ARK: Survival Ascended Dedicated Server with Server API option and minimal settings (for Beacon use)
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=13
 Meta.ReleaseNotes=Added the Dragontopia map.
 Meta.BreakingReleaseNotes=Linux now uses Wine instead of Proton GE. Existing container instances: change the image to cubecoders/ampbase:wine-stable. Native hosts: install Wine. Until then the old Proton GE install keeps working but is no longer updated. Proton saves are copied into the Wine prefix; .proton/compatdata is kept.
-Meta.AppConfigId=03e2b339-49b5-428f-9cfb-6161684e6653
+Meta.AppConfigId=d1658b4d-3e34-4716-ba25-a8830bc2bab2
 Meta.AppIsMultiIPAware=False
 App.DisplayName=ARK: Survival Ascended
 App.RootDir=./arksa/
