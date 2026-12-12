@@ -1,4 +1,4 @@
-Meta.DisplayName=ARK: Survival Ascended
+Meta.DisplayName=ARK: Survival Ascended [bot]
 Meta.Description=ARK: Survival Ascended Dedicated Server with Server API option
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=18
 Meta.ReleaseNotes=Added the Dragontopia map.
 Meta.BreakingReleaseNotes=Linux now uses Wine instead of Proton GE. Existing container instances: change the image to cubecoders/ampbase:wine-stable. Native hosts: install Wine. Until then the old Proton GE install keeps working but is no longer updated. Proton saves are copied into the Wine prefix; .proton/compatdata is kept.
-Meta.AppConfigId=218120ac-08ee-466e-9f60-5ba605436e11
+Meta.AppConfigId=8f0e2d7a-9dc2-4150-8b49-6e4e96adf121
 Meta.AppIsMultiIPAware=False
 App.DisplayName=ARK: Survival Ascended
 App.RootDir=./ark-sa/
