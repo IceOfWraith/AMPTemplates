@@ -1,4 +1,4 @@
-Meta.DisplayName=Enshrouded
+Meta.DisplayName=Enshrouded [bot]
 Meta.Description=Enshrouded Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -25,7 +25,7 @@ Meta.ConfigVersion=14
 Meta.ReleaseNotes=Adds a Linux Runtime setting (Updates > Runtime Configuration) to run the server on Proton GE instead of Wine, plus a Proton GE Release Version setting. Wine stays the default. The new runtime is installed on the next update.
 Meta.BreakingReleaseNotes=Linux now uses Wine instead of Proton GE. Existing container instances: change the image to cubecoders/ampbase:wine-stable. Native hosts: install Wine. Until then the old Proton GE install keeps working but is no longer updated. Proton saves are copied into the Wine prefix; .proton/compatdata is kept.
 Meta.ImportableExtensions=[]
-Meta.AppConfigId=473ef3af-bc0b-4555-a42b-9f6393ffd29f
+Meta.AppConfigId=c488ba06-1d38-4460-81fc-58a71de97d2e
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Enshrouded
 App.RootDir=./enshrouded/
