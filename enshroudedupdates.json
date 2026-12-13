@@ -12,7 +12,7 @@
         "UpdateStageName": "Enshrouded_server.json Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/enshroudedserver.json",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/4ef79dcef908f7c76d50ac6957ce15b8a78ec665/enshroudedserver.json",
         "UpdateSourceArgs": "enshrouded_server.json",
         "UpdateSourceTarget": "{{$FullBaseDir}}",
         "OverwriteExistingFiles": false,
