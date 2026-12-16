@@ -1,4 +1,4 @@
-Meta.DisplayName=Project Zomboid
+Meta.DisplayName=Project Zomboid [bot]
 Meta.Description=Project Zomboid Dedicated Server
 Meta.OS=Windows, Linux
 Meta.Arch=x86_64
@@ -20,7 +20,7 @@ Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
 Meta.ConfigVersion=10
 Meta.ReleaseNotes=The Linux Steam client libraries now come from the Steamworks SDK Redist (app 1007) instead of SteamCMD's own folder, so updates also work on ARM64 hosts, where AMP uses the native ARM64 SteamCMD.
-Meta.AppConfigId=c2b4163c-cf2a-4d67-b6bb-5fee166b4d33
+Meta.AppConfigId=89e14f52-e43f-4278-95d2-0bb53ec70709
 App.DisplayName=Project Zomboid
 App.RootDir=./project-zomboid/
 App.BaseDirectory=./project-zomboid/380870/

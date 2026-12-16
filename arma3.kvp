@@ -1,4 +1,4 @@
-Meta.DisplayName=Arma 3
+Meta.DisplayName=Arma 3 [bot]
 Meta.Description=Arma 3 Dedicated Server
 Meta.OS=Windows, Linux
 Meta.Arch=x86_64
@@ -21,7 +21,7 @@ Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
 Meta.ConfigVersion=15
 Meta.ReleaseNotes=The Linux Steam client library now comes from the Steamworks SDK Redist (app 1007) instead of SteamCMD's own folder, so the server and headless clients also start on ARM64 hosts, where AMP uses the native ARM64 SteamCMD.
-Meta.AppConfigId=22f6f6c7-57c1-41aa-82c1-30875df9ff09
+Meta.AppConfigId=2952a195-b9b0-4880-a919-5815a1811f17
 Meta.AppIsMultiIPAware=True
 App.DisplayName=Arma 3
 App.RootDir=./arma3/
