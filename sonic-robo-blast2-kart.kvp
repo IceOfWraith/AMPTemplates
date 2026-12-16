@@ -1,4 +1,4 @@
-Meta.DisplayName=Sonic Robo Blast 2 Kart
+Meta.DisplayName=Sonic Robo Blast 2 Kart [bot]
 Meta.Description=Sonic Robo Blast 2 Kart Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=6981fadf-daa1-4146-b1e8-2b227a2be947
+Meta.AppConfigId=2993a95a-447b-41e3-8df4-0ce367f2d043
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Sonic Robo Blast 2 Kart

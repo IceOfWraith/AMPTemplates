@@ -42,7 +42,7 @@
         "UpdateStageName": "Config File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/sonic-robo-blast2-kartkartserv.cfg",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/c1299a54dda80bd14c885f756f3cbc4cd0955ac3/sonic-robo-blast2-kartkartserv.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}",
         "UpdateSourceArgs": "kartserv.cfg",
         "OverwriteExistingFiles": false
