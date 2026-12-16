@@ -1,4 +1,4 @@
-Meta.DisplayName=Wolfenstein: Enemy Territory
+Meta.DisplayName=Wolfenstein: Enemy Territory [bot]
 Meta.Description=Wolfenstein: Enemy Territory Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=0d5c6d2d-655e-46f3-8ef3-68d932ca1864
+Meta.AppConfigId=77e3da58-4e91-43f8-9997-502af710ec60
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Wolfenstein: Enemy Territory
 App.RootDir=./wolfenstein-et/
