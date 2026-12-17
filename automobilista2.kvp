@@ -1,4 +1,4 @@
-Meta.DisplayName=Automobilista 2
+Meta.DisplayName=Automobilista 2 [bot]
 Meta.Description=Automobilista 2 Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release. Windows runs the server natively; Linux runs the Windows server under Wine.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=5df795ee-c5ef-4870-92ab-f5381f18e275
+Meta.AppConfigId=db06c4fc-e07f-4a06-bbbd-5bb1c5d519d1
 Meta.ImportableExtensions=[]
 App.DisplayName=Automobilista 2
 App.RootDir=./automobilista2/
