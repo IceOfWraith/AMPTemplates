@@ -1,17 +1,36 @@
 [
     {
-        "UpdateStageName": "SteamCMD Download",
+        "UpdateStageName": "SteamCMD Server Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "SteamCMD",
         "UpdateSourceData": "34120",
         "UpdateSourceArgs": "10680",
-        "ForceDownloadPlatform": "Windows"
+        "ForceDownloadPlatform": "Windows",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Steamworks Redist Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "1007",
+        "UpdateSourceTarget": "34120",
+        "UpdateSourceArgs": "10680",
+        "ForceDownloadPlatform": "Windows",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Replace Bundled Steam Client Library",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"cp -f \\\"{{$FullBaseDir}}steamclient.dll\\\" \\\"{{$FullBaseDir}}Steamclient.dll\\\"\"",
+        "SkipOnFailure": false
     },
     {
         "UpdateStageName": "Default.cfg Template File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/e02832697442c75ee351a82252bc9bad6e190ef2/aliens-vs-predatordefault.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/aliens-vs-predatordefault.cfg",
         "UpdateSourceArgs": "AMP_default.cfg",
         "UpdateSourceTarget": "{{$FullRootDir}}",
         "OverwriteExistingFiles": true,
