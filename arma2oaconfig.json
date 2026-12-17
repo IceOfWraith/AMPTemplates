@@ -871,10 +871,27 @@
         }
     },
     {
+        "DisplayName": "Arma 2 Game Data",
+        "Category": "SteamCMD and Updates",
+        "Subcategory": "Steam Downloads:download",
+        "Description": "Sets which Steam app provides the Arma 2 game data that Combined Operations missions and mods need (installed alongside Operation Arrowhead). Pick the one your Steam account owns: 'Arma 2' for the standalone game, or 'Arma 2 (Combined Operations bundle)' if it came with Arma 2: Operation Arrowhead. NOTE: Update the server after changing this",
+        "Keywords": "arma 2,game,data,combined,operations,co",
+        "FieldName": "A2DataApp",
+        "InputType": "enum",
+        "ParamFieldName": "A2DataApp",
+        "IncludeInCommandLine": false,
+        "DefaultValue": "33900",
+        "EnumValues": {
+            "33900": "Arma 2 (default)",
+            "33910": "Arma 2 (Combined Operations bundle)",
+            "none": "None (Operation Arrowhead content only)"
+        }
+    },
+    {
         "DisplayName": "Game Data Branch",
         "Category": "SteamCMD and Updates",
         "Subcategory": "Steam Downloads:download",
-        "Description": "Sets the Arma 2 and Arma 2: Operation Arrowhead game data branch to install. NOTE: Update the server after switching branches",
+        "Description": "Sets the Arma 2 and Arma 2: Operation Arrowhead game data branch to install. The standalone Arma 2 app has no Beta branch. NOTE: Update the server after switching branches",
         "Keywords": "game,client,branch,depot",
         "FieldName": "GameBranch",
         "InputType": "enum",
