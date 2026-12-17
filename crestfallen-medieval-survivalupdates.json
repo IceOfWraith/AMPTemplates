@@ -41,7 +41,7 @@
         "UpdateStageName": "Game.ini Config Download",
         "UpdateSourcePlatform": "Windows",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/crestfallen-medieval-survivalgame.ini",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/c8156e9c2aef49797b6596dba4abc1144ca645ad/crestfallen-medieval-survivalgame.ini",
         "UpdateSourceArgs": "Game.ini",
         "UpdateSourceTarget": "{{$FullBaseDir}}cfv4/Saved/Config/WindowsServer",
         "OverwriteExistingFiles": false
@@ -50,7 +50,7 @@
         "UpdateStageName": "Game.ini Config Download",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/crestfallen-medieval-survivalgame.ini",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/c8156e9c2aef49797b6596dba4abc1144ca645ad/crestfallen-medieval-survivalgame.ini",
         "UpdateSourceArgs": "Game.ini",
         "UpdateSourceTarget": "{{$FullBaseDir}}cfv4/Saved/Config/LinuxServer",
         "OverwriteExistingFiles": false
