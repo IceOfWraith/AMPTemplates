@@ -5,6 +5,6 @@
         "Importable": true,
         "ConfigType": "kvp",
         "ConfigFormat": "{0} = {1}",
-        "ConfigFormatRegex": "^(?<key>.+?)\\s*=\\s*(?<value>.*?)(?:\\s*#.*?)$"
+        "ConfigFormatRegex": "^(?<key>[A-Za-z0-9_]+)\\s*=\\s*(?<value>[^#]*?)\\s*(?:#.*)?$"
     }
 ]
