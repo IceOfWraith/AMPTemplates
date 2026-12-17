@@ -1,4 +1,4 @@
-Meta.DisplayName=Dune Awakening
+Meta.DisplayName=Dune Awakening [bot]
 Meta.Description=Dune Awakening Dedicated Server
 Meta.OS=Linux
 Meta.AarchSupport=Unknown
@@ -25,7 +25,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=25
 Meta.ReleaseNotes=Fixes Stop leaving Postgres running when one of the maps it stops (such as the Deep Desert) has no PID file. Shutdown now runs through the save window and stops Postgres cleanly.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=8d7e92b1-1f4a-4a26-9c7e-fdc3a04b1ce0
+Meta.AppConfigId=09707cb9-e0f0-4ade-b8bd-600c9a0ade0f
 Meta.OriginalSource=CubeCoders-AMPTemplates-main
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
