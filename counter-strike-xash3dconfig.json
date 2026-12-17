@@ -774,21 +774,6 @@
         }
     },
     {
-        "DisplayName": "Enable Auto Crosshair",
-        "Category": "Counter-Strike:stadia_controller",
-        "Subcategory": "Gameplay:joystick:2",
-        "Description": "If set, the red crosshair will be enabled. Requires Auto Aim to be enabled",
-        "Keywords": "auto,crosshair,mp_autocrosshair",
-        "FieldName": "mp_autocrosshair",
-        "InputType": "checkbox",
-        "ParamFieldName": "mp_autocrosshair",
-        "DefaultValue": "0",
-        "EnumValues": {
-            "False": "0",
-            "True": "1"
-        }
-    },
-    {
         "DisplayName": "Allow Players To Pause Server",
         "Category": "Counter-Strike:stadia_controller",
         "Subcategory": "Gameplay:joystick:2",
