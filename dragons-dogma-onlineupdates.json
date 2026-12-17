@@ -42,7 +42,7 @@
         "UpdateStageName": "Channel List Template Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dragons-dogma-onlinegameserverlist.csv",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/583a3aab6f73262262a675740bf4278b5cea23ff/dragons-dogma-onlinegameserverlist.csv",
         "UpdateSourceTarget": "{{$FullRootDir}}",
         "UpdateSourceArgs": "AMP_GameServerList.csv",
         "OverwriteExistingFiles": true,
