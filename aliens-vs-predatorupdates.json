@@ -30,7 +30,7 @@
         "UpdateStageName": "Default.cfg Template File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/aliens-vs-predatordefault.cfg",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/3af482a25b7375aa6e2ff1fcc1ee8f7180134f1e/aliens-vs-predatordefault.cfg",
         "UpdateSourceArgs": "AMP_default.cfg",
         "UpdateSourceTarget": "{{$FullRootDir}}",
         "OverwriteExistingFiles": true,
