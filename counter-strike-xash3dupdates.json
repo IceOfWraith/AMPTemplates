@@ -47,14 +47,14 @@
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "Executable",
         "UpdateSourceData": "/bin/bash",
-        "UpdateSourceArgs": "-c \"cd '{{$FullRootDir}}' && \cp -rf ./xashds-linux-i386/. '{{$FullBaseDir}}' && rm -rf ./xashds-linux-i386 && chmod +x '{{$FullBaseDir}}xash'\"",
+        "UpdateSourceArgs": "-c \"cd '{{$FullRootDir}}' && cp -rf ./xashds-linux-i386/. '{{$FullBaseDir}}' && rm -rf ./xashds-linux-i386 && chmod +x '{{$FullBaseDir}}xash'\"",
         "SkipOnFailure": false
     },
     {
         "UpdateStageName": "Server.cfg Template File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/05f5f24ab4ff64db08c18144f287395bfecee7b5/counter-strike-xash3dserver.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/counter-strike-xash3dserver.cfg",
         "UpdateSourceArgs": "AMP_server.cfg",
         "UpdateSourceTarget": "{{$FullRootDir}}",
         "OverwriteExistingFiles": true,
