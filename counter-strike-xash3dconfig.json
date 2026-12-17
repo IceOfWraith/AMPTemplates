@@ -41,12 +41,12 @@
         "DisplayName": "Public Server",
         "Category": "Counter-Strike:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "If set, the server announces itself to the Xash3D master servers so it is listed in the in-game server browser",
+        "Description": "If set, the server sends heartbeats to the legacy Xash3D master servers. These are deprecated: to be listed in the new public server list, the server must be added to https://github.com/FWGS/server-list",
         "Keywords": "public,master,list,browser",
         "FieldName": "public",
         "InputType": "checkbox",
         "ParamFieldName": "public",
-        "DefaultValue": "1",
+        "DefaultValue": "0",
         "EnumValues": {
             "False": "0",
             "True": "1"
@@ -96,12 +96,12 @@
         "DisplayName": "RCON Password",
         "Category": "Counter-Strike:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "Sets the password for remote console (RCON) access. Leave empty to disable RCON",
+        "Description": "See the Security and Privacy menu for configurable options for the server's RCON",
         "Keywords": "rcon,password,rcon_password",
-        "FieldName": "rcon_password",
-        "InputType": "password",
+        "FieldName": "$RemoteAdminPassword",
+        "InputType": "hidden",
+        "IsFlagArgument": false,
         "ParamFieldName": "rcon_password",
-        "DefaultValue": "",
         "EnumValues": {}
     },
     {
