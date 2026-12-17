@@ -1,0 +1,32 @@
+[
+    {
+        "DisplayName": "Install Terrains",
+        "Category": "DCS World:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Space-separated list of terrain module IDs to install when the server is updated, e.g. CAUCASUS_terrain MARIANAISLANDS_terrain NEVADA_terrain PERSIANGULF_terrain SYRIA_terrain. Installing all terrains needs more than 400 GB of disk space. The SUPERCARRIER and WWII-ARMOUR modules are always installed",
+        "Keywords": "install,terrains,maps,modules",
+        "FieldName": "InstallTerrains",
+        "InputType": "text",
+        "IsFlagArgument": false,
+        "ParamFieldName": "InstallTerrains",
+        "IncludeInCommandLine": false,
+        "DefaultValue": "",
+        "Placeholder": "CAUCASUS_terrain NEVADA_terrain",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Uninstall Terrains",
+        "Category": "DCS World:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Space-separated list of terrain module IDs to uninstall when the server is updated",
+        "Keywords": "uninstall,terrains,maps,modules",
+        "FieldName": "UninstallTerrains",
+        "InputType": "text",
+        "IsFlagArgument": false,
+        "ParamFieldName": "UninstallTerrains",
+        "IncludeInCommandLine": false,
+        "DefaultValue": "",
+        "Placeholder": "IRAQ_terrain SYRIA_terrain",
+        "EnumValues": {}
+    }
+]
