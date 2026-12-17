@@ -1,4 +1,4 @@
-Meta.DisplayName=Crestfallen: Medieval Survival
+Meta.DisplayName=Crestfallen: Medieval Survival [bot]
 Meta.Description=Crestfallen: Medieval Survival Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=740d0137-94ce-4243-b3a6-990d0f1a9ada
+Meta.AppConfigId=962c87f7-0bb3-4eeb-b5cd-d418ea7c07ce
 Meta.ImportableExtensions=[]
 App.DisplayName=Crestfallen: Medieval Survival
 App.RootDir=./cfv4/
