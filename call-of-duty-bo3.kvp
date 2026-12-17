@@ -1,4 +1,4 @@
-Meta.DisplayName=Call of Duty: Black Ops III (T7x)
+Meta.DisplayName=Call of Duty: Black Ops III (T7x) [bot]
 Meta.Description=Call of Duty: Black Ops III Unranked Dedicated Server using the T7x client and the T7 server config files
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release: Black Ops III Unranked Dedicated Server with the T7x client (Multiplayer, Zombies and Campaign).
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=d2372e24-84ae-49c9-ba73-169cc2326d2d
+Meta.AppConfigId=df60ffe4-cc0e-439d-b0a7-a54b8f0f6e4e
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Call of Duty: Black Ops III
