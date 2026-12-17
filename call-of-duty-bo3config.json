@@ -83,7 +83,7 @@
         "DisplayName": "Player Limit",
         "Category": "Call of Duty Black Ops III:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "Sets the maximum number of players allowed on the server at one time. Up to 18 for Multiplayer, 4 for Zombies and Campaign",
+        "Description": "Sets the maximum number of players allowed on the server at one time. Applies to all three game mode config files: up to 18 for Multiplayer, set 4 or fewer for Zombies and Campaign",
         "Keywords": "max,players,limit,com_maxclients",
         "FieldName": "$MaxUsers",
         "InputType": "number",
