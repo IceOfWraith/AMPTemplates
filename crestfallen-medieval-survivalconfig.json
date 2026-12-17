@@ -16,12 +16,13 @@
         "DisplayName": "Server Name",
         "Category": "Crestfallen Medieval Survival:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "Sets the name of the server that will appear in the server browser",
+        "Description": "Sets the name of the server that will appear in the server browser. Keep it short: Steam truncates long server names",
         "Keywords": "server,name,browser,list",
         "FieldName": "ServerName",
         "InputType": "text",
         "ParamFieldName": "/Game/EasySurvivalRPG/Blueprints/Game/GameInstance/BP_GameInstance.BP_GameInstance_C.Server Name",
-        "DefaultValue": "AMP Powered Crestfallen: Medieval Survival Server",
+        "DefaultValue": "AMP Crestfallen Server",
+        "Placeholder": "AMP Crestfallen Server",
         "EnumValues": {}
     },
     {
@@ -40,7 +41,7 @@
         "DisplayName": "Server Admins",
         "Category": "Crestfallen Medieval Survival:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "Server admins can be specified by their Steam64 IDs in Game.ini in the relevant subdirectory in cfv4/Saved/Config. Format is \"AdminID=12345678909876543\" (don't include quotes). One admin per line",
+        "Description": "Server admins are set by their Steam64 IDs in Game.ini, in cfv4/Saved/Config/WindowsServer or cfv4/Saved/Config/LinuxServer. Add one line per admin in the format AdminID=12345678909876543. AMP leaves these lines in place",
         "Keywords": "server,admins,AdminID",
         "FieldName": "AdminID",
         "InputType": "hidden",
@@ -71,10 +72,10 @@
         "FieldName": "Pvp",
         "InputType": "checkbox",
         "ParamFieldName": "/Game/EasySurvivalRPG/Blueprints/Game/GameInstance/BP_GameInstance.BP_GameInstance_C.Pvp",
-        "DefaultValue": "false",
+        "DefaultValue": "False",
         "EnumValues": {
-            "False": "false",
-            "True": "true"
+            "False": "False",
+            "True": "True"
         }
     }
 ]
