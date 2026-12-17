@@ -15,7 +15,7 @@
         "UpdateStageName": "appsettings.json Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/battlebit-api-runnerappsettings.json",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/c67229ec88df4f6fd95c81c7180fcbf859890fe7/battlebit-api-runnerappsettings.json",
         "UpdateSourceArgs": "appsettings.json",
         "UpdateSourceTarget": "{{$FullBaseDir}}",
         "OverwriteExistingFiles": false,

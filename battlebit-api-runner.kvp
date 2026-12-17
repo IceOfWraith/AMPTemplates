@@ -1,4 +1,4 @@
-Meta.DisplayName=BattleBit API Runner
+Meta.DisplayName=BattleBit API Runner [bot]
 Meta.Description=BattleBit API Runner - community-made modular API endpoint for BattleBit Remastered community servers
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -20,7 +20,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=6cfb0607-a4da-4909-ab58-259f036cd825
+Meta.AppConfigId=973629fe-bd1b-4751-b139-65c3ad334c1e
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=Initial release. Installs the latest BattleBit API Runner release with a local .NET 6.0 runtime.
 Meta.BreakingReleaseNotes=
