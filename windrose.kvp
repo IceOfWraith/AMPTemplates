@@ -1,4 +1,4 @@
-Meta.DisplayName=Windrose
+Meta.DisplayName=Windrose [bot]
 Meta.Description=Windrose Dedicated Server with Windrose+ option
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=8
 Meta.ReleaseNotes=Windrose+ dashboard now starts on Linux: its script detects the server process by its Windows or Linux path
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=719703a2-78d0-45fc-86c7-3d548aba1706
+Meta.AppConfigId=d42bc19e-37c4-433d-9a51-e7c252ea4ebb
 Meta.ImportableExtensions=[".json"]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Windrose
