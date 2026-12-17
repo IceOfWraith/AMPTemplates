@@ -25,6 +25,6 @@
         "Port": 27016,
         "Ref": "GamePort",
         "Name": "Game Port",
-        "Description": "Port used for main game traffic"
+        "Description": "Port used for match traffic. It opens once a match starts"
     }
 ]
