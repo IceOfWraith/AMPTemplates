@@ -1,4 +1,4 @@
-Meta.DisplayName=Counter-Strike 1.6 (Xash3D FWGS)
+Meta.DisplayName=Counter-Strike 1.6 (Xash3D FWGS) [bot]
 Meta.Description=Counter-Strike 1.6 Dedicated Server running on the open-source Xash3D FWGS engine
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=48c4717d-cbd9-48bf-a98a-c95f7b947144
+Meta.AppConfigId=9883176d-7d76-4f1c-ab4d-993b061824d2
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
