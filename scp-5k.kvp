@@ -1,4 +1,4 @@
-Meta.DisplayName=SCP: 5K [bot]
+Meta.DisplayName=SCP: 5K
 Meta.Description=SCP: 5K Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=744d9d2d-3bf4-4c80-9681-64b9ab6bc042
+Meta.AppConfigId=d23f25b7-27b3-4f73-b860-ffea509274c6
 Meta.ImportableExtensions=[".ini"]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=SCP: 5K
@@ -36,7 +36,7 @@ App.ExecutableLinux=884110/LinuxServer/Pandemic/Binaries/Linux/PandemicServer
 App.WorkingDir=884110
 App.LinuxCommandLineArgs=
 App.WindowsCommandLineArgs=
-App.CommandLineArgs=Pandemic {{Map}} {{$PlatformArgs}} -port={{$GamePort}} -queryport={{$QueryPort}} -maxplayers={{$MaxUsers}} -SteamServerName="{{ServerName}}" {{$FormattedArgs}} -force_steamclient_link -stdout -FullStdOutLogOutput
+App.CommandLineArgs=Pandemic {{Map}} {{$PlatformArgs}} -port={{$GamePort}} -queryport={{$QueryPort}} -maxplayers={{$MaxUsers}} -SteamServerName="{{ServerName}}" -rconport={{$RCONPort}} {{$FormattedArgs}} -force_steamclient_link -stdout -FullStdOutLogOutput
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"LD_LIBRARY_PATH":"{{$FullBaseDir}}linux64:%LD_LIBRARY_PATH%","SteamAppId":"872670"}
