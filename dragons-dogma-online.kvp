@@ -1,4 +1,4 @@
-Meta.DisplayName=Dragons Dogma Online [bot]
+Meta.DisplayName=Dragons Dogma Online
 Meta.Description=Dragons Dogma Online Dedicated Server using the Arrowgene server emulator
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=444a1868-09cc-4c50-a84e-d9789e3279a5
+Meta.AppConfigId=b9c450ee-d040-4a26-a210-49177313b904
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Dragons Dogma Online
@@ -92,7 +92,7 @@ App.ApplicationReadyMode=RegexMatch
 Console.FilterMatchRegex=\e\[(\d+;)*(\d+)?[ABCDHJKfmsu]|\e\[?[?\>\=\da-z]+
 Console.FilterMatchReplacement=
 Console.ThrowawayMessageRegex=
-Console.AppReadyRegex=^.*\[Login\].*(Startup|Started|Listening).*$
+Console.AppReadyRegex=^[\d-]+ [\d:]+ - Info - TcpServer: \[Game\]\s+TrySocketListen - Listening on .+$
 Console.UserJoinRegex=^$
 Console.UserLeaveRegex=^$
 Console.UserChatRegex=^$
