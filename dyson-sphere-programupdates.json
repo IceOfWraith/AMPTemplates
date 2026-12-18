@@ -6,7 +6,7 @@
         "UpdateSourceData": "1366540",
         "UpdateSourceArgs": "1366540",
         "ForceDownloadPlatform": "Windows",
-        "SkipOnFailure": false
+        "SkipOnFailure": true
     },
     {
         "UpdateStageName": "Steam Emulator Download",
@@ -140,7 +140,7 @@
         "UpdateStageName": "nebula.cfg File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/1a8e06420849c4d960763a1c780ffc79a8f89849/dyson-sphere-programnebula.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dyson-sphere-programnebula.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}BepInEx/config",
         "UpdateSourceArgs": "nebula.cfg",
         "OverwriteExistingFiles": false,
@@ -150,7 +150,7 @@
         "UpdateStageName": "nebulaGameDescSettings.cfg File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/1a8e06420849c4d960763a1c780ffc79a8f89849/dyson-sphere-programnebulagds.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dyson-sphere-programnebulagds.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}BepInEx/config",
         "UpdateSourceArgs": "nebulaGameDescSettings.cfg",
         "OverwriteExistingFiles": false,
