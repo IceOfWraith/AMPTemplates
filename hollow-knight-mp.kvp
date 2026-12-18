@@ -1,4 +1,4 @@
-Meta.DisplayName=Hollow Knight MP Mod [bot]
+Meta.DisplayName=Hollow Knight MP Mod
 Meta.Description=Hollow Knight MP Dedicated Server Mod
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=38125309-dd86-4ec4-b8ce-81d8581b6775
+Meta.AppConfigId=647e3f14-0491-47c8-b89f-016e10136268
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Hollow Knight MP Mod
@@ -42,7 +42,7 @@ App.AppSettings={}
 App.EnvironmentVariables={"SteamAppId":"367520"}
 App.CommandLineParameterFormat=-{0}={1}
 App.CommandLineParameterDelimiter= 
-App.ExitMethod=String
+App.ExitMethod=OS_CLOSE
 App.ExitMethodWindows=String
 App.ExitTimeout=30
 App.ExitString=exit
