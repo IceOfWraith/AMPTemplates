@@ -1,4 +1,4 @@
-Meta.DisplayName=Trackmania [bot]
+Meta.DisplayName=Trackmania
 Meta.Description=Trackmania Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,18 +24,18 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=868a535c-6748-4dd1-8430-e931f9a5a302
+Meta.AppConfigId=986e6bec-6561-4d22-a283-1d1a2737b020
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
 App.DisplayName=Trackmania
 App.RootDir=./trackmania/
 App.BaseDirectory=./trackmania/
 App.SteamWorkshopDownloadLocation=
-App.ExecutableWin=TrackmaniaServer.exe
+App.ExecutableWin=$PATH\powershell.exe
 App.ExecutableLinux=TrackmaniaServer
 App.WorkingDir=
 App.LinuxCommandLineArgs=
-App.WindowsCommandLineArgs=
+App.WindowsCommandLineArgs=-NoProfile -NonInteractive -ExecutionPolicy Bypass -File "{{$FullBaseDir}}trackmanialaunch.ps1"
 App.CommandLineArgs={{$PlatformArgs}} /dedicated_cfg=dedicated_cfg.txt /game_settings=MatchSettings/{{match_settings_file}} /forceip={{$ExternalIP}}:{{$ServerPort}} /bindip={{$ApplicationIPBinding}}:{{$ServerPort}} /nodaemon{{lan_server}}{{verbose_rpc}} {{$FormattedArgs}} {{CustomArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
