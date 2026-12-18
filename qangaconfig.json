@@ -30,6 +30,23 @@
         }
     },
     {
+        "DisplayName": "Max Players",
+        "Category": "QANGA:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Maximum number of players that can be connected at once",
+        "Keywords": "max,players,slots,limit",
+        "FieldName": "$MaxUsers",
+        "InputType": "number",
+        "MinValue": "1",
+        "MaxValue": "100",
+        "IsFlagArgument": false,
+        "ParamFieldName": "MaxPlayers",
+        "IncludeInCommandLine": false,
+        "DefaultValue": "20",
+        "Suffix": "players",
+        "EnumValues": {}
+    },
+    {
         "DisplayName": "Server Password",
         "Category": "QANGA:stadia_controller",
         "Subcategory": "Server:dns:1",
