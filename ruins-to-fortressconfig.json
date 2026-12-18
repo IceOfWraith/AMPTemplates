@@ -1,0 +1,18 @@
+[
+    {
+        "DisplayName": "Game Port",
+        "Category": "Ruins To Fortress:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "",
+        "Keywords": "",
+        "FieldName": "$GamePort",
+        "InputType": "number",
+        "IsFlagArgument": false,
+        "ParamFieldName": "port",
+        "IncludeInCommandLine": false,
+        "SkipIfEmpty": false,
+        "DefaultValue": "7777",
+        "Hidden": true,
+        "EnumValues": {}
+    }
+]
