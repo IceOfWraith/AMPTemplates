@@ -1,4 +1,4 @@
-Meta.DisplayName=rFactor 2
+Meta.DisplayName=rFactor 2 [bot]
 Meta.Description=rFactor 2 Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=5bd6861b-0371-4640-b0fc-358b02c6688f
+Meta.AppConfigId=d5e1cec9-da87-4c7d-8b3e-5a7d5826626f
 Meta.ImportableExtensions=[]
 App.DisplayName=rFactor 2
 App.RootDir=./rfactor2/
