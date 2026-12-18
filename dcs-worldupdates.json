@@ -79,7 +79,7 @@
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "Executable",
         "UpdateSourceData": "/bin/bash",
-        "UpdateSourceArgs": "-c \"export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 WINEARCH=win64 WINEDEBUG=err+all,+msgbox,+taskdialog,+exec,+process WINEPREFIX=\\\"{{$FullRootDir}}.wine\\\"; cd dcs-world/server/DCSWorld/bin || exit 1; cp -f DCS_updater.exe DCS_updater_initial.exe; echo DIAG-START; timeout 240 /usr/bin/xvfb-run -a wine DCS_updater_initial.exe --quiet update 2>&1 | grep -v -i -e fixme -e 'trace:process:NtQueryInformationProcess' | cut -c1-300 | tail -n 120; echo DIAG-RC=$?; ps -eo pid,etime,args | grep -i -e wine -e dcs -e xvfb | grep -v grep | cut -c1-200; find \\\"$WINEPREFIX/drive_c\\\" .. -newer ../autoupdate.cfg -type f 2>/dev/null | grep -v -e system32 -e syswow64 -e windows/ | head -n 40; du -sh \\\"$WINEPREFIX\\\" ..; exit 1\"",
+        "UpdateSourceArgs": "-c \"export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 WINEARCH=win64 WINEDEBUG=-all WINEPREFIX=\\\"{{$FullRootDir}}.wine\\\"; cd dcs-world/server/DCSWorld/bin || exit 1; mv -f DCS_updater.exe DCS_updater_initial.exe; echo 'Installing/updating DCS World. This may take a while ...'; /usr/bin/xvfb-run -a sh -c 'wine DCS_updater_initial.exe --quiet update; [ -n \\\"$1\\\" ] && wine DCS_updater_initial.exe --quiet uninstall $1; [ -n \\\"$2\\\" ] && wine DCS_updater_initial.exe --quiet install $2; wineserver -w' _ \\\"{{UninstallTerrains}}\\\" \\\"{{InstallTerrains}}\\\"; mv -f DCS_updater_initial.exe DCS_updater.exe; test -f DCS_server.exe\"",
         "SkipOnFailure": false
     }
 ]
