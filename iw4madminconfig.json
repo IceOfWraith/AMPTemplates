@@ -591,21 +591,6 @@
         "EnumValues": {}
     },
     {
-        "DisplayName": "Auto Messages",
-        "Category": "IW4MAdmin:admin_panel_settings",
-        "Subcategory": "Messages:chat:4",
-        "Description": "Messages broadcast in turn on every server. Supports (Color::...) codes and tokens such as {{TOTALPLAYERS}}",
-        "Keywords": "auto,messages",
-        "FieldName": "AutoMessages",
-        "InputType": "list",
-        "IsFlagArgument": false,
-        "ParamFieldName": "$.AutoMessages",
-        "IncludeInCommandLine": false,
-        "DefaultValue": "[\"This server uses (Color::Accent)IW4M Admin v{{VERSION}} (Color::White)get it at (Color::Accent)raidmax.org/IW4MAdmin\",\"(Color::Accent)IW4M Admin (Color::White)sees (Color::Accent)YOU!\",\"{{TOPSTATS}}\",\"This server has seen a total of (Color::Accent){{TOTALPLAYERS}} (Color::White)players!\",\"Cheaters are (Color::Red)unwelcome (Color::White)on this server\",\"Did you know 8/10 people agree with unverified statistics?\"]",
-        "Special": "array:text",
-        "EnumValues": {}
-    },
-    {
         "DisplayName": "Global Rules",
         "Category": "IW4MAdmin:admin_panel_settings",
         "Subcategory": "Messages:chat:4",
