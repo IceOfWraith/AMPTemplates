@@ -1,4 +1,4 @@
-Meta.DisplayName=Owncast
+Meta.DisplayName=Owncast [bot]
 Meta.Description=Owncast self-hosted live video streaming and chat server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=09e28949-9c28-46ca-943d-d38ebbeddd9e
+Meta.AppConfigId=63021464-c118-41aa-90ab-7b8199529b21
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Owncast
