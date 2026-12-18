@@ -15,12 +15,33 @@
         "SkipOnFailure": false
     },
     {
-        "UpdateStageName": "Config File Download",
+        "UpdateStageName": "Server Config File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/421ba1449f53847025f77db5ac2973cb75440162/nova-life-amboiseserver.json",
-        "UpdateSourceTarget": "{{$FullBaseDir}}Servers/{{serverName}}/Config",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/nova-life-amboiseserver.json",
         "UpdateSourceArgs": "server.json",
-        "OverwriteExistingFiles": false
+        "UpdateSourceTarget": "{{$FullBaseDir}}Servers/{{serverName}}/Config",
+        "OverwriteExistingFiles": false,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Roleplay Config File Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/nova-life-amboiseroleplay.json",
+        "UpdateSourceArgs": "roleplay.json",
+        "UpdateSourceTarget": "{{$FullBaseDir}}Servers/{{serverName}}/Config",
+        "OverwriteExistingFiles": false,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Announcer Config File Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/nova-life-amboiseannouncer.json",
+        "UpdateSourceArgs": "announcer.json",
+        "UpdateSourceTarget": "{{$FullBaseDir}}Servers/{{serverName}}/Config",
+        "OverwriteExistingFiles": false,
+        "SkipOnFailure": false
     }
 ]

@@ -1,4 +1,4 @@
-Meta.DisplayName=Nova-Life: Amboise [bot]
+Meta.DisplayName=Nova-Life: Amboise
 Meta.Description=Nova-Life: Amboise Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=6a64ad30-50a0-4996-99c4-be6164b5f255
+Meta.AppConfigId=6ed06d55-8741-483f-8606-40380929b2f5
 Meta.ImportableExtensions=[]
 App.DisplayName=Nova-Life: Amboise
 App.RootDir=./nova-life-amboise/
