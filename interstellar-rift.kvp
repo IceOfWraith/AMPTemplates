@@ -1,4 +1,4 @@
-Meta.DisplayName=Interstellar Rift [bot]
+Meta.DisplayName=Interstellar Rift
 Meta.Description=Interstellar Rift Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=c5ae2563-53e4-436c-b88b-d481d007076b
+Meta.AppConfigId=a17ac474-f303-467f-b5b6-73a9fa54229e
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
