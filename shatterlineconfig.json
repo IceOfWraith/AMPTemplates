@@ -143,8 +143,8 @@
         "ParamFieldName": "$.rotate_missions",
         "DefaultValue": "true",
         "EnumValues": {
-            "True": "true",
-            "False": "false"
+            "False": "false",
+            "True": "true"
         }
     },
     {
@@ -158,8 +158,23 @@
         "ParamFieldName": "$.randomize_missions",
         "DefaultValue": "true",
         "EnumValues": {
-            "True": "true",
-            "False": "false"
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Auto Start Missions",
+        "Category": "Shatterline:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "If set, the server starts the first mission automatically once enough players have joined (see min_players_to_start per mission in the server configuration file)",
+        "Keywords": "auto,start,missions,auto_start",
+        "FieldName": "auto_start",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.auto_start",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
         }
     }
 ]
