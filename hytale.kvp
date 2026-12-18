@@ -1,4 +1,4 @@
-Meta.DisplayName=Hytale
+Meta.DisplayName=Hytale [bot]
 Meta.Description=Hytale Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=21
 Meta.ReleaseNotes=Player join and leave detection updated for the QUICHE network transport that Hytale 0.8 uses by default
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=36d2e805-a54d-4a40-acc9-c101c720ae05
+Meta.AppConfigId=dea79350-64b8-48a2-addb-0a06e783d36e
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
 App.DisplayName=Hytale
