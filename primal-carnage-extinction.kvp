@@ -1,4 +1,4 @@
-Meta.DisplayName=Primal Carnage: Extinction [bot]
+Meta.DisplayName=Primal Carnage: Extinction
 Meta.Description=Primal Carnage: Extinction Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -25,7 +25,7 @@ Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
 Meta.ImportableExtensions=[]
-Meta.AppConfigId=cb6d1bac-c881-4b77-a007-262f61a6635e
+Meta.AppConfigId=512178c7-de57-416b-95b1-a0a285688c4c
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Primal Carnage: Extinction
 App.RootDir=./primal-carnage-extinction/

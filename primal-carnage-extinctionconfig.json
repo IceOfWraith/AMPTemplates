@@ -241,22 +241,6 @@
         "EnumValues": {}
     },
     {
-        "DisplayName": "Match Score Target",
-        "Category": "Primal Carnage Extinction:stadia_controller",
-        "Subcategory": "Gameplay:joystick:2",
-        "Description": "Rounds a team must win to take the match. Leave empty for the game mode default",
-        "Keywords": "match,score,target,matchscoretarget",
-        "FieldName": "MatchScoreTarget",
-        "InputType": "number",
-        "MinValue": "0",
-        "IsFlagArgument": false,
-        "ParamFieldName": "MatchScoreTarget",
-        "IncludeInCommandLine": true,
-        "SkipIfEmpty": true,
-        "DefaultValue": "",
-        "EnumValues": {}
-    },
-    {
         "DisplayName": "Round Time Limit",
         "Category": "Primal Carnage Extinction:stadia_controller",
         "Subcategory": "Gameplay:joystick:2",
