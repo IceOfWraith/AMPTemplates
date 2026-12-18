@@ -1,4 +1,4 @@
-Meta.DisplayName=Ruins To Fortress [bot]
+Meta.DisplayName=Ruins To Fortress
 Meta.Description=Ruins To Fortress Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release, based on the draft by Greelan
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=6cc9a5cf-fad8-42ce-9a57-99e2af1f09fe
+Meta.AppConfigId=94cc93ab-2b9d-41af-b4d5-e2cbc6d6635f
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Ruins To Fortress
@@ -34,7 +34,7 @@ App.SteamWorkshopDownloadLocation=
 App.ExecutableWin=
 App.ExecutableLinux=/bin/bash
 App.WorkingDir=3145770
-App.LinuxCommandLineArgs=-c "trap 'bash ./server.sh save_game >/dev/null 2>&1; bash ./server.sh stop >/dev/null 2>&1 || kill -INT $pid; wait $pid; exit 0' INT TERM; ./RTFServer.x86_64 \"$@\" & pid=$!; wait $pid" amp-launch
+App.LinuxCommandLineArgs=-c "trap 'echo DEBUG trap; bash ./server.sh save_game 2>&1; echo DEBUG rc=$?; bash ./server.sh stop 2>&1 || kill -INT $pid; wait $pid; exit 0' INT TERM HUP; command -v curl || echo DEBUG no curl; ./RTFServer.x86_64 \"$@\" & pid=$!; wait $pid; echo DEBUG wait returned $?; wait $pid" amp-launch
 App.WindowsCommandLineArgs=
 App.CommandLineArgs={{$PlatformArgs}} -nographics -batchmode -language "en" -logFile - {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
