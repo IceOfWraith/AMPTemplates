@@ -1,4 +1,4 @@
-Meta.DisplayName=Hytale
+Meta.DisplayName=Hytale [bot]
 Meta.Description=Hytale Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=21
 Meta.ReleaseNotes=Updates now install a server update already staged by /update download, and AMP runs /update download when the server reports an update. Added a Use Compact Object Headers Java option. Version checks accept the current Hytale version format
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=36d2e805-a54d-4a40-acc9-c101c720ae05
+Meta.AppConfigId=be91fb6b-2b2b-4d2c-9d34-845bc1b5eaee
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
 App.DisplayName=Hytale
