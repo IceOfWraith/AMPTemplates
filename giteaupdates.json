@@ -112,6 +112,12 @@
         "SkipOnFailure": false
     },
     {
+        "UpdateStageName": "Create Git Directory",
+        "UpdateSourcePlatform": "Windows",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullBaseDir}}mingit"
+    },
+    {
         "UpdateStageName": "Git for Windows Download",
         "UpdateStageDescription": "Downloads MinGit from the Git for Windows project, which Gitea uses to serve repositories",
         "UpdateSourcePlatform": "Windows",
