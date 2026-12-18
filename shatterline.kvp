@@ -1,4 +1,4 @@
-Meta.DisplayName=Shatterline
+Meta.DisplayName=Shatterline [bot]
 Meta.Description=Shatterline Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=8c8cedb2-a34d-4022-952e-dfd5b9c08d9b
+Meta.AppConfigId=ad7e8ef5-8eda-4bce-b237-38f5ee10f3ad
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Shatterline
