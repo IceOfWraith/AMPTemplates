@@ -55,14 +55,38 @@
         "DisplayName": "Max Players",
         "Category": "Dragons Dogma Online:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "Sets the maximum number of players that can be logged in to the channel",
-        "Keywords": "max,players,users,login",
+        "Description": "Sets the maximum number of players that can be logged in to the channel, and the maximum connections the game and login servers accept",
+        "Keywords": "max,players,users,login,connections",
         "FieldName": "$MaxUsers",
         "InputType": "number",
         "MinValue": "1",
         "MaxValue": "10000",
         "ParamFieldName": "ChannelMaxLoginNum",
-        "DefaultValue": "1000",
+        "DefaultValue": "100",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Game Server Max Connections",
+        "Category": "Dragons Dogma Online:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "",
+        "Keywords": "",
+        "FieldName": "$MaxUsers",
+        "InputType": "text",
+        "Hidden": true,
+        "ParamFieldName": "$.GameServerSetting.ServerSetting.TcpServerSettings.MaxConnections",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Login Server Max Connections",
+        "Category": "Dragons Dogma Online:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "",
+        "Keywords": "",
+        "FieldName": "$MaxUsers",
+        "InputType": "text",
+        "Hidden": true,
+        "ParamFieldName": "$.LoginServerSetting.ServerSetting.TcpServerSettings.MaxConnections",
         "EnumValues": {}
     },
     {
@@ -98,6 +122,61 @@
         "FieldName": "PublicWebDomainName",
         "InputType": "text",
         "ParamFieldName": "$.WebServerSetting.PublicWebEndPoint.DomainName",
+        "DefaultValue": "",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Web HTTPS",
+        "Category": "Dragons Dogma Online:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "If enabled, the web server serves HTTPS and advertises https links. Requires Web HTTPS Certificate Path",
+        "Keywords": "web,https,ssl,tls",
+        "FieldName": "WebIsHttps",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.WebServerSetting.WebSetting.WebEndpoints[0].IsHttps",
+        "DefaultValue": "false",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Public Web HTTPS",
+        "Category": "Dragons Dogma Online:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "",
+        "Keywords": "",
+        "FieldName": "WebIsHttps",
+        "InputType": "checkbox",
+        "Hidden": true,
+        "ParamFieldName": "$.WebServerSetting.PublicWebEndPoint.IsHttps",
+        "DefaultValue": "false",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Web HTTPS Certificate Path",
+        "Category": "Dragons Dogma Online:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Sets the path of the PFX certificate file used when Web HTTPS is enabled",
+        "Keywords": "web,https,certificate,path,pfx",
+        "FieldName": "WebHttpsCertPath",
+        "InputType": "text",
+        "ParamFieldName": "$.WebServerSetting.WebSetting.WebEndpoints[0].HttpsCertPath",
+        "DefaultValue": "",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Web HTTPS Certificate Password",
+        "Category": "Dragons Dogma Online:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Sets the password of the certificate file used when Web HTTPS is enabled",
+        "Keywords": "web,https,certificate,password",
+        "FieldName": "WebHttpsCertPw",
+        "InputType": "password",
+        "ParamFieldName": "$.WebServerSetting.WebSetting.WebEndpoints[0].HttpsCertPw",
         "DefaultValue": "",
         "EnumValues": {}
     },
@@ -628,7 +707,7 @@
         "FieldName": "GameLogUnknownPackets",
         "InputType": "checkbox",
         "ParamFieldName": "$.GameServerSetting.ServerSetting.LogUnknownPackets",
-        "DefaultValue": "true",
+        "DefaultValue": "false",
         "EnumValues": {
             "False": "false",
             "True": "true"
@@ -643,7 +722,7 @@
         "FieldName": "GameLogIncomingPackets",
         "InputType": "checkbox",
         "ParamFieldName": "$.GameServerSetting.ServerSetting.LogIncomingPackets",
-        "DefaultValue": "true",
+        "DefaultValue": "false",
         "EnumValues": {
             "False": "false",
             "True": "true"
@@ -688,7 +767,7 @@
         "FieldName": "GameLogOutgoingPackets",
         "InputType": "checkbox",
         "ParamFieldName": "$.GameServerSetting.ServerSetting.LogOutgoingPackets",
-        "DefaultValue": "true",
+        "DefaultValue": "false",
         "EnumValues": {
             "False": "false",
             "True": "true"
@@ -759,7 +838,7 @@
         "FieldName": "LoginLogUnknownPackets",
         "InputType": "checkbox",
         "ParamFieldName": "$.LoginServerSetting.ServerSetting.LogUnknownPackets",
-        "DefaultValue": "true",
+        "DefaultValue": "false",
         "EnumValues": {
             "False": "false",
             "True": "true"
@@ -774,7 +853,7 @@
         "FieldName": "LoginLogIncomingPackets",
         "InputType": "checkbox",
         "ParamFieldName": "$.LoginServerSetting.ServerSetting.LogIncomingPackets",
-        "DefaultValue": "true",
+        "DefaultValue": "false",
         "EnumValues": {
             "False": "false",
             "True": "true"
@@ -819,7 +898,7 @@
         "FieldName": "LoginLogOutgoingPackets",
         "InputType": "checkbox",
         "ParamFieldName": "$.LoginServerSetting.ServerSetting.LogOutgoingPackets",
-        "DefaultValue": "true",
+        "DefaultValue": "false",
         "EnumValues": {
             "False": "false",
             "True": "true"
