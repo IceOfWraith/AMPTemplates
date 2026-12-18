@@ -1,4 +1,4 @@
-Meta.DisplayName=Dragons Dogma Online
+Meta.DisplayName=Dragons Dogma Online [bot]
 Meta.Description=Dragons Dogma Online Dedicated Server using the Arrowgene server emulator
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=b9c450ee-d040-4a26-a210-49177313b904
+Meta.AppConfigId=02e342d0-f96e-4269-a4ce-fc049a0f7814
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Dragons Dogma Online
