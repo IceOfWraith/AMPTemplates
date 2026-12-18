@@ -1,4 +1,4 @@
-Meta.DisplayName=STAR WARS Jedi Knight II: Jedi Outcast
+Meta.DisplayName=STAR WARS Jedi Knight II: Jedi Outcast [bot]
 Meta.Description=STAR WARS Jedi Knight II: Jedi Outcast Dedicated Server with JK2MV engine
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=a7361c34-18be-4aaf-98ec-c0d2cbb46ccb
+Meta.AppConfigId=d711a922-1919-4624-a53f-0903c09b1721
 Meta.AppIsMultiIPAware=True
 App.DisplayName=STAR WARS Jedi Knight II: Jedi Outcast
 App.RootDir=./jko/
