@@ -1,4 +1,4 @@
-Meta.DisplayName=Spellbreak [bot]
+Meta.DisplayName=Spellbreak
 Meta.Description=Spellbreak Community Edition Dedicated Server, with optional Elemental Fracture balance patch
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=361e4baf-bb29-42c2-a518-482ad8ffc706
+Meta.AppConfigId=2bcadee5-a2e2-4f13-b616-28dbbef66c49
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Spellbreak
@@ -41,7 +41,7 @@ App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all"}
 App.CommandLineParameterFormat=-{0}={1}
-App.CommandLineParameterDelimiter=
+App.CommandLineParameterDelimiter= 
 App.ExitMethod=OS_CLOSE
 App.ExitTimeout=30
 App.ExitString=quit
