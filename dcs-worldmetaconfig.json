@@ -1,1 +1,14 @@
-[]
+[
+    {
+        "ConfigFile": "Saves/Config/serverSettings.lua",
+        "AutoMap": false,
+        "ConfigType": "template",
+        "ConfigFileTemplate": "dcs-world/AMP_serverSettings.lua"
+    },
+    {
+        "ConfigFile": "Saves/Config/autoexec.cfg",
+        "AutoMap": false,
+        "ConfigType": "template",
+        "ConfigFileTemplate": "dcs-world/AMP_autoexec.cfg"
+    }
+]
