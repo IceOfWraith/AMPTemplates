@@ -1,4 +1,4 @@
-Meta.DisplayName=Gitea
+Meta.DisplayName=Gitea [bot]
 Meta.Description=Gitea self-hosted Git service
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=a96dca1a-b4dc-47cc-b4d8-c981a0554b94
+Meta.AppConfigId=5790b606-a372-4f67-b084-117fe05da321
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Gitea
