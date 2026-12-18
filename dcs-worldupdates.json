@@ -79,7 +79,7 @@
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "Executable",
         "UpdateSourceData": "/bin/bash",
-        "UpdateSourceArgs": "-c \"export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 WINEARCH=win64 WINEPREFIX=\\\"{{$FullRootDir}}.wine\\\"; cd dcs-world/server/DCSWorld/bin || exit 1; echo DIAG; wine --version; cp -f DCS_updater.exe DCS_updater_initial.exe; WINEDEBUG=-all,+msgbox timeout 240 /usr/bin/xvfb-run -a wine DCS_updater_initial.exe --quiet update > /tmp/dcsdiag.txt 2>&1; echo RC=$?; grep -a msgbox /tmp/dcsdiag.txt | cut -c1-300 | head -n 10; wineserver -k; ls ..; du -sh ..; exit 1\"",
+        "UpdateSourceArgs": "-c \"export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 WINEARCH=win64 WINEDEBUG=-all WINEPREFIX=\\\"{{$FullRootDir}}.wine\\\"; cd dcs-world/server/DCSWorld/bin || exit 1; mv -f DCS_updater.exe DCS_updater_initial.exe; echo 'Installing/updating DCS World. This may take a while ...'; /usr/bin/xvfb-run -a sh -c 'wine DCS_updater_initial.exe --quiet update; [ -n \\\"$1\\\" ] && wine DCS_updater_initial.exe --quiet uninstall $1; [ -n \\\"$2\\\" ] && wine DCS_updater_initial.exe --quiet install $2; wineserver -w' _ \\\"{{UninstallTerrains}}\\\" \\\"{{InstallTerrains}}\\\"; mv -f DCS_updater_initial.exe DCS_updater.exe; test -f DCS_server.exe\"",
         "SkipOnFailure": false
     }
 ]
