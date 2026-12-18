@@ -1,4 +1,4 @@
-Meta.DisplayName=Ruins To Fortress
+Meta.DisplayName=Ruins To Fortress [bot]
 Meta.Description=Ruins To Fortress Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release, based on the draft by Greelan
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=94cc93ab-2b9d-41af-b4d5-e2cbc6d6635f
+Meta.AppConfigId=2b110ff9-0126-4463-983c-d93512a15077
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Ruins To Fortress
