@@ -1,4 +1,4 @@
-Meta.DisplayName=Saleblazers [bot]
+Meta.DisplayName=Saleblazers
 Meta.Description=Saleblazers Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=60bf7161-cadb-42cc-9f00-16a459038c40
+Meta.AppConfigId=e1e95d47-9fe2-460f-ad79-e200201b681e
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Saleblazers
@@ -32,9 +32,9 @@ App.RootDir=./saleblazers/
 App.BaseDirectory=./saleblazers/3099600/
 App.SteamWorkshopDownloadLocation=
 App.ExecutableWin=3099600\Default\Saleblazers.exe
-App.ExecutableLinux=/usr/bin/wine
+App.ExecutableLinux=/usr/bin/xvfb-run
 App.WorkingDir=3099600/Default
-App.LinuxCommandLineArgs="./Saleblazers.exe" -batchmode -nographics
+App.LinuxCommandLineArgs=-a /bin/bash -c "x=\"{{$FullRootDir}}app_exit.lck\"; rm -f \"$x\"; /usr/bin/wine ./Saleblazers.exe \"$@\" & p=$!; while kill -0 $p 2>/dev/null; do if [[ -f \"$x\" ]]; then rm -f \"$x\"; echo \"Stopping the server\"; kill -INT $p; for i in $(seq 60); do kill -0 $p 2>/dev/null || break; sleep 1; done; kill -KILL $p 2>/dev/null; break; fi; sleep 1; done; wait $p" amp-launch
 App.WindowsCommandLineArgs=
 App.CommandLineArgs={{$PlatformArgs}} -headless -config "{{$FullBaseDir}}DedicatedServerConfig.json" {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
@@ -42,7 +42,7 @@ App.AppSettings={}
 App.EnvironmentVariables={"SteamAppId":"1419850","USERPROFILE":"{{$FullBaseDir}}","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all","WINEDLLOVERRIDES":"appuinativeplugin=d"}
 App.CommandLineParameterFormat=-{0} {1}
 App.CommandLineParameterDelimiter= 
-App.ExitMethod=OS_CLOSE
+App.ExitMethod=WriteToFile
 App.ExitMethodWindows=CtrlC
 App.ExitTimeout=30
 App.ExitString=stop
