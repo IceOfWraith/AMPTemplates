@@ -56,6 +56,7 @@
         "MinValue": "5",
         "MaxValue": "240",
         "ParamFieldName": "ups",
+        "IncludeInCommandLine": true,
         "SkipIfEmpty": true,
         "DefaultValue": "",
         "Placeholder": "60",
