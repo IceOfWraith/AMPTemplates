@@ -1,4 +1,4 @@
-Meta.DisplayName=Ruins To Fortress [bot]
+Meta.DisplayName=Ruins To Fortress
 Meta.Description=Ruins To Fortress Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release, based on the draft by Greelan
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=90607930-3b25-4bda-afd6-5cbc62d0ad80
+Meta.AppConfigId=94cc93ab-2b9d-41af-b4d5-e2cbc6d6635f
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Ruins To Fortress
@@ -34,7 +34,7 @@ App.SteamWorkshopDownloadLocation=
 App.ExecutableWin=
 App.ExecutableLinux=/bin/bash
 App.WorkingDir=3145770
-App.LinuxCommandLineArgs=-c "trap 'echo DEBUG trap; bash ./server.sh save_game 2>&1; echo DEBUG rc=$?; bash ./server.sh stop 2>&1 || kill -INT $pid; wait $pid; exit 0' INT TERM HUP; command -v curl || echo DEBUG no curl; ./RTFServer.x86_64 \"$@\" & pid=$!; wait $pid; echo DEBUG wait returned $?; wait $pid" amp-launch
+App.LinuxCommandLineArgs=-c "set -f; ./RTFServer.x86_64 \"$@\" & pid=$!; while kill -0 $pid 2>/dev/null; do if read -r -t 2 line; then case $line in quit) bash ./server.sh save_game; bash ./server.sh stop || kill -INT $pid; wait $pid; exit 0;; '') ;; *) bash ./server.sh $line;; esac; elif [ $? -le 128 ]; then sleep 2; fi; done; wait $pid" amp-launch
 App.WindowsCommandLineArgs=
 App.CommandLineArgs={{$PlatformArgs}} -nographics -batchmode -language "en" -logFile - {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
@@ -42,7 +42,7 @@ App.AppSettings={}
 App.EnvironmentVariables={"LD_LIBRARY_PATH":"{{$FullBaseDir}}linux64:{{$FullBaseDir}}:%LD_LIBRARY_PATH%","SteamAppId":"2585860","HOME":"{{$FullBaseDir}}","XDG_CONFIG_HOME":"{{$FullBaseDir}}.config"}
 App.CommandLineParameterFormat=-{0} {1}
 App.CommandLineParameterDelimiter=
-App.ExitMethod=OS_CLOSE
+App.ExitMethod=String
 App.ExitTimeout=90
 App.ExitString=quit
 App.ExitFile=app_exit.lck

@@ -35,7 +35,7 @@
         "UpdateStageName": "Config File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/1313d9e5064cd1c2faa0b69c7d2c1d660acc15d2/ruins-to-fortressserver.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/ruins-to-fortressserver.cfg",
         "UpdateSourceArgs": "server.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}RTFServer_Data",
         "OverwriteExistingFiles": false,
