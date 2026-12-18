@@ -7,44 +7,69 @@
         "Keywords": "",
         "FieldName": "$GamePort",
         "InputType": "number",
-        "Hidden": true,
         "ParamFieldName": "$.LoginConfig.HostingPort",
+        "Hidden": true,
         "ExcludeFromImport": true,
         "EnumValues": {}
     },
     {
-        "DisplayName": "Enable Anonymous Login",
+        "DisplayName": "Server Name",
         "Category": "Saleblazers:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "If set, the server will be logged into Steam anonymously. This is required if you do not set a Game Server Login Token",
-        "Keywords": "steam,anonymous,login,bAnonymousAccount",
-        "FieldName": "bAnonymousAccount",
-        "InputType": "checkbox",
-        "ParamFieldName": "$.LoginConfig.bAnonymousAccount",
-        "DefaultValue": "true",
-        "EnumValues": {
-            "False": "false",
-            "True": "true"
-        }
+        "Description": "Sets the name of the server shown in the server browser",
+        "Keywords": "server,name,lobby,Lobby_Name",
+        "FieldName": "Lobby_Name",
+        "InputType": "text",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_Name')].Value",
+        "DefaultValue": "AMP Saleblazers Server",
+        "Placeholder": "AMP Saleblazers Server",
+        "EnumValues": {}
     },
     {
-        "DisplayName": "Game Server Login Token (GSLT)",
+        "DisplayName": "Server Password",
         "Category": "Saleblazers:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "Sets a [Steam Game Server Login Token](https://steamcommunity.com/dev/managegameservers) for the server. Use app ID 1419850 when generating the token",
-        "Keywords": "steam,server,login,token,gslt,logintoken",
-        "FieldName": "GSLT",
+        "Description": "Sets the password players need to join. Leave empty for no password",
+        "Keywords": "server,password,Lobby_Password",
+        "FieldName": "Lobby_Password",
         "InputType": "password",
-        "ParamFieldName": "$.LoginConfig.GSLT",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_Password')].Value",
         "DefaultValue": "",
-        "Placeholder": "6544F7E034119F113526E96474F559AH",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Max Players",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Sets the maximum number of players. The developer notes that more than 8 players can be unstable",
+        "Keywords": "max,players,capacity,Lobby_Capacity",
+        "FieldName": "Lobby_Capacity",
+        "InputType": "number",
+        "MinValue": "1",
+        "MaxValue": "20",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_Capacity')].Value",
+        "DefaultValue": "8",
+        "Suffix": "players",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "World Name",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Sets the name of the world save. Changing it starts or loads a different save. 1 to 20 characters",
+        "Keywords": "world,save,name,Lobby_SaveName",
+        "FieldName": "Lobby_SaveName",
+        "InputType": "text",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_SaveName')].Value",
+        "DefaultValue": "New Normal World",
+        "Placeholder": "New Normal World",
         "EnumValues": {}
     },
     {
         "DisplayName": "Advertise Server",
         "Category": "Saleblazers:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "If set, the server will be advertised in the server browser",
+        "Description": "If set, the server is listed in the server browser",
         "Keywords": "server,browser,advertise,bAdvertiseServer",
         "FieldName": "bAdvertiseServer",
         "InputType": "checkbox",
@@ -59,11 +84,11 @@
         "DisplayName": "Autosave Interval",
         "Category": "Saleblazers:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "Sets the time interval between automatic saves",
+        "Description": "Sets the time between automatic saves",
         "Keywords": "auto,save,interval,autosave,AutoSaveIntervalSeconds",
         "FieldName": "AutoSaveIntervalSeconds",
         "InputType": "number",
-        "MinValue": "0",
+        "MinValue": "60",
         "ParamFieldName": "$.LobbyConfig.AutoSaveIntervalSeconds",
         "DefaultValue": "600",
         "Placeholder": "600",
@@ -71,31 +96,893 @@
         "EnumValues": {}
     },
     {
-        "DisplayName": "Proton GE Release Version (Linux)",
-        "Category": "Updates",
-        "Subcategory": "Runtime Configuration:build:3",
-        "Description": "Sets the Proton GE [release version](https://github.com/GloriousEggroll/proton-ge-custom/releases) to install. Empty = latest. Example: GE-Proton9-1",
-        "Keywords": "proton,release,version",
-        "FieldName": "SpecificReleaseVersion",
-        "InputType": "text",
-        "ParamFieldName": "SpecificReleaseVersion",
+        "DisplayName": "Anonymous Steam Login",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "If set, the server logs into Steam anonymously. Required if no Game Server Login Token is set",
+        "Keywords": "steam,anonymous,login,bAnonymousAccount",
+        "FieldName": "bAnonymousAccount",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LoginConfig.bAnonymousAccount",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Game Server Login Token (GSLT)",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Sets a [Steam Game Server Login Token](https://steamcommunity.com/dev/managegameservers) for the server, which keeps the save folder tied to that account. Use app ID 1419850 when generating the token, and untick Anonymous Steam Login",
+        "Keywords": "steam,server,login,token,gslt",
+        "FieldName": "GSLT",
+        "InputType": "password",
+        "ParamFieldName": "$.LoginConfig.GSLT",
         "DefaultValue": "",
-        "Placeholder": "GE-Proton9-1",
+        "Placeholder": "6544F7E034119F113526E96474F559AH",
         "EnumValues": {}
+    },
+    {
+        "DisplayName": "Admin SteamIDs",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Sets the SteamID64s of players with admin rights on the server",
+        "Keywords": "admin,steam,id,AdminSteamIDs",
+        "FieldName": "AdminSteamIDs",
+        "InputType": "list",
+        "ParamFieldName": "$.AdminConfig.AdminSteamIDs",
+        "DefaultValue": "[]",
+        "Special": "array:text",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Auto Broadcast Messages",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Sets the names of the server messages (defined in ServerMessages.txt in the Saves folder) that are broadcast automatically",
+        "Keywords": "server,messages,broadcast,welcome,AutoBroadcastMessages",
+        "FieldName": "AutoBroadcastMessages",
+        "InputType": "list",
+        "ParamFieldName": "$.MessageConfig.AutoBroadcastMessages",
+        "DefaultValue": "[\"Welcome Message\"]",
+        "Special": "array:text",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Server Saved Characters",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "If set, players must use characters saved on the server rather than their own cloud characters",
+        "Keywords": "cloud,characters,server,saved,Lobby_CloudCharacters",
+        "FieldName": "Lobby_CloudCharacters",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_CloudCharacters')].Value",
+        "DefaultValue": "False",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Enable Permissions",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "If set, enables the role and area permission system. The defaults are set in the permission sections below",
+        "Keywords": "permissions,roles,Lobby_PermissionsActive",
+        "FieldName": "Lobby_PermissionsActive",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_PermissionsActive')].Value",
+        "DefaultValue": "False",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Friendly Fire",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "If set, players can damage each other",
+        "Keywords": "friendly,fire,pvp,Lobby_FriendlyFire",
+        "FieldName": "Lobby_FriendlyFire",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_FriendlyFire')].Value",
+        "DefaultValue": "False",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Keep Items on Death",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "If set, players keep their items when they die instead of dropping a death box",
+        "Keywords": "keep,items,death,deathbox,Lobby_NoDeathboxDrop",
+        "FieldName": "Lobby_NoDeathboxDrop",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_NoDeathboxDrop')].Value",
+        "DefaultValue": "False",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Pacifist Mode",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "If set, enemies only attack after being attacked",
+        "Keywords": "pacifist,enemies,peaceful,Lobby_PacifistMode",
+        "FieldName": "Lobby_PacifistMode",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_PacifistMode')].Value",
+        "DefaultValue": "False",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Individual Map Discovery",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "If set, each player uncovers the map separately",
+        "Keywords": "map,discovery,local,Lobby_LocalMapDiscovery",
+        "FieldName": "Lobby_LocalMapDiscovery",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_LocalMapDiscovery')].Value",
+        "DefaultValue": "False",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Peaceful Night",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "If set, night ghouls do not appear near players and shops",
+        "Keywords": "peaceful,night,ghouls,Lobby_PeacefulNight",
+        "FieldName": "Lobby_PeacefulNight",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_PeacefulNight')].Value",
+        "DefaultValue": "False",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Lethal Hunger and Thirst",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "If set, hunger and thirst can kill players. Otherwise they stop at 1 HP",
+        "Keywords": "lethal,hunger,thirst,Lobby_LethalHungerThirst",
+        "FieldName": "Lobby_LethalHungerThirst",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_LethalHungerThirst')].Value",
+        "DefaultValue": "False",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Lethal Cold",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "If set, cold can kill players. Otherwise it stops at 1 HP",
+        "Keywords": "lethal,cold,temperature,Lobby_LethalCold",
+        "FieldName": "Lobby_LethalCold",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_LethalCold')].Value",
+        "DefaultValue": "False",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Building Integrity",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "If set, building height is limited by supports",
+        "Keywords": "building,integrity,structure,Lobby_BuildingIntegrity",
+        "FieldName": "Lobby_BuildingIntegrity",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_BuildingIntegrity')].Value",
+        "DefaultValue": "True",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Item Durability",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "If set, items lose durability with use",
+        "Keywords": "item,durability,Lobby_ItemDurability",
+        "FieldName": "Lobby_ItemDurability",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_ItemDurability')].Value",
+        "DefaultValue": "True",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Armor Durability",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "If set, armor degrades when the player dies",
+        "Keywords": "armor,durability,Lobby_ArmorDurability",
+        "FieldName": "Lobby_ArmorDurability",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_ArmorDurability')].Value",
+        "DefaultValue": "False",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Enemy Damage Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "Sets the multiplier for damage dealt by enemies",
+        "Keywords": "enemy,damage,multiplier,Lobby_EnemyDamageMod",
+        "FieldName": "Lobby_EnemyDamageMod",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_EnemyDamageMod')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Player Damage Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "Sets the multiplier for damage dealt by players",
+        "Keywords": "player,damage,multiplier,Lobby_PlayerDamageMod",
+        "FieldName": "Lobby_PlayerDamageMod",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_PlayerDamageMod')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Hit Stun Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "Sets the multiplier for hit stun caused by player attacks",
+        "Keywords": "hit,stun,multiplier,Lobby_HitStunModifier",
+        "FieldName": "Lobby_HitStunModifier",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_HitStunModifier')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Item Density Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "Sets the multiplier for how many items spawn in containers",
+        "Keywords": "item,density,loot,multiplier,Lobby_ItemDensityMod",
+        "FieldName": "Lobby_ItemDensityMod",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_ItemDensityMod')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Player XP Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "Sets the multiplier for player XP gain",
+        "Keywords": "player,xp,experience,multiplier,Lobby_PlayerXPGainMod",
+        "FieldName": "Lobby_PlayerXPGainMod",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_PlayerXPGainMod')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Totem Unlock Cost Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "Sets the multiplier for totem unlock costs. 0 disables totem unlocks",
+        "Keywords": "totem,unlock,cost,multiplier,Lobby_TotemUnlockMod",
+        "FieldName": "Lobby_TotemUnlockMod",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_TotemUnlockMod')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Rebirth Cost Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "Sets the multiplier for rebirth costs",
+        "Keywords": "rebirth,cost,multiplier,Lobby_RebirthCostMod",
+        "FieldName": "Lobby_RebirthCostMod",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_RebirthCostMod')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Hunger and Thirst Rate Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "Sets the multiplier for how fast hunger and thirst drain",
+        "Keywords": "hunger,thirst,rate,multiplier,Lobby_HungerThirstRateMod",
+        "FieldName": "Lobby_HungerThirstRateMod",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_HungerThirstRateMod')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Research Cost Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Gameplay:sports_esports:2",
+        "Description": "Sets the multiplier for research costs",
+        "Keywords": "research,cost,multiplier,Lobby_ResearchCost",
+        "FieldName": "Lobby_ResearchCost",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_ResearchCost')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Invincible Shop",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Shop:storefront:3",
+        "Description": "If set, shop items cannot be damaged",
+        "Keywords": "invincible,shop",
+        "FieldName": "Lobby_InvincibleShop",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_InvincibleShop')].Value",
+        "DefaultValue": "False",
+        "EnumValues": {
+            "False": "False",
+            "True": "True"
+        }
+    },
+    {
+        "DisplayName": "Shop XP Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Shop:storefront:3",
+        "Description": "Sets the multiplier for shop XP gain",
+        "Keywords": "shop,xp,multiplier,Lobby_ShopXPGainMod",
+        "FieldName": "Lobby_ShopXPGainMod",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_ShopXPGainMod')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Customer Budget Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Shop:storefront:3",
+        "Description": "Sets the multiplier for starting customer budgets",
+        "Keywords": "customer,budget,multiplier,Lobby_CustomerBudgetMod",
+        "FieldName": "Lobby_CustomerBudgetMod",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_CustomerBudgetMod')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Customer Need Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Shop:storefront:3",
+        "Description": "Sets the multiplier for how fast customer needs drain",
+        "Keywords": "customer,need,multiplier,Lobby_CustomerNeedMod",
+        "FieldName": "Lobby_CustomerNeedMod",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_CustomerNeedMod')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Customer Rating Multiplier",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Shop:storefront:3",
+        "Description": "Sets how harshly customers review shops",
+        "Keywords": "customer,rating,review,multiplier,Lobby_CustomerRatingMod",
+        "FieldName": "Lobby_CustomerRatingMod",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.LobbyConfig.SerializedOptions.Options[?(@.Key=='Lobby_CustomerRatingMod')].Value",
+        "DefaultValue": "1",
+        "Placeholder": "1",
+        "Suffix": "x",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Manage Permissions",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default global permission for players when permissions are enabled: manage permissions",
+        "Keywords": "global,permission,bCanManagePermissions",
+        "FieldName": "Global_bCanManagePermissions",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.bCanManagePermissions",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Manage Role Assignments",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default global permission for players when permissions are enabled: manage role assignments",
+        "Keywords": "global,permission,bCanManageAssignments",
+        "FieldName": "Global_bCanManageAssignments",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.bCanManageAssignments",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Kick Players",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default global permission for players when permissions are enabled: kick players",
+        "Keywords": "global,permission,bCanKick",
+        "FieldName": "Global_bCanKick",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.bCanKick",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Ban Players",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default global permission for players when permissions are enabled: ban players",
+        "Keywords": "global,permission,bCanBan",
+        "FieldName": "Global_bCanBan",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.bCanBan",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Unban Players",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default global permission for players when permissions are enabled: unban players",
+        "Keywords": "global,permission,bCanUnBan",
+        "FieldName": "Global_bCanUnBan",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.bCanUnBan",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Manage Areas",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default global permission for players when permissions are enabled: manage areas",
+        "Keywords": "global,permission,bCanManageAreas",
+        "FieldName": "Global_bCanManageAreas",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.bCanManageAreas",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Claim Areas",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default global permission for players when permissions are enabled: claim areas",
+        "Keywords": "global,permission,bCanClaimAreas",
+        "FieldName": "Global_bCanClaimAreas",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.bCanClaimAreas",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Block Totem Teleportation",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default global permission for players when permissions are enabled: block totem teleportation",
+        "Keywords": "global,permission,bBanTotemTeleportation",
+        "FieldName": "Global_bBanTotemTeleportation",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.bBanTotemTeleportation",
+        "DefaultValue": "false",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Block Map Pings",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default global permission for players when permissions are enabled: block map pings",
+        "Keywords": "global,permission,bBanMapPing",
+        "FieldName": "Global_bBanMapPing",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.bBanMapPing",
+        "DefaultValue": "false",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Block World Pings",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default global permission for players when permissions are enabled: block world pings",
+        "Keywords": "global,permission,bBanWorldPing",
+        "FieldName": "Global_bBanWorldPing",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.bBanWorldPing",
+        "DefaultValue": "false",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Totem Teleport Cooldown",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default cooldown between totem teleports for players when permissions are enabled. 0 = no cooldown",
+        "Keywords": "global,permission,totem,teleport,cooldown,totemTeleportationCooldown",
+        "FieldName": "Global_totemTeleportationCooldown",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.totemTeleportationCooldown",
+        "DefaultValue": "0",
+        "Suffix": "seconds",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Banned Craft Stations",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "Default craft stations players cannot use when permissions are enabled, as a bitmask of station flags (see the developer's dedicated server guide). 0 = none banned",
+        "Keywords": "global,permission,craft,stations,bannedCraftStations",
+        "FieldName": "Global_bannedCraftStations",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.GlobalPermissionConfig.DefaulPermissions.bannedCraftStations",
+        "DefaultValue": "0",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Override Controllability",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Global Permissions:admin_panel_settings:4",
+        "Description": "If set, only the permissions listed in DedicatedServerConfig.json under ControllablePermissions can be changed in game",
+        "Keywords": "global,permission,controllability,bOverrideControllability",
+        "FieldName": "Global_bOverrideControllability",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.GlobalPermissionConfig.bOverrideControllability",
+        "DefaultValue": "false",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Manage Permissions",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: manage permissions",
+        "Keywords": "area,permission,bCanManagePermissions",
+        "FieldName": "Area_bCanManagePermissions",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanManagePermissions",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Manage Role Assignments",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: manage role assignments",
+        "Keywords": "area,permission,bCanManageAssignments",
+        "FieldName": "Area_bCanManageAssignments",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanManageAssignments",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Interact",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: interact",
+        "Keywords": "area,permission,bCanInteract",
+        "FieldName": "Area_bCanInteract",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanInteract",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Pick Up",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: pick up",
+        "Keywords": "area,permission,bCanPickup",
+        "FieldName": "Area_bCanPickup",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanPickup",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Place",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: place",
+        "Keywords": "area,permission,bCanPlace",
+        "FieldName": "Area_bCanPlace",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanPlace",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Build",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: build",
+        "Keywords": "area,permission,bCanBuild",
+        "FieldName": "Area_bCanBuild",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanBuild",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Dismantle",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: dismantle",
+        "Keywords": "area,permission,bCanDismantle",
+        "FieldName": "Area_bCanDismantle",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanDismantle",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Access Containers",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: access containers",
+        "Keywords": "area,permission,bCanAccessContainer",
+        "FieldName": "Area_bCanAccessContainer",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanAccessContainer",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Fast Travel",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: fast travel",
+        "Keywords": "area,permission,bCanFastTravel",
+        "FieldName": "Area_bCanFastTravel",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanFastTravel",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Throw",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: throw",
+        "Keywords": "area,permission,bCanThrow",
+        "FieldName": "Area_bCanThrow",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanThrow",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Damage Players",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: damage players",
+        "Keywords": "area,permission,bCanDamagePlayer",
+        "FieldName": "Area_bCanDamagePlayer",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanDamagePlayer",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Damage AI",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: damage ai",
+        "Keywords": "area,permission,bCanDamageAI",
+        "FieldName": "Area_bCanDamageAI",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanDamageAI",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Damage Items",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: damage items",
+        "Keywords": "area,permission,bCanDamageItem",
+        "FieldName": "Area_bCanDamageItem",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanDamageItem",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Damage Shops",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default permission in claimed areas when permissions are enabled: damage shops",
+        "Keywords": "area,permission,bCanDamageShop",
+        "FieldName": "Area_bCanDamageShop",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.bCanDamageShop",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Shop Management Level",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "Default shop management level in claimed areas when permissions are enabled",
+        "Keywords": "area,permission,shop,management,shopManagementLevel",
+        "FieldName": "Area_shopManagementLevel",
+        "InputType": "number",
+        "MinValue": "0",
+        "ParamFieldName": "$.AreaPermissionConfig.DefaulPermissions.shopManagementLevel",
+        "DefaultValue": "5",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Override Controllability",
+        "Category": "Saleblazers:stadia_controller",
+        "Subcategory": "Area Permissions:fence:5",
+        "Description": "If set, only the area permissions listed in DedicatedServerConfig.json under ControllablePermissions can be changed in game",
+        "Keywords": "area,permission,controllability,bOverrideControllability",
+        "FieldName": "Area_bOverrideControllability",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.AreaPermissionConfig.bOverrideControllability",
+        "DefaultValue": "false",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
     },
     {
         "DisplayName": "Server Branch",
         "Category": "Updates",
         "Subcategory": "Steam Downloads:download",
         "Description": "Sets the server branch to install. Update the server after switching branches",
-        "Keywords": "server,branch,depot,public,beta,experimental",
+        "Keywords": "server,branch,public,experimental,legacy",
         "FieldName": "ServerBranch",
         "InputType": "enum",
         "ParamFieldName": "ServerBranch",
         "DefaultValue": "public",
         "EnumValues": {
             "public": "Public (default)",
-            "experimental": "Experimental"
+            "experimental": "Experimental",
+            "legacy": "Legacy (pre Immersive Patch)"
         }
     }
 ]
