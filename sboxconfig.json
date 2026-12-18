@@ -50,8 +50,9 @@
         "FieldName": "game",
         "InputType": "enum",
         "ParamFieldName": "game",
-        "DefaultValue": "facepunch.walker",
+        "DefaultValue": "facepunch.sandbox",
         "EnumValues": {
+            "facepunch.sandbox": "Sandbox",
             "softsplit.sandbox": "Sandbox Classic",
             "fish.deathcard": "Death Card",
             "facepunch.walker": "Walker",
@@ -138,7 +139,7 @@
         "FieldName": "map",
         "InputType": "enum",
         "ParamFieldName": "map",
-        "DefaultValue": "",
+        "DefaultValue": "facepunch.flatgrass",
         "EnumValues": {
             "": "--None--",
             "facepunch.construct23": "Construct 23",

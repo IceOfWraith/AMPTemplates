@@ -1,4 +1,4 @@
-Meta.DisplayName=s&box [bot]
+Meta.DisplayName=s&box
 Meta.Description=s&box Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=229c6ce6-cf11-4f73-86c9-e56aabfdb411
+Meta.AppConfigId=d2a08605-49ed-405b-9683-b5afaf8f89ca
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
@@ -83,7 +83,7 @@ App.ApplicationReadyMode=RegexMatch
 Console.FilterMatchRegex=\e\[(\d+;)*(\d+)?[ABCDHJKfmsu]|\e\[?[?\>\=\da-z]+
 Console.FilterMatchReplacement=
 Console.ThrowawayMessageRegex=^(WARNING|ERROR): Shader.+$
-Console.AppReadyRegex=^[\d:]+ Generic\s+Load Complete$
+Console.AppReadyRegex=^[\d:]+ Generic\s+Server started!
 Console.UserJoinRegex=^[\d:]+ GameMenu '(?<username>.+?)' has joined the game$
 Console.UserLeaveRegex=^[\d:]+ GameMenu '(?<username>.+?)' has left the game$
 Console.UserChatRegex=^[\d:]+ GameMenu (?<username>.+?): (?<message>.*)$
