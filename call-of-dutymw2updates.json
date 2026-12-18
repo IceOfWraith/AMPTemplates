@@ -19,7 +19,7 @@
         "UpdateSourceData": "10190",
         "UpdateSourceArgs": "10190",
         "ForceDownloadPlatform": "Windows",
-        "SkipOnFailure": false
+        "SkipOnFailure": true
     },
     {
         "UpdateStageName": "IW4x Launcher Download",
@@ -71,7 +71,7 @@
         "UpdateStageName": "Config File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/236dd17c07dd9dcdb2511a32ddafdbbaee685191/call-of-dutymw2server.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/call-of-dutymw2server.cfg",
         "UpdateSourceArgs": "server.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}userraw",
         "OverwriteExistingFiles": false,
