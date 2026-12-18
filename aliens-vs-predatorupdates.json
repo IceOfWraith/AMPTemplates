@@ -23,14 +23,14 @@
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "Executable",
         "UpdateSourceData": "/bin/bash",
-        "UpdateSourceArgs": "-c \"cp -f \\\"{{$FullBaseDir}}steamclient.dll\\\" \\\"{{$FullBaseDir}}Steamclient.dll\\\"\"",
+        "UpdateSourceArgs": "-c \"[ \\\"{{$FullBaseDir}}steamclient.dll\\\" -ef \\\"{{$FullBaseDir}}Steamclient.dll\\\" ] || cp -f \\\"{{$FullBaseDir}}steamclient.dll\\\" \\\"{{$FullBaseDir}}Steamclient.dll\\\"\"",
         "SkipOnFailure": false
     },
     {
         "UpdateStageName": "Default.cfg Template File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/613ca9385a30c44b9211c248c7ea2880995d0400/aliens-vs-predatordefault.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/aliens-vs-predatordefault.cfg",
         "UpdateSourceArgs": "AMP_default.cfg",
         "UpdateSourceTarget": "{{$FullRootDir}}",
         "OverwriteExistingFiles": true,
