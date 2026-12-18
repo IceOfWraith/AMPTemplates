@@ -118,7 +118,7 @@
         "UpdateStageName": "nebula.cfg File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/652d1950ad2611207b70c9244eb24aaf74af85b4/dyson-sphere-programnebula.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dyson-sphere-programnebula.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}BepInEx/config",
         "UpdateSourceArgs": "nebula.cfg",
         "OverwriteExistingFiles": false,
@@ -128,7 +128,7 @@
         "UpdateStageName": "nebulaGameDescSettings.cfg File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/652d1950ad2611207b70c9244eb24aaf74af85b4/dyson-sphere-programnebulagds.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dyson-sphere-programnebulagds.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}BepInEx/config",
         "UpdateSourceArgs": "nebulaGameDescSettings.cfg",
         "OverwriteExistingFiles": false,
@@ -138,7 +138,7 @@
         "UpdateStageName": "Save Directory Creation",
         "UpdateSourcePlatform": "Windows",
         "UpdateSource": "CreateDirectory",
-        "UpdateSourceArgs": "{{$FullRootDir}}userprofile/Documents/Dyson Sphere Program/Save",
+        "UpdateSourceArgs": "{{$FullBaseDir}}userprofile/Documents/Dyson Sphere Program/Save",
         "SkipOnFailure": false
     },
     {
@@ -162,7 +162,7 @@
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "Executable",
         "UpdateSourceData": "/bin/bash",
-        "UpdateSourceArgs": "-c \"t=\\\"{{$FullRootDir}}userprofile/Documents/Dyson Sphere Program\\\"; d=\\\"{{$FullRootDir}}.wine/drive_c/users/$(id -un)/Documents\\\"; mkdir -p \\\"$t\\\"; [[ -L \\\"$d\\\" ]] && rm -f \\\"$d\\\"; mkdir -p \\\"$d\\\"; l=\\\"$d/Dyson Sphere Program\\\"; if [[ -d \\\"$l\\\" && ! -L \\\"$l\\\" ]]; then cp -an \\\"$l/.\\\" \\\"$t/\\\" && rm -rf \\\"$l\\\"; fi; ln -sfn \\\"$t\\\" \\\"$l\\\"\"",
+        "UpdateSourceArgs": "-c \"t=\\\"{{$FullBaseDir}}userprofile/Documents/Dyson Sphere Program\\\"; d=\\\"{{$FullRootDir}}.wine/drive_c/users/$(id -un)/Documents\\\"; mkdir -p \\\"$t\\\"; [[ -L \\\"$d\\\" ]] && rm -f \\\"$d\\\"; mkdir -p \\\"$d\\\"; l=\\\"$d/Dyson Sphere Program\\\"; if [[ -d \\\"$l\\\" && ! -L \\\"$l\\\" ]]; then cp -an \\\"$l/.\\\" \\\"$t/\\\" && rm -rf \\\"$l\\\"; fi; ln -sfn \\\"$t\\\" \\\"$l\\\"\"",
         "SkipOnFailure": false
     }
 ]
