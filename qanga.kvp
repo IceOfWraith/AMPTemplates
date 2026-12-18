@@ -1,4 +1,4 @@
-Meta.DisplayName=QANGA
+Meta.DisplayName=QANGA [bot]
 Meta.Description=QANGA Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=773ad2c9-d5f1-4ec2-801a-683e4a1d28d1
+Meta.AppConfigId=142d22b7-6920-452d-960b-56ff7a461865
 Meta.ImportableExtensions=[]
 App.DisplayName=QANGA
 App.RootDir=./qanga/
