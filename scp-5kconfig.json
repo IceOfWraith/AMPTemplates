@@ -77,20 +77,6 @@
         "EnumValues": {}
     },
     {
-        "DisplayName": "RCON Password",
-        "Category": "SCP: 5K:stadia_controller",
-        "Subcategory": "Server:dns:1",
-        "Description": "Sets the RCON password. RCON is disabled while this is empty",
-        "Keywords": "rcon,password,remote",
-        "FieldName": "RCONPassword",
-        "InputType": "password",
-        "ParamFieldName": "rcon",
-        "IncludeInCommandLine": true,
-        "SkipIfEmpty": true,
-        "DefaultValue": "",
-        "EnumValues": {}
-    },
-    {
         "DisplayName": "Server Map List",
         "Category": "SCP: 5K:stadia_controller",
         "Subcategory": "Server:dns:1",

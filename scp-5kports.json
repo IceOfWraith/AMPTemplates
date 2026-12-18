@@ -18,6 +18,6 @@
         "Port": 7778,
         "Ref": "RCONPort",
         "Name": "RCON Port",
-        "Description": "Port used for RCON, when an RCON password is set"
+        "Description": "Port used for RCON (Source RCON protocol). AMP connects to it for console commands"
     }
 ]
