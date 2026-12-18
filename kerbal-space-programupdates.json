@@ -1,0 +1,79 @@
+[
+    {
+        "UpdateStageName": ".NET Runtime Download",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"cd '{{$FullRootDir}}' && if [ '{{ServerBuild}}' = nightly ]; then R=10.0; else R=6.0; fi; case $(uname -m) in aarch64|arm64) A=arm64;; *) A=x64;; esac; V=$(wget -qO- https://builds.dotnet.microsoft.com/dotnet/release-metadata/$R/releases.json | jq -r '.[\\\"latest-runtime\\\"]'); if [[ ! $V =~ ^[0-9]+\\.[0-9]+\\.[0-9]+$ ]]; then echo Could not determine the latest .NET $R runtime version; exit 1; fi; if [ -x dotnet/dotnet ] && dotnet/dotnet --list-runtimes | grep -q 'Microsoft.NETCore.App '$V' '; then echo .NET Runtime v$V already installed. Skipping; exit 0; fi; rm -f dotnet.tar.gz; wget -qO dotnet.tar.gz https://builds.dotnet.microsoft.com/dotnet/Runtime/$V/dotnet-runtime-$V-linux-$A.tar.gz || { echo Download failed from the Microsoft CDN. This is a fault with the CDN, not AMP. Aborting; exit 1; }; rm -rf dotnet && mkdir -p dotnet && tar -xzf dotnet.tar.gz -C dotnet && rm -f dotnet.tar.gz && echo .NET Runtime v$V downloaded\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": ".NET Runtime Download",
+        "UpdateSourcePlatform": "Windows",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "powershell.exe",
+        "UpdateSourceArgs": "-NoProfile -Command \"$ProgressPreference='SilentlyContinue'; [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12; Set-Location -LiteralPath '{{$FullRootDir}}'; if ('{{ServerBuild}}' -eq 'nightly') { $R='10.0' } else { $R='6.0' }; $V=(Invoke-RestMethod -UseBasicParsing -Uri ('https://builds.dotnet.microsoft.com/dotnet/release-metadata/' + $R + '/releases.json')).'latest-runtime'; if ($V -notmatch '^\\d+\\.\\d+\\.\\d+$') { Write-Output ('Could not determine the latest .NET ' + $R + ' runtime version'); exit 1 }; if ((Test-Path 'dotnet/dotnet.exe') -and ((& 'dotnet/dotnet.exe' --list-runtimes) -match ('^Microsoft\\.NETCore\\.App ' + [regex]::Escape($V) + ' '))) { Write-Output ('.NET Runtime v' + $V + ' already installed. Skipping'); exit 0 }; try { Invoke-WebRequest -UseBasicParsing -Uri ('https://builds.dotnet.microsoft.com/dotnet/Runtime/' + $V + '/dotnet-runtime-' + $V + '-win-x64.zip') -OutFile 'dotnet.zip' -ErrorAction Stop } catch { Write-Output 'Download failed from the Microsoft CDN. This is a fault with the CDN, not AMP. Aborting'; exit 1 }; Remove-Item -Path 'dotnet' -Recurse -Force -ErrorAction SilentlyContinue; Expand-Archive -Path 'dotnet.zip' -DestinationPath 'dotnet' -Force; Remove-Item -Path 'dotnet.zip' -Force; Write-Output ('.NET Runtime v' + $V + ' downloaded')\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "LMP Server Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "GithubRelease",
+        "UpdateSourceArgs": "LunaMultiplayer/LunaMultiplayer",
+        "UpdateSourceData": "LunaMultiplayer-Server-Release.zip",
+        "UpdateSourceTarget": "{{$FullRootDir}}",
+        "UnzipUpdateSource": true,
+        "OverwriteExistingFiles": true,
+        "DeleteAfterExtract": true,
+        "UpdateSourceConditionSetting": "ServerBuild",
+        "UpdateSourceConditionValue": "release",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "LMP Nightly Server Download",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"cd '{{$FullRootDir}}' && U=$(wget -qO- 'https://api.github.com/repos/LunaMultiplayer/LunaMultiplayer/releases?per_page=20' | jq -r '[.[].assets[] | select(.name == \\\"LunaMultiplayer-Server-any-Release.zip\\\") | .browser_download_url][0] // empty'); if [ -z \\\"$U\\\" ]; then echo No nightly server build found; exit 1; fi; rm -f lmp-server.zip; wget -qO lmp-server.zip $U && echo Downloaded $U\"",
+        "UpdateSourceConditionSetting": "ServerBuild",
+        "UpdateSourceConditionValue": "nightly",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "LMP Nightly Server Download",
+        "UpdateSourcePlatform": "Windows",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "powershell.exe",
+        "UpdateSourceArgs": "-NoProfile -Command \"$ProgressPreference='SilentlyContinue'; [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12; Set-Location -LiteralPath '{{$FullRootDir}}'; $U=((Invoke-RestMethod -UseBasicParsing -Uri 'https://api.github.com/repos/LunaMultiplayer/LunaMultiplayer/releases?per_page=20') | ForEach-Object { $_ } | ForEach-Object { $_.assets } | Where-Object { $_.name -eq 'LunaMultiplayer-Server-any-Release.zip' } | Select-Object -First 1).browser_download_url; if (-not $U) { Write-Output 'No nightly server build found'; exit 1 }; try { Invoke-WebRequest -UseBasicParsing -Uri $U -OutFile 'lmp-server.zip' -ErrorAction Stop } catch { Write-Output 'Nightly server download failed. Aborting'; exit 1 }; Write-Output ('Downloaded ' + $U)\"",
+        "UpdateSourceConditionSetting": "ServerBuild",
+        "UpdateSourceConditionValue": "nightly",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "LMP Nightly Server Extract",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "ExtractArchive",
+        "UpdateSourceData": "{{$FullRootDir}}lmp-server.zip",
+        "UpdateSourceTarget": "{{$FullRootDir}}",
+        "OverwriteExistingFiles": true,
+        "DeleteAfterExtract": true,
+        "UpdateSourceConditionSetting": "ServerBuild",
+        "UpdateSourceConditionValue": "nightly",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Start Server To Generate Config Files",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "StartApplication"
+    },
+    {
+        "UpdateStageName": "Wait For Server Start",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "WaitForStartupComplete"
+    },
+    {
+        "UpdateStageName": "Stop Server",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "ShutdownApplication"
+    }
+]
