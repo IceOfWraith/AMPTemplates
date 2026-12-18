@@ -7,13 +7,6 @@
         "Description": "Port for game traffic"
     },
     {
-        "Protocol": "UDP",
-        "Port": 27015,
-        "Ref": "SteamQueryPort",
-        "Name": "Steam Query Port",
-        "Description": "Port for the Steam server list. The server always uses 27015"
-    },
-    {
         "Protocol": "TCP",
         "Port": 8080,
         "Ref": "RPCPort",
