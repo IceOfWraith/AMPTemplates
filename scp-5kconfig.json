@@ -70,6 +70,7 @@
         "FieldName": "MapRotation",
         "InputType": "text",
         "ParamFieldName": "maprotation",
+        "IncludeInCommandLine": true,
         "SkipIfEmpty": true,
         "DefaultValue": "",
         "Placeholder": "Area12_PersistentLevel,M_Area12_Part2",
@@ -84,6 +85,7 @@
         "FieldName": "RCONPassword",
         "InputType": "password",
         "ParamFieldName": "rcon",
+        "IncludeInCommandLine": true,
         "SkipIfEmpty": true,
         "DefaultValue": "",
         "EnumValues": {}
