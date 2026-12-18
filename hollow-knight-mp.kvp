@@ -1,4 +1,4 @@
-Meta.DisplayName=Hollow Knight MP Mod
+Meta.DisplayName=Hollow Knight MP Mod [bot]
 Meta.Description=Hollow Knight MP Dedicated Server Mod
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=647e3f14-0491-47c8-b89f-016e10136268
+Meta.AppConfigId=82668a4c-3cb2-46bd-abd2-de927bc4d88b
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Hollow Knight MP Mod
