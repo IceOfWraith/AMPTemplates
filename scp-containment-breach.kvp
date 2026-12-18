@@ -1,4 +1,4 @@
-Meta.DisplayName=SCP: Containment Breach Multiplayer [bot]
+Meta.DisplayName=SCP: Containment Breach Multiplayer
 Meta.Description=SCP: Containment Breach Multiplayer Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=a7157487-c531-4889-815e-99fa1ce6a540
+Meta.AppConfigId=9e2bd2aa-0996-4925-94a7-67763fc810fa
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=SCP: Containment Breach Multiplayer
@@ -34,7 +34,7 @@ App.SteamWorkshopDownloadLocation=
 App.ExecutableWin=1801280\server.exe
 App.ExecutableLinux=/bin/bash
 App.WorkingDir=1801280
-App.LinuxCommandLineArgs=-c "log=\"serverlogs/$(LC_ALL=C date '+%d %b %Y').txt\"; mkdir -p serverlogs; echo \"Following $log\"; tail -n0 -F \"$log\" & tpid=$!; /usr/bin/xvfb-run -a /usr/bin/wine server.exe & pid=$!; trap 'kill $pid $tpid 2>/dev/null' TERM INT; wait $pid; kill $tpid 2>/dev/null" amp-launch
+App.LinuxCommandLineArgs=-c "mkdir -p serverlogs; for d in yesterday today tomorrow; do set -- \"$@\" \"serverlogs/$(LC_ALL=C date -d $d '+%d %b %Y').txt\"; done; tail -q -n0 -F \"$@\" 2>/dev/null & tpid=$!; /usr/bin/xvfb-run -a /usr/bin/wine server.exe & pid=$!; trap 'kill $pid $tpid 2>/dev/null' TERM INT; wait $pid; kill $tpid 2>/dev/null" amp-launch
 App.WindowsCommandLineArgs=
 App.CommandLineArgs={{$PlatformArgs}}
 App.UseLinuxIOREDIR=False
