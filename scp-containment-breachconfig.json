@@ -1,7 +1,7 @@
 [
     {
         "DisplayName": "Server Name",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "Sets the name of the server shown in the server list",
         "Keywords": "server,name,hostname",
@@ -15,7 +15,7 @@
     },
     {
         "DisplayName": "Description",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "Sets the server description shown in the server list. Supports the %...% text formatting described in the server's ServerConfig folder",
         "Keywords": "server,description",
@@ -29,7 +29,7 @@
     },
     {
         "DisplayName": "Game State",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "Sets the game state shown in a coloured oval in the server list",
         "Keywords": "gamestate,server,game,state",
@@ -44,7 +44,7 @@
     },
     {
         "DisplayName": "Server Password",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "Sets the password required to join the server. Empty means no password",
         "Keywords": "server,password",
@@ -58,7 +58,7 @@
     },
     {
         "DisplayName": "RCON Password",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "Sets the password players use to gain admin rights in-game. Empty disables admin login",
         "Keywords": "rcon,password,rconpassword,admin",
@@ -72,7 +72,7 @@
     },
     {
         "DisplayName": "Player Limit",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "Sets the maximum number of players that can be connected at one time",
         "Keywords": "max,maximum,players,limit,maxplayers",
@@ -90,7 +90,7 @@
     },
     {
         "DisplayName": "Steam Authentication",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "If set, players are authenticated through Steam when they connect",
         "Keywords": "steam,auth,authentication,steam_auth",
@@ -107,7 +107,7 @@
     },
     {
         "DisplayName": "Use Central Server",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "If set, the server registers with the game's central server. Otherwise it uses the Steam game server API, which requires Steam",
         "Keywords": "central,server,centralserver",
@@ -124,7 +124,7 @@
     },
     {
         "DisplayName": "Central Server TCP Requests",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "If set, the server sends TCP instead of UDP requests to the central server on incoming connections",
         "Keywords": "central,server,tcp,request,centralservertcprequest",
@@ -141,7 +141,7 @@
     },
     {
         "DisplayName": "Disable Auth Key",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "If set, the auth key check on incoming connections is disabled",
         "Keywords": "disable,auth,key,disableauthkey",
@@ -158,7 +158,7 @@
     },
     {
         "DisplayName": "Loading Screen Website",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "Sets a website URL shown to players while they load into the server",
         "Keywords": "menu,html,website,loading,menuhtml",
@@ -172,7 +172,7 @@
     },
     {
         "DisplayName": "Restart Screen Website",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "Sets a website URL shown to players while the server restarts",
         "Keywords": "restart,menu,html,website,restartmenuhtml",
@@ -186,7 +186,7 @@
     },
     {
         "DisplayName": "Connection Timeout",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "Sets the time without traffic after which a player is disconnected",
         "Keywords": "timeout",
@@ -204,7 +204,7 @@
     },
     {
         "DisplayName": "Tick Rate",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "Sets the server tick rate. Higher values give better synchronisation of NPCs, items, players, chat, doors and events, at a higher CPU cost",
         "Keywords": "tickrate,tick,rate",
@@ -226,7 +226,7 @@
     },
     {
         "DisplayName": "Full Synchronization",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "If set, full synchronisation is enabled. Required for the player settings in ServerConfig/game.ini to take effect",
         "Keywords": "full,sync,synchronization,fullsync",
@@ -242,25 +242,8 @@
         }
     },
     {
-        "DisplayName": "Disable Logs",
-        "Category": "SCP: Containment Breach:stadia_controller",
-        "Subcategory": "Server:dns:1",
-        "Description": "If set, the server does not write log files",
-        "Keywords": "logs,off,disable,logsoff",
-        "FieldName": "logsoff",
-        "InputType": "checkbox",
-        "IsFlagArgument": false,
-        "ParamFieldName": "logsoff",
-        "IncludeInCommandLine": false,
-        "DefaultValue": "0",
-        "EnumValues": {
-            "False": "0",
-            "True": "1"
-        }
-    },
-    {
         "DisplayName": "Disable Log Timestamps",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "If set, timestamps are left out of the log",
         "Keywords": "disable,timestamp,log,disabletimestamp",
@@ -277,7 +260,7 @@
     },
     {
         "DisplayName": "Difficulty",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "Sets the difficulty level",
         "Keywords": "difficulty,level",
@@ -295,7 +278,7 @@
     },
     {
         "DisplayName": "Map Size",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "Sets the size of randomly generated maps",
         "Keywords": "map,size,mapsize",
@@ -312,7 +295,7 @@
     },
     {
         "DisplayName": "Map Seed",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "Sets the map seed. Empty means a random seed",
         "Keywords": "map,seed,mapseed",
@@ -326,7 +309,7 @@
     },
     {
         "DisplayName": "Custom Map",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "Sets a .cbmap2 map file to load instead of a randomly generated map",
         "Keywords": "custom,map,custommap,cbmap2",
@@ -341,7 +324,7 @@
     },
     {
         "DisplayName": "Gravity",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "Sets the gravity. Lower values make jumps higher. Avoid high values",
         "Keywords": "gravity",
@@ -357,7 +340,7 @@
     },
     {
         "DisplayName": "Allow Jumping",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "If set, players can jump",
         "Keywords": "jump,mode,allow,jumpmode",
@@ -374,7 +357,7 @@
     },
     {
         "DisplayName": "Keep Inventory",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "If set, players keep their items when they die",
         "Keywords": "keep,inventory,keepinventory",
@@ -391,7 +374,7 @@
     },
     {
         "DisplayName": "Camera Shake On Damage",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "If set, the camera shakes when a player takes damage",
         "Keywords": "camera,shake,damage,camerashakeondamage",
@@ -408,7 +391,7 @@
     },
     {
         "DisplayName": "Enable Intro",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "If set, the intro sequence is played",
         "Keywords": "intro,enabled,introenabled",
@@ -425,7 +408,7 @@
     },
     {
         "DisplayName": "Minimum Players To Start",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "Sets the number of players required before a round starts",
         "Keywords": "min,minimum,players,start,minplayerstostart",
@@ -442,7 +425,7 @@
     },
     {
         "DisplayName": "Rounds Per Start",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "Sets how many rounds are played before the server restarts the game",
         "Keywords": "rounds,limit,start,roundslimitperstart",
@@ -459,7 +442,7 @@
     },
     {
         "DisplayName": "Reset Timer After Connect",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "If set, the round timer is reset when a player connects",
         "Keywords": "reset,timer,connect,resettimerafterconnect",
@@ -476,7 +459,7 @@
     },
     {
         "DisplayName": "Long Culling",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "If set, objects are culled over a longer distance",
         "Keywords": "long,culling,longculling",
@@ -493,7 +476,7 @@
     },
     {
         "DisplayName": "Event Probability",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "Sets the probability of random events. Empty means a random value",
         "Keywords": "event,probability,eventprob",
@@ -507,7 +490,7 @@
     },
     {
         "DisplayName": "SCP-173 Blink Duration",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "Sets how long the forced blink (black screen) near SCP-173 lasts. Empty uses the server default (600)",
         "Keywords": "blink,timer,173,globalblinktimer",
@@ -523,7 +506,7 @@
     },
     {
         "DisplayName": "SCP-173 Blink Interval",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Gameplay:sports_esports:2",
         "Description": "Sets the time between forced blinks near SCP-173. Empty uses the server default (8000)",
         "Keywords": "blink,timer,interval,173,globalblinktimerinterval",
@@ -539,7 +522,7 @@
     },
     {
         "DisplayName": "Breach Mode",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Breach Mode:skull:3",
         "Description": "If set, the Breach game mode is enabled",
         "Keywords": "breach,game,mode,gamemode",
@@ -556,7 +539,7 @@
     },
     {
         "DisplayName": "Breach Light",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Breach Mode:skull:3",
         "Description": "If set, the facility is lit in Breach mode. Not recommended",
         "Keywords": "breach,light,breachlight",
@@ -573,7 +556,7 @@
     },
     {
         "DisplayName": "Breach Round Length",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Breach Mode:skull:3",
         "Description": "Sets the length of a Breach round",
         "Keywords": "breach,time,round,breachtime",
@@ -590,7 +573,7 @@
     },
     {
         "DisplayName": "Breach Chat",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Breach Mode:skull:3",
         "Description": "If set, chat is enabled in Breach mode",
         "Keywords": "breach,chat,breachchat",
@@ -607,7 +590,7 @@
     },
     {
         "DisplayName": "Deathmatch Only",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Breach Mode:skull:3",
         "Description": "If set, Breach mode only plays the deathmatch round",
         "Keywords": "breach,only,deathmatch,breach_onlydeathmatch",
@@ -624,7 +607,7 @@
     },
     {
         "DisplayName": "Voice Chat",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Voice and Intercom:mic:4",
         "Description": "If set, voice chat is enabled",
         "Keywords": "voice,chat,enabled",
@@ -641,7 +624,7 @@
     },
     {
         "DisplayName": "Intercom",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Voice and Intercom:mic:4",
         "Description": "If set, the intercom can be used",
         "Keywords": "intercom,enable,intercom_enable",
@@ -658,7 +641,7 @@
     },
     {
         "DisplayName": "Intercom Cooldown",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Voice and Intercom:mic:4",
         "Description": "Sets how long the intercom is unavailable after use",
         "Keywords": "intercom,timeout,cooldown,intercom_timeout",
@@ -674,7 +657,7 @@
     },
     {
         "DisplayName": "Intercom Talk Time",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Voice and Intercom:mic:4",
         "Description": "Sets how long a player can talk on the intercom. Empty uses the server default",
         "Keywords": "intercom,using,time,intercom_usingtime",
@@ -689,7 +672,7 @@
     },
     {
         "DisplayName": "Disable Cheats",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Anti-cheat and Bans:shield:5",
         "Description": "If set, players can't open the console, so cheats can't be used",
         "Keywords": "disable,cheats,nocheat,console",
@@ -706,7 +689,7 @@
     },
     {
         "DisplayName": "Noclip Anti-cheat",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Anti-cheat and Bans:shield:5",
         "Description": "If set, the noclip anti-cheat is enabled (fixes elevators)",
         "Keywords": "noclip,anti,cheat,noclipanticheat",
@@ -723,7 +706,7 @@
     },
     {
         "DisplayName": "Speedhack Rate",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Anti-cheat and Bans:shield:5",
         "Description": "Sets the speedhack anti-cheat tolerance. Set to 100000.0 to disable the speedhack anti-cheat",
         "Keywords": "speedhack,rate,anti,cheat,speedhack_rate",
@@ -739,7 +722,7 @@
     },
     {
         "DisplayName": "Max Connections Per IP",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Anti-cheat and Bans:shield:5",
         "Description": "Sets the maximum number of connections allowed from one IP address",
         "Keywords": "max,connections,ip,maxiconnfromip",
@@ -755,7 +738,7 @@
     },
     {
         "DisplayName": "Global Ban List Update Interval",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Anti-cheat and Bans:shield:5",
         "Description": "Sets how often the global ban list is downloaded",
         "Keywords": "update,ban,list,global,updatebanlist",
@@ -772,7 +755,7 @@
     },
     {
         "DisplayName": "Script Arguments Stack Size",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Scripts:code:6",
         "Description": "Sets how many arguments a script can take. Empty uses the server default",
         "Keywords": "arguments,stack,size,argumentsstacksize",
@@ -786,7 +769,7 @@
     },
     {
         "DisplayName": "Script Transient Stack Size",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Scripts:code:6",
         "Description": "Sets the transient stack size for scripts. Empty uses the server default",
         "Keywords": "transient,stack,size,transientstacksize",
@@ -800,7 +783,7 @@
     },
     {
         "DisplayName": "Compiled Script",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Scripts:code:6",
         "Description": "Sets a compiled script file (.gsc) to load",
         "Keywords": "script,gsc,compiled",
@@ -815,7 +798,7 @@
     },
     {
         "DisplayName": "Script Source",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Scripts:code:6",
         "Description": "Sets a script source file (.gs) to load",
         "Keywords": "script,text,gs,scripttext",
@@ -830,7 +813,7 @@
     },
     {
         "DisplayName": "Lua Script",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Scripts:code:6",
         "Description": "Sets a Lua script file to load",
         "Keywords": "lua,script,luascript",
@@ -845,7 +828,7 @@
     },
     {
         "DisplayName": "Custom Settings",
-        "Category": "SCP: Containment Breach:stadia_controller",
+        "Category": "SCP Containment Breach:stadia_controller",
         "Subcategory": "Server:dns:1",
         "Description": "Extra lines to add to server.cfg that aren't set elsewhere, one 'key value' per line",
         "Keywords": "custom,settings",

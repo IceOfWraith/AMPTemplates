@@ -54,7 +54,7 @@
                     "centralserver ": "centralserver",
                     "centralservertcprequest ": "centralservertcprequest",
                     "longculling ": "longculling",
-                    "logsoff ": "logsoff",
+                    "logsoff ": "0",
                     "disabletimestamp ": "disabletimestamp",
                     "argumentsstacksize ": "argumentsstacksize",
                     "transientstacksize ": "transientstacksize",
