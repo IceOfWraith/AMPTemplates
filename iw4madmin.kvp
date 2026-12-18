@@ -1,4 +1,4 @@
-Meta.DisplayName=IW4MAdmin
+Meta.DisplayName=IW4MAdmin [bot]
 Meta.Description=Complete administration tool for IW4x, Pluto T6, Pluto IW5, Pluto T5, Pluto T4, H1-Mod, CoD4x, IW6x, TeknoMW3, and most Call of Duty® dedicated servers.
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=31ce3972-13ec-40cc-a902-32272363dc1a
+Meta.AppConfigId=6bff46b4-14fd-499b-b12a-0b4f0ae657a5
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release. Installs IW4MAdmin from GitHub with a bundled ASP.NET Core Runtime matching the release, and exposes the main IW4MAdminSettings.json, Stats and Profanity Determent settings.
 Meta.BreakingReleaseNotes=
