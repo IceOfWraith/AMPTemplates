@@ -1,42 +1,5 @@
 [
   {
-    "UpdateStageName": "Client Download",
-    "UpdateSourcePlatform": "All",
-    "UpdateSource": "SteamCMD",
-    "UpdateSourceData": "704450",
-    "UpdateSourceArgs": "704450",
-    "UpdateSourceConditionSetting": "DisableClientDownload",
-    "UpdateSourceConditionValue": "false",
-    "SkipOnFailure": false
-  },
-  {
-    "UpdateStageName": "Client Data Copy",
-    "UpdateSourcePlatform": "Linux",
-    "UpdateSource": "Executable",
-    "UpdateSourceData": "/bin/bash",
-    "UpdateSourceArgs": "-c \"\\cp -rf ./nwnee/704450/data/. ./nwnee/server/data >/dev/null 2>&1\"",
-    "UpdateSourceConditionSetting": "DisableClientDownload",
-    "UpdateSourceConditionValue": "false",
-    "SkipOnFailure": false
-  },
-  {
-    "UpdateStageName": "Client Data Copy",
-    "UpdateSourcePlatform": "Windows",
-    "UpdateSource": "Executable",
-    "UpdateSourceData": "powershell.exe",
-    "UpdateSourceArgs": "-NoProfile -Command \"Copy-Item -Path './nwnee/704450/data/*' -Destination './nwnee/server/data' -Recurse -Force -ErrorAction SilentlyContinue | Out-Null\"",
-    "UpdateSourceConditionSetting": "DisableClientDownload",
-    "UpdateSourceConditionValue": "false",
-    "SkipOnFailure": false
-  },
-  {
-    "UpdateStageName": "User Modules Directories Creation",
-    "UpdateSourcePlatform": "All",
-    "UpdateSource": "CreateDirectory",
-    "UpdateSourceArgs": "{{$FullBaseDir}}user/modules",
-    "SkipOnFailure": false
-  },
-  {
     "UpdateStageName": "Server Download",
     "UpdateSourcePlatform": "Linux",
     "UpdateSource": "Executable",
@@ -53,18 +16,50 @@
     "SkipOnFailure": false
   },
   {
-    "UpdateStageName": "Start Server",
+    "UpdateStageName": "Modules Directory Creation",
     "UpdateSourcePlatform": "All",
-    "UpdateSource": "StartApplication"
+    "UpdateSource": "CreateDirectory",
+    "UpdateSourceArgs": "{{$FullBaseDir}}user/modules",
+    "SkipOnFailure": false
   },
   {
-    "UpdateStageName": "Wait For Server Start",
+    "UpdateStageName": "Game Files Download",
     "UpdateSourcePlatform": "All",
-    "UpdateSource": "WaitForStartupComplete"
+    "UpdateSource": "SteamCMD",
+    "UpdateSourceData": "704450",
+    "UpdateSourceArgs": "704450",
+    "UpdateSourceConditionSetting": "DownloadGameFiles",
+    "UpdateSourceConditionValue": "true",
+    "SkipOnFailure": false
   },
   {
-    "UpdateStageName": "Stop Server",
+    "UpdateStageName": "Game Data Copy",
+    "UpdateSourcePlatform": "Linux",
+    "UpdateSource": "Executable",
+    "UpdateSourceData": "/bin/bash",
+    "UpdateSourceArgs": "-c \"\\cp -rf ./nwnee/704450/data/. ./nwnee/server/data >/dev/null 2>&1\"",
+    "UpdateSourceConditionSetting": "DownloadGameFiles",
+    "UpdateSourceConditionValue": "true",
+    "SkipOnFailure": false
+  },
+  {
+    "UpdateStageName": "Game Data Copy",
+    "UpdateSourcePlatform": "Windows",
+    "UpdateSource": "Executable",
+    "UpdateSourceData": "powershell.exe",
+    "UpdateSourceArgs": "-NoProfile -Command \"Copy-Item -Path './nwnee/704450/data/*' -Destination './nwnee/server/data' -Recurse -Force -ErrorAction SilentlyContinue | Out-Null\"",
+    "UpdateSourceConditionSetting": "DownloadGameFiles",
+    "UpdateSourceConditionValue": "true",
+    "SkipOnFailure": false
+  },
+  {
+    "UpdateStageName": "Settings Template Download",
     "UpdateSourcePlatform": "All",
-    "UpdateSource": "ShutdownApplication"
+    "UpdateSource": "FetchURL",
+    "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/neverwinter-nights-eesettings.tml",
+    "UpdateSourceArgs": "AMP_settings.tml",
+    "UpdateSourceTarget": "{{$FullRootDir}}",
+    "OverwriteExistingFiles": true,
+    "SkipOnFailure": false
   }
 ]
