@@ -13,7 +13,7 @@
         "UpdateStageName": "Launcher Download",
         "UpdateSourcePlatform": "Windows",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/trackmanialaunch.ps1",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/1d5c1e666eabd7110807fbb42b8fc530c50b578a/trackmanialaunch.ps1",
         "UpdateSourceTarget": "{{$FullBaseDir}}",
         "UpdateSourceArgs": "trackmanialaunch.ps1",
         "OverwriteExistingFiles": true,
