@@ -1,4 +1,4 @@
-Meta.DisplayName=Half-Life (Xash3D FWGS)
+Meta.DisplayName=Half-Life (Xash3D FWGS) [bot]
 Meta.Description=Half-Life Deathmatch Dedicated Server running on the open-source Xash3D FWGS engine
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=d6029132-b8e8-4321-8df9-954988205028
+Meta.AppConfigId=18a4be29-4d0b-4b2a-ba15-edb53aa045cc
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
