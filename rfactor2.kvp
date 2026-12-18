@@ -1,4 +1,4 @@
-Meta.DisplayName=rFactor 2 [bot]
+Meta.DisplayName=rFactor 2
 Meta.Description=rFactor 2 Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=6f0eb884-f7e3-4bde-826a-34e3c03db5bc
+Meta.AppConfigId=5bd6861b-0371-4640-b0fc-358b02c6688f
 Meta.ImportableExtensions=[]
 App.DisplayName=rFactor 2
 App.RootDir=./rfactor2/
@@ -35,10 +35,10 @@ App.ExecutableLinux=/usr/bin/xvfb-run
 App.WorkingDir=400300/Bin64
 App.LinuxCommandLineArgs=-a wine "./rFactor2 Dedicated.exe"
 App.WindowsCommandLineArgs=
-App.CommandLineArgs={{$PlatformArgs}} +path=".." +oneclick {{$FormattedArgs}}
+App.CommandLineArgs={{$PlatformArgs}} +path=".." +oneclick +trace=2 {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
-App.EnvironmentVariables={"SteamAppId":"365960","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all"}
+App.EnvironmentVariables={"SteamAppId":"365960","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"err+all,warn+module,warn+seh"}
 App.CommandLineParameterFormat=+{0}={1}
 App.CommandLineParameterDelimiter= 
 App.ExitMethod=OS_CLOSE
