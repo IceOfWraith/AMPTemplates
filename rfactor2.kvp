@@ -1,4 +1,4 @@
-Meta.DisplayName=rFactor 2 [bot]
+Meta.DisplayName=rFactor 2
 Meta.Description=rFactor 2 Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,18 +24,18 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=85420ecf-47df-4d87-ae75-3e6b07759524
+Meta.AppConfigId=5bd6861b-0371-4640-b0fc-358b02c6688f
 Meta.ImportableExtensions=[]
 App.DisplayName=rFactor 2
 App.RootDir=./rfactor2/
 App.BaseDirectory=./rfactor2/400300/
 App.SteamWorkshopDownloadLocation=
 App.ExecutableWin=400300\Bin64\rFactor2 Dedicated.exe
-App.ExecutableLinux=/usr/bin/xvfb-run
+App.ExecutableLinux=/bin/bash
 App.WorkingDir=400300/Bin64
-App.LinuxCommandLineArgs=-a wine "./rFactor2 Dedicated.exe"
+App.LinuxCommandLineArgs=-c "xvfb-run -a wine './rFactor2 Dedicated.exe' +path=.. +oneclick +trace=2 2>wine.log"
 App.WindowsCommandLineArgs=
-App.CommandLineArgs={{$PlatformArgs}} +path=".." +oneclick +trace=2 {{$FormattedArgs}}
+App.CommandLineArgs={{$PlatformArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"SteamAppId":"365960","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"err+all,trace+dialog"}
