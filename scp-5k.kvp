@@ -1,4 +1,4 @@
-Meta.DisplayName=SCP: 5K
+Meta.DisplayName=SCP: 5K [bot]
 Meta.Description=SCP: 5K Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=d23f25b7-27b3-4f73-b860-ffea509274c6
+Meta.AppConfigId=76d9ddcb-e2d0-42cb-bb6b-9861e30708e7
 Meta.ImportableExtensions=[".ini"]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=SCP: 5K
