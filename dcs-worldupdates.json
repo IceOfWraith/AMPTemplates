@@ -79,7 +79,7 @@
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "Executable",
         "UpdateSourceData": "/bin/bash",
-        "UpdateSourceArgs": "-c \"export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 WINEARCH=win64 WINEPREFIX=\\\"{{$FullRootDir}}.wine\\\"; cd dcs-world/server/DCSWorld/bin || exit 1; echo DIAG; wine --version; cat /etc/os-release | head -n 2; cp -f DCS_updater.exe DCS_updater_initial.exe; for v in win10 win11 win7; do wine reg add 'HKCU\\Software\\Wine' /v Version /t REG_SZ /d $v /f >/dev/null 2>&1; echo VERSION=$v; WINEDEBUG=-all,+msgbox,+taskdialog timeout 120 /usr/bin/xvfb-run -a wine DCS_updater_initial.exe --quiet update 2>&1 | grep -a -e msgbox -e taskdialog | cut -c1-300; wineserver -k; ls ..; done; exit 1\"",
+        "UpdateSourceArgs": "-c \"export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 WINEARCH=win64 WINEPREFIX=\\\"{{$FullRootDir}}.wine\\\"; cd dcs-world/server/DCSWorld/bin || exit 1; echo DIAG; wine --version; cp -f DCS_updater.exe DCS_updater_initial.exe; WINEDEBUG=-all,+msgbox timeout 240 /usr/bin/xvfb-run -a wine DCS_updater_initial.exe --quiet update > /tmp/dcsdiag.txt 2>&1; echo RC=$?; grep -a msgbox /tmp/dcsdiag.txt | cut -c1-300 | head -n 10; wineserver -k; ls ..; du -sh ..; exit 1\"",
         "SkipOnFailure": false
     }
 ]
