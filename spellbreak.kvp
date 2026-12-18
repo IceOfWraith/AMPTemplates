@@ -1,4 +1,4 @@
-Meta.DisplayName=Spellbreak
+Meta.DisplayName=Spellbreak [bot]
 Meta.Description=Spellbreak Community Edition Dedicated Server, with optional Elemental Fracture balance patch
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=2bcadee5-a2e2-4f13-b616-28dbbef66c49
+Meta.AppConfigId=0152dbc0-ef9e-465f-8fff-0d4d7faa36b2
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Spellbreak
