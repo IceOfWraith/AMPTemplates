@@ -18,7 +18,7 @@
         "UpdateStageName": "Config File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/nova-life-amboiseserver.json",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/421ba1449f53847025f77db5ac2973cb75440162/nova-life-amboiseserver.json",
         "UpdateSourceTarget": "{{$FullBaseDir}}Servers/{{serverName}}/Config",
         "UpdateSourceArgs": "server.json",
         "OverwriteExistingFiles": false
