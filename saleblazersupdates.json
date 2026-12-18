@@ -23,7 +23,7 @@
         "UpdateStageName": "DedicatedServerConfig.json Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/21c0c69630358a72f8a1020e400268e26130eedc/saleblazersdedicatedserverconfig.json",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/saleblazersdedicatedserverconfig.json",
         "UpdateSourceArgs": "DedicatedServerConfig.json",
         "UpdateSourceTarget": "{{$FullBaseDir}}",
         "OverwriteExistingFiles": false,
@@ -35,6 +35,14 @@
         "UpdateSource": "Executable",
         "UpdateSourceData": "/bin/bash",
         "UpdateSourceArgs": "-c \"WINEPREFIX=\\\"{{$FullRootDir}}.wine\\\" WINEARCH=win64 WINEDEBUG=-all /usr/bin/wineboot --init --update\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Saves Directory Link",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"d=\\\"{{$FullRootDir}}.wine/drive_c/users/$(id -un)/AppData/LocalLow/Airstrafe Interactive/Saleblazers\\\"; mkdir -p \\\"$d/Saves\\\" && ln -sfn \\\"$d\\\" \\\"{{$FullBaseDir}}Saleblazers\\\"\"",
         "SkipOnFailure": false
     }
 ]

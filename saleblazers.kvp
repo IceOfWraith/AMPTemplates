@@ -1,4 +1,4 @@
-Meta.DisplayName=Saleblazers [bot]
+Meta.DisplayName=Saleblazers
 Meta.Description=Saleblazers Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -14,8 +14,8 @@ Meta.MinAMPVersion=2.6.2.8
 Meta.SpecificDockerImage=cubecoders/ampbase:wine-stable
 Meta.DockerRequired=False
 Meta.DockerBaseReadOnly=False
-Meta.ContainerPolicy=SupportedOnWindows, RecommendedOnLinux
-Meta.ContainerPolicyReason=The server requires Wine (ideally latest stable from winehq.org) and Xvfb to run on Linux. Using a container avoids the need for you to install these dependencies on the host.
+Meta.ContainerPolicy=RequiredOnWindows, RecommendedOnLinux
+Meta.ContainerPolicyReason=On Windows the server always saves to the Windows service account's profile, which every instance shares, and it has no option to move its saves. It therefore runs in a Linux container with Wine so that each instance keeps its own saves. On Linux the server requires Wine (ideally latest stable from winehq.org) and Xvfb. Using a container avoids the need for you to install these dependencies on the host.
 Meta.ExtraSetupStepsURI=
 Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=df24af08-963f-4c59-9fb8-b3f49b7b038b
+Meta.AppConfigId=e1e95d47-9fe2-460f-ad79-e200201b681e
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Saleblazers
@@ -34,12 +34,12 @@ App.SteamWorkshopDownloadLocation=
 App.ExecutableWin=3099600\Default\Saleblazers.exe
 App.ExecutableLinux=/usr/bin/xvfb-run
 App.WorkingDir=3099600/Default
-App.LinuxCommandLineArgs=-a /bin/bash -c "x=\"{{$FullRootDir}}app_exit.lck\"; rm -f \"$x\"; /usr/bin/wine ./Saleblazers.exe \"$@\" & p=$!; while kill -0 $p 2>/dev/null; do if [[ -f \"$x\" ]]; then rm -f \"$x\"; echo \"Stopping the server\"; kill -INT $p; for i in $(seq 60); do kill -0 $p 2>/dev/null || break; sleep 1; done; kill -KILL $p 2>/dev/null; break; fi; sleep 1; done; wait $p" amp-launch
+App.LinuxCommandLineArgs=-a /bin/bash -c "x=\"{{$FullRootDir}}app_exit.lck\"; rm -f \"$x\"; /usr/bin/wine \"{{$FullBaseDir}}Default/Saleblazers.exe\" \"$@\" & p=$!; while kill -0 $p 2>/dev/null; do if [[ -f \"$x\" ]]; then rm -f \"$x\"; echo \"Stopping the server\"; kill -INT $p; for i in $(seq 60); do kill -0 $p 2>/dev/null || break; sleep 1; done; kill -KILL $p 2>/dev/null; break; fi; sleep 1; done; wait $p" amp-launch
 App.WindowsCommandLineArgs=
 App.CommandLineArgs={{$PlatformArgs}} -headless -config "{{$FullBaseDir}}DedicatedServerConfig.json" {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
-App.EnvironmentVariables={"SteamAppId":"1419850","USERPROFILE":"{{$FullBaseDir}}","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all","WINEDLLOVERRIDES":"appuinativeplugin=d"}
+App.EnvironmentVariables={"SteamAppId":"1419850","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all","WINEDLLOVERRIDES":"appuinativeplugin=d"}
 App.CommandLineParameterFormat=-{0} {1}
 App.CommandLineParameterDelimiter= 
 App.ExitMethod=WriteToFile
