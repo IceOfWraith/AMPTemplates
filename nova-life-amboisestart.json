@@ -1,0 +1,17 @@
+[
+    {
+        "UpdateStageName": "Create Config Directory",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullBaseDir}}Servers/{{serverName}}/Config"
+    },
+    {
+        "UpdateStageName": "Config File Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/nova-life-amboiseserver.json",
+        "UpdateSourceTarget": "{{$FullBaseDir}}Servers/{{serverName}}/Config",
+        "UpdateSourceArgs": "server.json",
+        "OverwriteExistingFiles": false
+    }
+]
