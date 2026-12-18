@@ -56,7 +56,7 @@
     "UpdateStageName": "Settings Template Download",
     "UpdateSourcePlatform": "All",
     "UpdateSource": "FetchURL",
-    "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/neverwinter-nights-eesettings.tml",
+    "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/aeb4ddbd31be7e972d1a6cadfa996bae8d9dd3d2/neverwinter-nights-eesettings.tml",
     "UpdateSourceArgs": "AMP_settings.tml",
     "UpdateSourceTarget": "{{$FullRootDir}}",
     "OverwriteExistingFiles": true,
