@@ -13,10 +13,11 @@ $argLine = ($args | Where-Object { "$_" -ne '' } | ForEach-Object {
     if ($a -match '\s' -and $a -notmatch '^".*"$') { '"' + ($a -replace '"', '\"') + '"' } else { $a }
 }) -join ' '
 
-# Start in this console and process group so AMP's Ctrl+C on stop reaches the server too.
+# The server gets its own stdin so the quit command below always reaches this script.
 $psi = New-Object Diagnostics.ProcessStartInfo($exe, $argLine)
 $psi.WorkingDirectory = $serverDir
 $psi.UseShellExecute = $false
+$psi.RedirectStandardInput = $true
 $server = [Diagnostics.Process]::Start($psi)
 $logFile = Join-Path $serverDir ("Logs\ConsoleLog.{0}.txt" -f $server.Id)
 $reader = $null
@@ -34,19 +35,29 @@ function Copy-Log {
     }
 }
 
+# AMP stops the server by sending "quit" on stdin. Console.In blocks, so read the raw stdin stream.
+$stdin = New-Object IO.StreamReader([Console]::OpenStandardInput(), [Text.Encoding]::UTF8)
+$pending = $stdin.ReadLineAsync()
 $exitCode = 0
 try {
     while (-not $server.HasExited) {
         Copy-Log
+        if ($pending.IsCompleted) {
+            $cmd = $pending.Result
+            if ($null -eq $cmd -or $cmd.Trim() -match '^/?(quit|stop|exit)$') { break }
+            if ($cmd.Trim()) { Say "Only 'quit' is supported here. Use XML-RPC (a server controller) for server commands." }
+            $pending = $stdin.ReadLineAsync()
+        }
         Start-Sleep -Milliseconds 250
     }
-    $exitCode = $server.ExitCode
+    if ($server.HasExited) { $exitCode = $server.ExitCode }
 }
 finally {
     if (-not $server.HasExited) {
-        # Stopped from AMP: give the server time to handle the same Ctrl+C, then end it.
-        if (-not $server.WaitForExit(15000)) { [void]$server.CloseMainWindow() }
-        if (-not $server.WaitForExit(10000)) { Stop-Process -Id $server.Id -Force -ErrorAction SilentlyContinue }
+        Say "Stopping Trackmania server..."
+        [void]$server.CloseMainWindow()
+        if (-not $server.WaitForExit(10000)) { Stop-Process -Id $server.Id -Force -ErrorAction SilentlyContinue; [void]$server.WaitForExit(5000) }
+        Say "Trackmania server stopped."
     }
     Copy-Log
     if ($reader) { $reader.Dispose() }
