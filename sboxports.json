@@ -4,7 +4,7 @@
         "Port": 27015,
         "Ref": "ServerPort",
         "Name": "Server Port",
-        "Description": "Port for server traffic"
+        "Description": "Port for direct player connections. Only opened when Hide Server Address is disabled"
     },
     {
         "Protocol": "UDP",
