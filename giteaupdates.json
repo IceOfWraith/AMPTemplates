@@ -7,20 +7,20 @@
     },
     {
         "UpdateStageName": "Prepare Download Folder",
-        "UpdateStageDescription": "Removes any download left over from an earlier update",
+        "UpdateStageDescription": "Creates an empty download folder, removing any leftover from an earlier update",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "Executable",
         "UpdateSourceData": "/bin/bash",
-        "UpdateSourceArgs": "-c \"rm -rf \\\"{{$FullBaseDir}}gitea-download\\\"\"",
+        "UpdateSourceArgs": "-c \"rm -rf \\\"{{$FullBaseDir}}gitea-download\\\" && mkdir -p \\\"{{$FullBaseDir}}gitea-download\\\"\"",
         "SkipOnFailure": false
     },
     {
         "UpdateStageName": "Prepare Download Folder",
-        "UpdateStageDescription": "Removes any download left over from an earlier update",
+        "UpdateStageDescription": "Creates an empty download folder, removing any leftover from an earlier update",
         "UpdateSourcePlatform": "Windows",
         "UpdateSource": "Executable",
         "UpdateSourceData": "powershell.exe",
-        "UpdateSourceArgs": "-NoProfile -Command \"Remove-Item -Recurse -Force -ErrorAction SilentlyContinue -LiteralPath '{{$FullBaseDir}}gitea-download'; exit 0\"",
+        "UpdateSourceArgs": "-NoProfile -Command \"Remove-Item -Recurse -Force -ErrorAction SilentlyContinue -LiteralPath '{{$FullBaseDir}}gitea-download'; New-Item -ItemType Directory -Force -Path '{{$FullBaseDir}}gitea-download' | Out-Null\"",
         "SkipOnFailure": false
     },
     {
