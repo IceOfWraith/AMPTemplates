@@ -48,7 +48,7 @@
         "UpdateStageName": "Server.cfg Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/jedi-outcastserver.cfg",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/fbe90c143d3f3db4e82a0aeadc31c2cb76b9482a/jedi-outcastserver.cfg",
         "UpdateSourceArgs": "server.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}base",
         "OverwriteExistingFiles": false,
