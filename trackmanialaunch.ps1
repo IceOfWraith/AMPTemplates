@@ -13,8 +13,11 @@ $argLine = ($args | Where-Object { "$_" -ne '' } | ForEach-Object {
     if ($a -match '\s' -and $a -notmatch '^".*"$') { '"' + ($a -replace '"', '\"') + '"' } else { $a }
 }) -join ' '
 
-$server = Start-Process -FilePath $exe -ArgumentList $argLine -WorkingDirectory $serverDir -NoNewWindow -PassThru
-$null = $server.Handle  # keeps ExitCode readable after exit
+# Start in this console and process group so AMP's Ctrl+C on stop reaches the server too.
+$psi = New-Object Diagnostics.ProcessStartInfo($exe, $argLine)
+$psi.WorkingDirectory = $serverDir
+$psi.UseShellExecute = $false
+$server = [Diagnostics.Process]::Start($psi)
 $logFile = Join-Path $serverDir ("Logs\ConsoleLog.{0}.txt" -f $server.Id)
 $reader = $null
 
@@ -42,7 +45,8 @@ try {
 finally {
     if (-not $server.HasExited) {
         # Stopped from AMP: give the server time to handle the same Ctrl+C, then end it.
-        if (-not $server.WaitForExit(20000)) { Stop-Process -Id $server.Id -Force -ErrorAction SilentlyContinue }
+        if (-not $server.WaitForExit(15000)) { [void]$server.CloseMainWindow() }
+        if (-not $server.WaitForExit(10000)) { Stop-Process -Id $server.Id -Force -ErrorAction SilentlyContinue }
     }
     Copy-Log
     if ($reader) { $reader.Dispose() }
