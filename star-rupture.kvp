@@ -1,4 +1,4 @@
-Meta.DisplayName=StarRupture
+Meta.DisplayName=StarRupture [bot]
 Meta.Description=StarRupture Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=7
 Meta.ReleaseNotes=
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=054884dc-e560-4efe-8e91-fca3478da59d
+Meta.AppConfigId=771fae3e-cb8e-4eb1-89a0-ee26c9c2a4f5
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
 App.DisplayName=StarRupture
