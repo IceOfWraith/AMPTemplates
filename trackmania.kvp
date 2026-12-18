@@ -1,4 +1,4 @@
-Meta.DisplayName=Trackmania
+Meta.DisplayName=Trackmania [bot]
 Meta.Description=Trackmania Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=986e6bec-6561-4d22-a283-1d1a2737b020
+Meta.AppConfigId=868a535c-6748-4dd1-8430-e931f9a5a302
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
 App.DisplayName=Trackmania
