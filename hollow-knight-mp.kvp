@@ -1,4 +1,4 @@
-Meta.DisplayName=Hollow Knight MP Mod [bot]
+Meta.DisplayName=Hollow Knight MP Mod
 Meta.Description=Hollow Knight MP Dedicated Server Mod
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=f4e7b559-5930-4752-8398-de85cb486993
+Meta.AppConfigId=647e3f14-0491-47c8-b89f-016e10136268
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Hollow Knight MP Mod
@@ -94,7 +94,7 @@ App.MonitorDirectChildOnly=False
 App.SupportsUniversalSleep=False
 App.WakeupMode=Any
 App.ApplicationReadyMode=RegexMatch
-Console.FilterMatchRegex=
+Console.FilterMatchRegex=^\S+\s+(?=\[(?:INFO|WARN|ERROR)\] )
 Console.FilterMatchReplacement=
 Console.ThrowawayMessageRegex=^$
 Console.AppReadyRegex=^\[INFO\] Starting NetServer on port \d+$
