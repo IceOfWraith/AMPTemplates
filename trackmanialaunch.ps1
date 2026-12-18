@@ -55,8 +55,9 @@ try {
 finally {
     if (-not $server.HasExited) {
         Say "Stopping Trackmania server..."
-        [void]$server.CloseMainWindow()
-        if (-not $server.WaitForExit(10000)) { Stop-Process -Id $server.Id -Force -ErrorAction SilentlyContinue; [void]$server.WaitForExit(5000) }
+        # The Windows server has no console or window to close, and keeps nothing in memory that needs saving.
+        Stop-Process -Id $server.Id -Force -ErrorAction SilentlyContinue
+        [void]$server.WaitForExit(10000)
         Say "Trackmania server stopped."
     }
     Copy-Log
