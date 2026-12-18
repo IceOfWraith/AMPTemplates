@@ -1,4 +1,4 @@
-Meta.DisplayName=Neverwinter Nights: Enhanced Edition
+Meta.DisplayName=Neverwinter Nights: Enhanced Edition [bot]
 Meta.Description=Neverwinter Nights: Enhanced Edition dedicated server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=66008138-9d49-491c-9b55-dbe6241a4077
+Meta.AppConfigId=5a3e17fa-ef46-4880-85d6-0f825bbc28c7
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Neverwinter Nights: Enhanced Edition
