@@ -164,7 +164,7 @@
         "DisplayName": "Initial Map",
         "Category": "Jedi Knight Outcast:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "Sets the map to start the server with.  If \"Custom\" is selected, Custom Initial Map must also be specified. This setting will be overridden if map rotation is configured in 'server.cfg'",
+        "Description": "Sets the map the server starts on. If \"Custom\" is selected, Custom Initial Map must also be specified. A map rotation set up in 'server.cfg' takes over from the next map",
         "Keywords": "map",
         "FieldName": "map",
         "InputType": "enum",
