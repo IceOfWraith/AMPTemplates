@@ -17,14 +17,6 @@
     },
     {
         "UpdateStageName": "Client File Copy",
-        "UpdateSourcePlatform": "Windows",
-        "UpdateSource": "Executable",
-        "UpdateSourceData": "cmd.exe",
-        "UpdateSourceArgs": "/C xcopy /E /Y /I jko\\client\\GameData\\base\\assets*.pk3 jko\\server\\base\\ && rmdir /Q /S jko\\client\\",
-        "SkipOnFailure": false
-    },
-    {
-        "UpdateStageName": "Client File Copy",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "Executable",
         "UpdateSourceData": "/bin/bash",
@@ -46,14 +38,6 @@
     },
     {
         "UpdateStageName": "JK2MV Binary Setup",
-        "UpdateSourcePlatform": "Windows",
-        "UpdateSource": "Executable",
-        "UpdateSourceData": "cmd.exe",
-        "UpdateSourceArgs": "/C cd jko\\server && move /Y win32-x64\\jk2mvded.exe jk2mvded.exe && for %d in (win32-x64 win32-x86 linux-amd64 linux-i386 macosx-x86_64) do @if exist %d rmdir /Q /S %d",
-        "SkipOnFailure": false
-    },
-    {
-        "UpdateStageName": "JK2MV Binary Setup",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "Executable",
         "UpdateSourceData": "/bin/bash",
@@ -64,7 +48,7 @@
         "UpdateStageName": "Server.cfg Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/7265663ae7fa015091f1622fd143296819992b8d/jedi-outcastserver.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/jedi-outcastserver.cfg",
         "UpdateSourceArgs": "server.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}base",
         "OverwriteExistingFiles": false,
