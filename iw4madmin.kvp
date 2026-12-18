@@ -1,4 +1,4 @@
-Meta.DisplayName=IW4MAdmin
+Meta.DisplayName=IW4MAdmin [bot]
 Meta.Description=Complete administration tool for IW4x, Pluto T6, Pluto IW5, Pluto T5, Pluto T4, H1-Mod, CoD4x, IW6x, TeknoMW3, and most Call of Duty® dedicated servers
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -23,7 +23,7 @@ Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
 Meta.ImportableExtensions=[]
-Meta.AppConfigId=31ce3972-13ec-40cc-a902-32272363dc1a
+Meta.AppConfigId=f6e9130b-57db-434d-935c-52e68256213f
 Meta.AppIsMultiIPAware=True
 App.DisplayName=IW4MAdmin
 App.RootDir=./iw4madmin/
