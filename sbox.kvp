@@ -1,4 +1,4 @@
-Meta.DisplayName=s&box
+Meta.DisplayName=s&box [bot]
 Meta.Description=s&box Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=d2a08605-49ed-405b-9683-b5afaf8f89ca
+Meta.AppConfigId=229c6ce6-cf11-4f73-86c9-e56aabfdb411
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
