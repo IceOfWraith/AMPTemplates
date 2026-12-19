@@ -10,7 +10,7 @@
     },
     "LobbyConfig": {
         "HostOptions": {
-            "Lobby_Mode": "1",
+            "Lobby_Mode": "2",
             "Lobby_Save": "0",
             "Lobby_Name": "Dedicated Server",
             "Lobby_Map": "2",
