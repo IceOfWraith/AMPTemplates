@@ -1,4 +1,4 @@
-Meta.DisplayName=Digital Combat Simulator World
+Meta.DisplayName=Digital Combat Simulator World [bot]
 Meta.Description=Digital Combat Simulator World Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=["xdotool"]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=6f227712-0f62-4dee-93da-e21ef6d99496
+Meta.AppConfigId=0f5ed719-67b3-4c07-8424-a81413e84ba7
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
