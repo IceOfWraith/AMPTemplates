@@ -1,4 +1,4 @@
-Meta.DisplayName=Saleblazers [bot]
+Meta.DisplayName=Saleblazers
 Meta.Description=Saleblazers Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=155a0bc0-449a-4534-a47f-ee070f097db3
+Meta.AppConfigId=e1e95d47-9fe2-460f-ad79-e200201b681e
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Saleblazers
@@ -32,9 +32,9 @@ App.RootDir=./saleblazers/
 App.BaseDirectory=./saleblazers/3099600/
 App.SteamWorkshopDownloadLocation=
 App.ExecutableWin=
-App.ExecutableLinux=/usr/bin/wine
+App.ExecutableLinux=/bin/bash
 App.WorkingDir=3099600/Default
-App.LinuxCommandLineArgs="./Saleblazers.exe" -logFile -
+App.LinuxCommandLineArgs=-c "f=\"{{$FullRootDir}}.xvfb-display\"; [ -f \"$f\" ] && kill $(cat \"/tmp/.X$(cat \"$f\")-lock\" 2>/dev/null) 2>/dev/null; d=99; while [ -e /tmp/.X$d-lock ]; do d=$((d+1)); done; echo $d > \"$f\"; setsid -f Xvfb :$d -screen 0 1024x768x24 -nolisten tcp >/dev/null 2>&1; for i in $(seq 50); do [ -e /tmp/.X11-unix/X$d ] && break; sleep 0.2; done; export DISPLAY=:$d; trap true INT TERM; wine ./Saleblazers.exe -logFile - \"$@\"; kill $(cat /tmp/.X$d-lock 2>/dev/null) 2>/dev/null; rm -f \"$f\"" amp-launch
 App.WindowsCommandLineArgs=
 App.CommandLineArgs={{$PlatformArgs}} -headless -config "../DedicatedServerConfig.json"
 App.UseLinuxIOREDIR=False
