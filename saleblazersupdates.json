@@ -22,10 +22,18 @@
     "UpdateStageName": "DedicatedServerConfig.json Download",
     "UpdateSourcePlatform": "All",
     "UpdateSource": "FetchURL",
-    "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/92b66b8af01bace76d9992f96e01997726d9adaf/saleblazersdedicatedserverconfig.json",
+    "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/saleblazersdedicatedserverconfig.json",
     "UpdateSourceTarget": "{{$FullBaseDir}}",
     "UpdateSourceArgs": "DedicatedServerConfig.json",
     "OverwriteExistingFiles": false,
+    "SkipOnFailure": false
+  },
+  {
+    "UpdateStageName": "Remove AppUI Native Plugin",
+    "UpdateSourcePlatform": "Linux",
+    "UpdateSource": "Executable",
+    "UpdateSourceData": "/bin/bash",
+    "UpdateSourceArgs": "-c \"rm -f \\\"{{$FullBaseDir}}Default/Saleblazers_Data/Plugins/x86_64/AppUINativePlugin.dll\\\"\"",
     "SkipOnFailure": false
   },
   {

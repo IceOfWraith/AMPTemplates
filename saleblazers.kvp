@@ -1,4 +1,4 @@
-Meta.DisplayName=Saleblazers [bot]
+Meta.DisplayName=Saleblazers
 Meta.Description=Saleblazers Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=8caaea83-7621-498a-8f8a-625488bdb454
+Meta.AppConfigId=e1e95d47-9fe2-460f-ad79-e200201b681e
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Saleblazers
