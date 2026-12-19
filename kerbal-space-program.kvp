@@ -1,4 +1,4 @@
-Meta.DisplayName=Kerbal Space Program (Luna Multiplayer)
+Meta.DisplayName=Kerbal Space Program (Luna Multiplayer) [bot]
 Meta.Description=Kerbal Space Program dedicated server using Luna Multiplayer (LMP)
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -23,7 +23,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=a77db525-3c28-44f5-85d1-e9bb36872fa0
+Meta.AppConfigId=13de0d3b-8db8-4fb0-8063-137f812216b4
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Kerbal Space Program
 App.RootDir=./kerbal-space-program/
