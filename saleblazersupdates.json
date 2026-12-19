@@ -22,7 +22,7 @@
     "UpdateStageName": "DedicatedServerConfig.json Download",
     "UpdateSourcePlatform": "All",
     "UpdateSource": "FetchURL",
-    "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/saleblazersdedicatedserverconfig.json",
+    "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/25c46eec187ea6089b56067ad82b5df1fa824898/saleblazersdedicatedserverconfig.json",
     "UpdateSourceTarget": "{{$FullBaseDir}}",
     "UpdateSourceArgs": "DedicatedServerConfig.json",
     "OverwriteExistingFiles": false,
