@@ -92,7 +92,7 @@
     "UpdateStageName": "Server Settings Template Download",
     "UpdateSourcePlatform": "All",
     "UpdateSource": "FetchURL",
-    "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/cdb10051372d49c7427bc07badfc9c76e8e391ba/dcs-worldserverSettings.lua",
+    "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dcs-worldserverSettings.lua",
     "UpdateSourceArgs": "AMP_serverSettings.lua",
     "UpdateSourceTarget": "{{$FullRootDir}}",
     "OverwriteExistingFiles": true,
@@ -102,7 +102,7 @@
     "UpdateStageName": "Autoexec Template Download",
     "UpdateSourcePlatform": "All",
     "UpdateSource": "FetchURL",
-    "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/cdb10051372d49c7427bc07badfc9c76e8e391ba/dcs-worldautoexec.cfg",
+    "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dcs-worldautoexec.cfg",
     "UpdateSourceArgs": "AMP_autoexec.cfg",
     "UpdateSourceTarget": "{{$FullRootDir}}",
     "OverwriteExistingFiles": true,
@@ -112,7 +112,7 @@
     "UpdateStageName": "AMP Hook Download",
     "UpdateSourcePlatform": "All",
     "UpdateSource": "FetchURL",
-    "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/cdb10051372d49c7427bc07badfc9c76e8e391ba/dcs-worldhook.lua",
+    "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dcs-worldhook.lua",
     "UpdateSourceArgs": "AMPStatusHook.lua",
     "UpdateSourceTarget": "{{$FullBaseDir}}Saves/Scripts/Hooks",
     "OverwriteExistingFiles": true,
@@ -123,7 +123,7 @@
     "UpdateSourcePlatform": "Linux",
     "UpdateSource": "Executable",
     "UpdateSourceData": "/bin/bash",
-    "UpdateSourceArgs": "-c \"export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 WINEARCH=win64 WINEDEBUG=-all; cd dcs-world/server/DCSWorld/bin || exit 1; echo DIAG-A tmp-prefix instance-exe; WINEPREFIX=/tmp/pfxa wineboot --init >/dev/null 2>&1; WINEPREFIX=/tmp/pfxa timeout 90 xvfb-run -a wine ./DCS_updater.exe --quiet update 2>&1 | head -5; echo DIAG-A rc=$?; mkdir -p /tmp/dcs/bin; cp DCS_updater.exe /tmp/dcs/bin/; echo DIAG-B tmp-prefix tmp-exe; cd /tmp/dcs/bin; WINEPREFIX=/tmp/pfxa timeout 90 xvfb-run -a wine ./DCS_updater.exe --quiet update 2>&1 | head -5; echo DIAG-B done; mount | grep -E \\\" /AMP | /tmp \\\" ; exit 1\"",
+    "UpdateSourceArgs": "-c \"export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 WINEARCH=win64 WINEDEBUG=-all; cd dcs-world/server/DCSWorld/bin || exit 1; echo DIAG2-A tmp-prefix instance-exe; mkdir -p /tmp/w/pfxa; WINEPREFIX=/tmp/w/pfxa wineboot --init >/dev/null 2>&1; WINEPREFIX=/tmp/w/pfxa timeout 90 xvfb-run -a wine ./DCS_updater.exe --quiet update 2>&1 | head -5; echo DIAG-A rc=$?; mkdir -p /tmp/dcs/bin; cp DCS_updater.exe /tmp/dcs/bin/; echo DIAG-B tmp-prefix tmp-exe; cd /tmp/dcs/bin; WINEPREFIX=/tmp/w/pfxa timeout 90 xvfb-run -a wine ./DCS_updater.exe --quiet update 2>&1 | head -5; echo DIAG-B done; mount | grep -E \\\" /AMP | /tmp \\\" ; exit 1\"",
     "SkipOnFailure": false
   }
 ]
