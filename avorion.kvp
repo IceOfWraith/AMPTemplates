@@ -1,4 +1,4 @@
-Meta.DisplayName=Avorion
+Meta.DisplayName=Avorion [bot]
 Meta.Description=Avorion Dedicated Server
 Meta.OS=Windows, Linux
 Meta.Arch=x86_64
@@ -18,7 +18,7 @@ Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
 Meta.ConfigVersion=5
 Meta.ReleaseNotes=Add 2.5.13 and 1.3.8 to the Server Branch options.
-Meta.AppConfigId=2b7ce232-f1db-44b3-847b-0379f6a99884
+Meta.AppConfigId=1436d78c-e5a4-4ec3-a6b9-16bf2f698994
 App.DisplayName=Avorion
 App.RootDir=./avorion/
 App.BaseDirectory=./avorion/565060/
