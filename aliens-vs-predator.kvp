@@ -1,4 +1,4 @@
-Meta.DisplayName=Aliens vs Predator
+Meta.DisplayName=Aliens vs Predator [bot]
 Meta.Description=Aliens vs Predator Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=d5416f85-593b-4462-a8ee-d4ac7c9be646
+Meta.AppConfigId=ab4110a4-bf34-42cb-a928-056a6183aa19
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
 App.DisplayName=Aliens vs Predator
