@@ -71,7 +71,7 @@
         "UpdateStageName": "Config File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/6f67d5bcb0c7cc68a0e3654a7cf66106e8216335/call-of-dutymw2server.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/call-of-dutymw2server.cfg",
         "UpdateSourceArgs": "server.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}userraw",
         "OverwriteExistingFiles": false,
