@@ -1,4 +1,4 @@
-Meta.DisplayName=Call of Duty: Modern Warfare 2 (2009)
+Meta.DisplayName=Call of Duty: Modern Warfare 2 (2009) [bot]
 Meta.Description=Call of Duty: Modern Warfare 2 (2009) Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=8
 Meta.ReleaseNotes=Installs the latest IW4x launcher release instead of the pinned v1.1.6, with its current arguments.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=31ce3972-13ec-40cc-a902-32272363dc3c
+Meta.AppConfigId=3f5e17ee-c06a-4495-821b-a00c50f34a97
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Call of Duty: Modern Warfare 2 (2009)
 App.RootDir=./call-of-dutymw2/
