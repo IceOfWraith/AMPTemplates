@@ -1,4 +1,4 @@
-Meta.DisplayName=SCP: Containment Breach Multiplayer
+Meta.DisplayName=SCP: Containment Breach Multiplayer [bot]
 Meta.Description=SCP: Containment Breach Multiplayer Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=Windows support: the server now starts natively on Windows using SDL's headless video driver
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=9e2bd2aa-0996-4925-94a7-67763fc810fa
+Meta.AppConfigId=6612bbfc-0034-44d2-a7c1-675997819208
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=SCP: Containment Breach Multiplayer
