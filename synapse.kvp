@@ -1,4 +1,4 @@
-Meta.DisplayName=Synapse
+Meta.DisplayName=Synapse [bot]
 Meta.Description=Element Synapse homeserver for Matrix
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release. AMP writes amp.yaml (listener, registration, federation, media and other settings) and amp.log.config on every start; edit homeserver.yaml for anything else, such as the database.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=4de02b9b-889f-4329-86d2-417f6070ebc5
+Meta.AppConfigId=d16b5cc0-bcdd-40df-a294-cf737caa892c
 App.DisplayName=Synapse
 App.RootDir=./synapse/
 App.BaseDirectory=./synapse/
