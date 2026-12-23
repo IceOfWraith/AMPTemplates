@@ -1,4 +1,4 @@
-Meta.DisplayName=SCP: 5K
+Meta.DisplayName=SCP: 5K [bot]
 Meta.Description=SCP: 5K Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=2
 Meta.ReleaseNotes=Removed the colon from the settings category name and made Gameplay Config a multi-line text box
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=d23f25b7-27b3-4f73-b860-ffea509274c6
+Meta.AppConfigId=52f1c087-abf5-430e-9625-8751b608574b
 Meta.ImportableExtensions=[".ini"]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=SCP: 5K

@@ -33,7 +33,7 @@
         "UpdateStageName": "ServerConfig.ini Download",
         "UpdateSourcePlatform": "Windows",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/scp-5kserverconfig.ini",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/6143a1cca604978621f1c6469b7402bd36cc9814/scp-5kserverconfig.ini",
         "UpdateSourceTarget": "{{$FullBaseDir}}WindowsServer/Pandemic/Saved/Config",
         "UpdateSourceArgs": "ServerConfig.ini",
         "OverwriteExistingFiles": false
@@ -42,7 +42,7 @@
         "UpdateStageName": "ServerConfig.ini Download",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/scp-5kserverconfig.ini",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/6143a1cca604978621f1c6469b7402bd36cc9814/scp-5kserverconfig.ini",
         "UpdateSourceTarget": "{{$FullBaseDir}}LinuxServer/Pandemic/Saved/Config",
         "UpdateSourceArgs": "ServerConfig.ini",
         "OverwriteExistingFiles": false
