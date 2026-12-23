@@ -1,4 +1,4 @@
-Meta.DisplayName=Ruins To Fortress
+Meta.DisplayName=Ruins To Fortress [bot]
 Meta.Description=Ruins To Fortress Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=2
 Meta.ReleaseNotes=RCON Password is now stored as the AMP remote admin password
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=94cc93ab-2b9d-41af-b4d5-e2cbc6d6635f
+Meta.AppConfigId=49c2575d-e6d2-4d77-b14e-5001100c34c9
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Ruins To Fortress
