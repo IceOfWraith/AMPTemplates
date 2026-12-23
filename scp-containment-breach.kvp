@@ -1,4 +1,4 @@
-Meta.DisplayName=SCP: Containment Breach Multiplayer
+Meta.DisplayName=SCP: Containment Breach Multiplayer [bot]
 Meta.Description=SCP: Containment Breach Multiplayer Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=Windows support through a Linux container; the server runs from a local copy of its binaries when the instance folder is a 9p mount
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=9e2bd2aa-0996-4925-94a7-67763fc810fa
+Meta.AppConfigId=ec549e4a-f612-41ad-a843-e46285212d89
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=SCP: Containment Breach Multiplayer
