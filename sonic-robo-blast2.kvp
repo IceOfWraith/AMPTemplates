@@ -1,4 +1,4 @@
-Meta.DisplayName=Sonic Robo Blast 2
+Meta.DisplayName=Sonic Robo Blast 2 [bot]
 Meta.Description=Sonic Robo Blast 2 Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=3b1cc0ba-a0c0-4b24-bd78-7b987db079a2
+Meta.AppConfigId=bd74e8cb-d644-4353-aefd-441b9421b37c
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Sonic Robo Blast 2
