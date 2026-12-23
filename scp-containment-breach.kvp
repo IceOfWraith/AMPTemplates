@@ -1,4 +1,4 @@
-Meta.DisplayName=SCP: Containment Breach Multiplayer
+Meta.DisplayName=SCP: Containment Breach Multiplayer [bot]
 Meta.Description=SCP: Containment Breach Multiplayer Dedicated Server
 Meta.OS=Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=2
 Meta.ReleaseNotes=RCON Password now uses the AMP Remote Admin Password
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=9e2bd2aa-0996-4925-94a7-67763fc810fa
+Meta.AppConfigId=3e4a4afb-194b-4d16-9c45-bbf288ee8635
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=SCP: Containment Breach Multiplayer
