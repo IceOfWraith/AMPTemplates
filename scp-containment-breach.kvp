@@ -1,6 +1,6 @@
-Meta.DisplayName=SCP: Containment Breach Multiplayer [bot]
+Meta.DisplayName=SCP: Containment Breach Multiplayer
 Meta.Description=SCP: Containment Breach Multiplayer Dedicated Server
-Meta.OS=Windows, Linux
+Meta.OS=Linux
 Meta.AarchSupport=NotSupported
 Meta.Arch=x86_64
 Meta.Author=Greelan
@@ -21,21 +21,21 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.ConfigVersion=3
-Meta.ReleaseNotes=Windows support: the server now starts natively on Windows using SDL's headless video driver
+Meta.ConfigVersion=2
+Meta.ReleaseNotes=RCON Password now comes from AMP's Remote Admin Password setting; ports file reformatted
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=6612bbfc-0034-44d2-a7c1-675997819208
+Meta.AppConfigId=9e2bd2aa-0996-4925-94a7-67763fc810fa
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=SCP: Containment Breach Multiplayer
 App.RootDir=./scpcb/
 App.BaseDirectory=./scpcb/1801280/
 App.SteamWorkshopDownloadLocation=
-App.ExecutableWin=$PATH\powershell.exe
+App.ExecutableWin=1801280\server.exe
 App.ExecutableLinux=/bin/bash
 App.WorkingDir=1801280
-App.LinuxCommandLineArgs=-c "mkdir -p serverlogs; for d in yesterday today tomorrow; do set -- \"$@\" \"serverlogs/$(LC_ALL=C date -d $d '+%d %b %Y').txt\"; done; tail -q -n0 -F \"$@\" 2>/dev/null & tpid=$!; /usr/bin/xvfb-run -a /usr/bin/wine server.exe & pid=$!; trap 'kill $pid $tpid 2>/dev/null' TERM INT; wait $pid; kill $tpid 2>/dev/null" amp-launch
-App.WindowsCommandLineArgs=-NoProfile -NonInteractive -ExecutionPolicy Bypass -Command "$env:SDL_VIDEODRIVER = 'dummy'; New-Item -ItemType Directory -Force -Path 'serverlogs' | Out-Null; $pos = @{}; Get-ChildItem -Path 'serverlogs' -Filter '*.txt' | ForEach-Object { $pos[$_.FullName] = $_.Length }; $p = Start-Process -FilePath '.\server.exe' -NoNewWindow -PassThru; try { while ($true) { $done = $p.HasExited; Get-ChildItem -Path 'serverlogs' -Filter '*.txt' | ForEach-Object { $o = [long]$pos[$_.FullName]; if ($_.Length -gt $o) { $s = [IO.File]::Open($_.FullName, 'Open', 'Read', 'ReadWrite'); $s.Position = $o; $r = New-Object IO.StreamReader($s); $t = $r.ReadToEnd(); $pos[$_.FullName] = $s.Position; $r.Close(); foreach ($l in ($t -split '\r?\n')) { if ($l) { [Console]::WriteLine($l) } } } }; if ($done) { break }; Start-Sleep -Milliseconds 500 } } finally { if (-not $p.HasExited) { Stop-Process -Id $p.Id -Force } }"
+App.LinuxCommandLineArgs=-c "mkdir -p serverlogs; echo DIAG: $(findmnt -no FSTYPE,OPTIONS -T . 2>&1) / $(findmnt -no FSTYPE,OPTIONS -T /tmp 2>&1); if findmnt -no OPTIONS -T . 2>/dev/null | tr , \"\n\" | grep -qx noexec; then r=/tmp/scpcb-run; rm -rf \"$r\"; mkdir -p \"$r\"; for f in *; do case \"$f\" in *.exe|*.dll) cp \"$f\" \"$r/\";; *) ln -s \"$PWD/$f\" \"$r/$f\";; esac; done; echo \"The instance folder is mounted noexec, so the server runs from a local copy of its binaries.\"; cd \"$r\"; fi; for d in yesterday today tomorrow; do set -- \"$@\" \"serverlogs/$(LC_ALL=C date -d $d '+%d %b %Y').txt\"; done; tail -q -n0 -F \"$@\" 2>/dev/null & tpid=$!; /usr/bin/xvfb-run -a /usr/bin/wine server.exe & pid=$!; trap 'kill $pid $tpid 2>/dev/null' TERM INT; wait $pid; kill $tpid 2>/dev/null" amp-launch
+App.WindowsCommandLineArgs=
 App.CommandLineArgs={{$PlatformArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
