@@ -48,7 +48,7 @@
     "UpdateStageName": "Server Settings Template Download",
     "UpdateSourcePlatform": "Linux",
     "UpdateSource": "FetchURL",
-    "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/710300c1ff3acdfe6ed0e946ebd316b0f19b6b97/battlefield-1942serversettings.con",
+    "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/battlefield-1942serversettings.con",
     "UpdateSourceArgs": "AMP_serversettings.con",
     "UpdateSourceTarget": "{{$FullRootDir}}",
     "OverwriteExistingFiles": true,
@@ -59,7 +59,7 @@
     "UpdateSourcePlatform": "Linux",
     "UpdateSource": "Executable",
     "UpdateSourceData": "/bin/bash",
-    "UpdateSourceArgs": "-c \"cd \\\"{{$FullBaseDir}}\\\"; echo \\\"kernel $(uname -r)\\\"; df -T . | tail -1; stat -c '%i %n' . bf1942_lnxded.static mods mods/bf1942; ls -d /lib/i386-linux-gnu /lib/ld-linux.so.2; dpkg -l | awk '/i386/{print $2}' | paste -sd' '; ulimit -a | paste -sd';'; timeout 25 ./bf1942_lnxded.static </dev/null; echo \\\"static_exit=$?\\\"; tail -4 mods/bf1942/logs/bflog_local.log; timeout 25 ./bf1942_lnxded.dynamic </dev/null; echo \\\"dyn_exit=$?\\\"; tail -4 mods/bf1942/logs/bflog_local.log; ldd ./bf1942_lnxded.dynamic | grep -i 'not found'; echo DIAGEND\"",
+    "UpdateSourceArgs": "-c \"cd \\\"{{$FullBaseDir}}\\\"; df -T . /tmp | tail -2; stat -c '%i %n' . bf1942_lnxded.static mods mods/bf1942 mods/bf1942/settings/serversettings.con mods/bf1942/archive/bf1942/levels 2>&1; du -sh . ; mkdir -p /tmp/bfdiag && cp bf1942_lnxded.static /tmp/bfdiag/ && stat -c '%i %n' /tmp/bfdiag/bf1942_lnxded.static; ln -sfn /tmp/bfdiag/bf1942_lnxded.static bf1942_lnxded; timeout 40 ./bf1942_lnxded </dev/null; echo \\\"tmp_exit=$?\\\"; tail -6 mods/bf1942/logs/bflog_local.log; ln -sfn bf1942_lnxded.static bf1942_lnxded; echo DIAGEND\"",
     "SkipOnFailure": true
   }
 ]
