@@ -1,4 +1,4 @@
-Meta.DisplayName=BattleBit Remastered
+Meta.DisplayName=BattleBit Remastered [bot]
 Meta.Description=BattleBit Remastered Dedicated Server. The developers must whitelist the server's public IP before it can connect to the master server and appear in the server browser.
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -20,7 +20,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=8461f386-6a15-4e3e-b9d7-0dceb3db0ae3
+Meta.AppConfigId=d686ccaa-c4e4-4380-9628-bf6c1e395f66
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
