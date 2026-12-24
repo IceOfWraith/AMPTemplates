@@ -1,4 +1,4 @@
-Meta.DisplayName=Interstellar Rift
+Meta.DisplayName=Interstellar Rift [bot]
 Meta.Description=Interstellar Rift Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=a17ac474-f303-467f-b5b6-73a9fa54229e
+Meta.AppConfigId=b1bf5518-5d03-47c7-8db2-af4078ab3839
 Meta.ConfigVersion=2
 Meta.ReleaseNotes=Runs the server under a pseudo-terminal on Linux so Wine gives it a console, writes a default server.json before the first start so AMP's settings apply, makes the winescript fail visibly instead of hanging, and reaches Ready on the first start of a new galaxy
 Meta.BreakingReleaseNotes=
