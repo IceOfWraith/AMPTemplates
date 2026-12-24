@@ -1,4 +1,4 @@
-Meta.DisplayName=IOSoccer
+Meta.DisplayName=IOSoccer [bot]
 Meta.Description=IOSoccer Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=808cd472-d0a4-4ebe-9761-583fa1c33605
+Meta.AppConfigId=567339f7-928a-4c03-a85a-1067db7a676c
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
