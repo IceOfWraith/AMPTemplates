@@ -1,4 +1,4 @@
-Meta.DisplayName=Dyson Sphere Program [bot]
+Meta.DisplayName=Dyson Sphere Program
 Meta.Description=Dyson Sphere Program Dedicated Server using the Nebula Multiplayer Mod
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=c87f1f75-3246-4d02-b02d-c91f681ead22
+Meta.AppConfigId=6f11f8c3-6fcc-4474-a2e4-e19b50ef1e65
 Meta.ImportableExtensions=[]
 App.DisplayName=Dyson Sphere Program
 App.RootDir=./dsp/
@@ -35,7 +35,7 @@ App.ExecutableLinux=/usr/bin/xvfb-run
 App.WorkingDir=1366540
 App.LinuxCommandLineArgs=-a /bin/bash -c "unset USERPROFILE; args=(); for a in \"$@\"; do if [[ \"$a\" == '!DSP_AUTO!' ]]; then if ls \"{{$FullBaseDir}}userprofile/Documents/Dyson Sphere Program/Save/\"*.dsv > /dev/null 2>&1; then args+=(-load-latest); else args+=(-newgame-cfg); fi; else args+=(\"$a\"); fi; done; exec /usr/bin/wine ./DSPGAME.exe \"${args[@]}\"" amp-launch
 App.WindowsCommandLineArgs=/D /V:ON /C (if exist "{{$FullBaseDir}}userprofile\Documents\Dyson Sphere Program\Save\*.dsv" (set DSP_AUTO=-load-latest) else (set DSP_AUTO=-newgame-cfg)) & DSPGAME.exe
-App.CommandLineArgs={{$PlatformArgs}} -batchmode -nographics -nebula-server {{StartMode}} {{$FormattedArgs}}
+App.CommandLineArgs={{$PlatformArgs}} -batchmode -nographics -nebula-server -logFile "{{$FullBaseDir}}player.log" {{StartMode}} {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"SteamAppId":"1366540","USERPROFILE":"{{$FullBaseDir}}userprofile","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDLLOVERRIDES":"mscoree=n,b;mshtml=n,b;winhttp=n,b","WINEDEBUG":"-all"}
