@@ -12,7 +12,7 @@
         "UpdateStageName": "Steam Emulator Settings Directory Creation",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "CreateDirectory",
-        "UpdateSourceArgs": "{{$FullBaseDir}}DSPGAME_Data/Plugins/steam_settings",
+        "UpdateSourceArgs": "{{$FullBaseDir}}DSPGAME_Data/Plugins/x86_64/steam_settings",
         "SkipOnFailure": false
     },
     {
@@ -20,7 +20,7 @@
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
         "UpdateSourceData": "https://gitlab.com/Mr_Goldberg/goldberg_emulator/-/jobs/2987292049/artifacts/raw/steam_api64.dll",
-        "UpdateSourceTarget": "{{$FullBaseDir}}DSPGAME_Data/Plugins",
+        "UpdateSourceTarget": "{{$FullBaseDir}}DSPGAME_Data/Plugins/x86_64",
         "OverwriteExistingFiles": true,
         "SkipOnFailure": false
     },
@@ -29,7 +29,7 @@
         "UpdateSourcePlatform": "All",
         "UpdateSource": "CreateFile",
         "UpdateSourceData": "",
-        "UpdateSourceArgs": "{{$FullBaseDir}}DSPGAME_Data/Plugins/steam_settings/disable_networking.txt",
+        "UpdateSourceArgs": "{{$FullBaseDir}}DSPGAME_Data/Plugins/x86_64/steam_settings/disable_networking.txt",
         "OverwriteExistingFiles": true,
         "SkipOnFailure": false
     },
@@ -38,7 +38,7 @@
         "UpdateSourcePlatform": "All",
         "UpdateSource": "CreateFile",
         "UpdateSourceData": "1366540",
-        "UpdateSourceArgs": "{{$FullBaseDir}}DSPGAME_Data/Plugins/steam_appid.txt",
+        "UpdateSourceArgs": "{{$FullBaseDir}}DSPGAME_Data/Plugins/x86_64/steam_appid.txt",
         "OverwriteExistingFiles": true,
         "SkipOnFailure": false
     },
@@ -127,7 +127,7 @@
         "UpdateStageName": "nebula.cfg File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/6bae4b350997cea70b6cdc3e19177999f4d0e3ec/dyson-sphere-programnebula.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dyson-sphere-programnebula.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}BepInEx/config",
         "UpdateSourceArgs": "nebula.cfg",
         "OverwriteExistingFiles": false,
@@ -137,7 +137,7 @@
         "UpdateStageName": "nebulaGameDescSettings.cfg File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/6bae4b350997cea70b6cdc3e19177999f4d0e3ec/dyson-sphere-programnebulagds.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dyson-sphere-programnebulagds.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}BepInEx/config",
         "UpdateSourceArgs": "nebulaGameDescSettings.cfg",
         "OverwriteExistingFiles": false,
