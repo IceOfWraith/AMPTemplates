@@ -1,4 +1,4 @@
-Meta.DisplayName=LanguageTool Server
+Meta.DisplayName=LanguageTool Server [bot]
 Meta.Description=Self-hosted LanguageTool HTTP server for grammar, style and spell checking in over 20 languages
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Java is now downloaded when the latest version can't be looked up, so containers no longer loop on a missing Java
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=c89ecace-e22a-4635-a8d5-964132944058
+Meta.AppConfigId=ef9b0d1e-48b0-490a-87d1-43f8b776558d
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=LanguageTool Server
