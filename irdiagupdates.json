@@ -3,7 +3,7 @@
         "UpdateStageName": "Diag Script Download",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/irdiagwinescript.sh",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/364c0fe0cc2b56eca24c59240275404d4da88f4d/irdiagwinescript.sh",
         "UpdateSourceArgs": "diag.sh",
         "UpdateSourceTarget": "{{$FullInstanceDir}}",
         "OverwriteExistingFiles": true,
