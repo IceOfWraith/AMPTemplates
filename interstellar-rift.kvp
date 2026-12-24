@@ -1,4 +1,4 @@
-Meta.DisplayName=Interstellar Rift [bot]
+Meta.DisplayName=Interstellar Rift
 Meta.Description=Interstellar Rift Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=17810915-7de5-41a8-bfdc-b6fa509166ea
+Meta.AppConfigId=a17ac474-f303-467f-b5b6-73a9fa54229e
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
@@ -34,9 +34,9 @@ App.SteamWorkshopDownloadLocation=
 App.ExecutableWin=
 App.ExecutableLinux=/usr/bin/xvfb-run
 App.WorkingDir=server/Build
-App.LinuxCommandLineArgs=-a /usr/bin/wine "{{$FullBaseDir}}Build/IR.exe" -server -inline -linux
+App.LinuxCommandLineArgs=-a /usr/bin/script -qfec "/usr/bin/wine '{{$FullBaseDir}}Build/IR.exe' -server -inline -linux -nossl -noConsoleAutoComplete" /dev/null
 App.WindowsCommandLineArgs=
-App.CommandLineArgs={{$PlatformArgs}} -nossl -noConsoleAutoComplete
+App.CommandLineArgs={{$PlatformArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"SteamAppId":"363360","WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all","WINEDLLOVERRIDES":"mscoree=n,b;mshtml=n,b"}
