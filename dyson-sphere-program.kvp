@@ -1,4 +1,4 @@
-Meta.DisplayName=Dyson Sphere Program
+Meta.DisplayName=Dyson Sphere Program [bot]
 Meta.Description=Dyson Sphere Program Dedicated Server using the Nebula Multiplayer Mod
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=6f11f8c3-6fcc-4474-a2e4-e19b50ef1e65
+Meta.AppConfigId=c87f1f75-3246-4d02-b02d-c91f681ead22
 Meta.ImportableExtensions=[]
 App.DisplayName=Dyson Sphere Program
 App.RootDir=./dsp/
