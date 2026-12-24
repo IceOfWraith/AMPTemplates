@@ -124,7 +124,7 @@
         "DisplayName": "Default Gamemode",
         "Category": "BallisticNG:stadia_controller",
         "Subcategory": "Server:dns:1",
-        "Description": "Gamemode the server uses by default",
+        "Description": "Gamemode the server uses by default. The game falls back to Race when it cannot use the chosen gamemode at startup; players can still vote for other gamemodes",
         "Keywords": "gamemode,mode",
         "FieldName": "Gamemode",
         "InputType": "enum",
