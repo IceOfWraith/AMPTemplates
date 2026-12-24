@@ -1,4 +1,4 @@
-Meta.DisplayName=BattleBit Remastered
+Meta.DisplayName=BattleBit Remastered [bot]
 Meta.Description=BattleBit Remastered Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -20,7 +20,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=8461f386-6a15-4e3e-b9d7-0dceb3db0ae3
+Meta.AppConfigId=13a5990e-136a-4142-bc1b-56597ae58c06
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
