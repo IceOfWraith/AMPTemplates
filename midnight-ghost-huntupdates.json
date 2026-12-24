@@ -12,7 +12,7 @@
         "UpdateStageName": "CustomRules.ini Seed",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/midnight-ghost-huntCustomRules.ini",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/e05268323ee8fc761989a15d7c2f25262cd8d764/midnight-ghost-huntCustomRules.ini",
         "UpdateSourceArgs": "CustomRules.ini",
         "UpdateSourceTarget": "{{$FullBaseDir}}",
         "OverwriteExistingFiles": false,

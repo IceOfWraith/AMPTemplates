@@ -1,4 +1,4 @@
-Meta.DisplayName=Midnight Ghost Hunt
+Meta.DisplayName=Midnight Ghost Hunt [bot]
 Meta.Description=Midnight Ghost Hunt Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=192757a8-e6c0-4068-a4e0-3145f418d68b
+Meta.AppConfigId=05fe0f64-28dc-4d71-9e40-6ff495faa0c5
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Midnight Ghost Hunt
