@@ -37,7 +37,7 @@ if ! wget -q https://raw.githubusercontent.com/Winetricks/winetricks/refs/tags/2
 fi
 chmod +x winetricks
 
-PACKAGES="corefonts vcrun2012 dotnet48 sound=disabled"
+PACKAGES="corefonts dotnet48 sound=disabled"
 echo "" > winescript_log.txt 2>&1
 for PACKAGE in $PACKAGES; do
   echo "Installing $PACKAGE"
