@@ -9,10 +9,17 @@
         "SkipOnFailure": false
     },
     {
+        "UpdateStageName": "Create Config Directory",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullBaseDir}}MidnightGhostHunt/Saved/Config/WindowsServer",
+        "SkipOnFailure": false
+    },
+    {
         "UpdateStageName": "Custom Rules Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/135119e2e258b915027e1e3c3824eea7f9cdd698/midnight-ghost-huntcustomrules.ini",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/midnight-ghost-huntcustomrules.ini",
         "UpdateSourceArgs": "CustomRules.ini",
         "UpdateSourceTarget": "{{$FullBaseDir}}MidnightGhostHunt/Saved/Config/WindowsServer",
         "OverwriteExistingFiles": false,
