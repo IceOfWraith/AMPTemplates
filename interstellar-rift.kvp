@@ -1,4 +1,4 @@
-Meta.DisplayName=Interstellar Rift [bot]
+Meta.DisplayName=Interstellar Rift
 Meta.Description=Interstellar Rift Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -21,9 +21,9 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=018e43c5-2adc-4f8d-a651-0b63d048b23d
+Meta.AppConfigId=a17ac474-f303-467f-b5b6-73a9fa54229e
 Meta.ConfigVersion=2
-Meta.ReleaseNotes=Runs the server under a pseudo-terminal on Linux so Wine gives it a console, writes a default server.json before the first start so AMP's settings apply, and makes the winescript fail visibly instead of hanging
+Meta.ReleaseNotes=Runs the server under a pseudo-terminal on Linux so Wine gives it a console, writes a default server.json before the first start so AMP's settings apply, makes the winescript fail visibly instead of hanging, and reaches Ready on the first start of a new galaxy
 Meta.BreakingReleaseNotes=
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
@@ -89,7 +89,7 @@ App.ApplicationReadyMode=RegexMatch
 Console.FilterMatchRegex=(\e\[(\d+;)*(\d+)?[ABCDHJKfmsu]|\e\[?[?\>\=\da-z]+)
 Console.FilterMatchReplacement=
 Console.ThrowawayMessageRegex=^$
-Console.AppReadyRegex=^[\d-]+ [\d\.,:]+\s+\[Game\.Universe\.Galaxy\]\s+:\s+.* INFO - Finished loading galaxy\s+$
+Console.AppReadyRegex=^[\d-]+ [\d\.,:]+\s+\[Game\.Universe\.(?:Galaxy|SystemManager)\]\s+:\s+.* INFO - (?:Finished loading galaxy|Ghost client connected \(System: .+\))\s*$
 Console.UserJoinRegex=^.*INFO: Player (?<username>.+?) joined server.*$
 Console.UserLeaveRegex=^.*INFO: Player (?<username>.+?) left server.*$
 Console.UserChatRegex=^$
