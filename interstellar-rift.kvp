@@ -1,4 +1,4 @@
-Meta.DisplayName=Interstellar Rift
+Meta.DisplayName=Interstellar Rift [bot]
 Meta.Description=Interstellar Rift Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=a17ac474-f303-467f-b5b6-73a9fa54229e
+Meta.AppConfigId=9c9dff8e-b5f3-4b84-ac9d-9e409905305f
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=Stops installing the Visual C++ 2012 runtime, which the 64-bit server doesn't use and whose 32-bit installer crashes in Windows container mode, and gives each Wine component up to 3 hours to install
 Meta.BreakingReleaseNotes=
