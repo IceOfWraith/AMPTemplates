@@ -1,4 +1,4 @@
-Meta.DisplayName=SCP: Labrat
+Meta.DisplayName=SCP: Labrat [bot]
 Meta.Description=SCP: Labrat Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=2
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=5e0fb505-f6db-4f5c-ba47-fcea80cc1a45
+Meta.AppConfigId=f834a699-6f71-412a-9655-6df92e5351b9
 Meta.ImportableExtensions=[]
 App.DisplayName=SCP: Labrat
 App.RootDir=./scp-labrat/
