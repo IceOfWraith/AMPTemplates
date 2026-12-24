@@ -1,4 +1,4 @@
-Meta.DisplayName=Arma 2: Operation Arrowhead
+Meta.DisplayName=Arma 2: Operation Arrowhead [bot]
 Meta.Description=Arma 2: Operation Arrowhead Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=3c8962c5-69c9-40b6-962e-20ab3ca412b1
+Meta.AppConfigId=0e67834d-38fd-4c85-b84f-3382a0a5bd45
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
