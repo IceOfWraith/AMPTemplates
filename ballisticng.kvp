@@ -1,4 +1,4 @@
-Meta.DisplayName=BallisticNG
+Meta.DisplayName=BallisticNG [bot]
 Meta.Description=BallisticNG Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=07555e43-0d30-4e23-b9d0-77d511af2f80
+Meta.AppConfigId=eb168e05-4071-40aa-9572-bf114cecc02b
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=BallisticNG
