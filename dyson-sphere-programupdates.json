@@ -136,7 +136,7 @@
         "UpdateStageName": "nebula.cfg File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/e6c6416907dbbd0137f146392a350dc9e65fa3ba/dyson-sphere-programnebula.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dyson-sphere-programnebula.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}BepInEx/config",
         "UpdateSourceArgs": "nebula.cfg",
         "OverwriteExistingFiles": false,
@@ -146,7 +146,7 @@
         "UpdateStageName": "nebulaGameDescSettings.cfg File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/e6c6416907dbbd0137f146392a350dc9e65fa3ba/dyson-sphere-programnebulagds.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dyson-sphere-programnebulagds.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}BepInEx/config",
         "UpdateSourceArgs": "nebulaGameDescSettings.cfg",
         "OverwriteExistingFiles": false,
@@ -181,6 +181,15 @@
         "UpdateSource": "Executable",
         "UpdateSourceData": "/bin/bash",
         "UpdateSourceArgs": "-c \"t=\\\"{{$FullBaseDir}}userprofile/Documents/Dyson Sphere Program\\\"; d=\\\"{{$FullRootDir}}.wine/drive_c/users/$(id -un)/Documents\\\"; mkdir -p \\\"$t/Save\\\"; [[ -L \\\"$d\\\" ]] && rm -f \\\"$d\\\"; mkdir -p \\\"$d\\\"; l=\\\"$d/Dyson Sphere Program\\\"; if [[ -d \\\"$l\\\" && ! -L \\\"$l\\\" ]]; then cp -an \\\"$l/.\\\" \\\"$t/\\\" && rm -rf \\\"$l\\\"; fi; ln -sfn \\\"$t\\\" \\\"$l\\\" && echo \\\"Save folder linked into the Wine prefix\\\"\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Game Options File Creation",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "<Options>\n  <CurrentVersion>\n    <VersionNumber>6</VersionNumber>\n  </CurrentVersion>\n  <Miscellaneous>\n    <Language>1033</Language>\n  </Miscellaneous>\n</Options>\n",
+        "UpdateSourceArgs": "{{$FullBaseDir}}userprofile/Documents/Dyson Sphere Program/options.xml",
+        "OverwriteExistingFiles": false,
         "SkipOnFailure": false
     }
 ]
