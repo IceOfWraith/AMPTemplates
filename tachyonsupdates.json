@@ -3,7 +3,7 @@
     "UpdateStageName": "Server Download Script",
     "UpdateSourcePlatform": "All",
     "UpdateSource": "FetchURL",
-    "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/tachyonsdownload.sh",
+    "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/fa97b95c9bd338354ff618f4a91fa23bcb1044dc/tachyonsdownload.sh",
     "UpdateSourceTarget": "{{$FullBaseDir}}",
     "UnzipUpdateSource": false,
     "OverwriteExistingFiles": true,
