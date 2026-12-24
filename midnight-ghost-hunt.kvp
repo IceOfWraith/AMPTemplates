@@ -1,4 +1,4 @@
-Meta.DisplayName=Midnight Ghost Hunt
+Meta.DisplayName=Midnight Ghost Hunt [bot]
 Meta.Description=Midnight Ghost Hunt Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=2
 Meta.ReleaseNotes=Ship CustomRules.ini as midnight-ghost-huntcustomrules.ini and download it into the server config folder
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=192757a8-e6c0-4068-a4e0-3145f418d68b
+Meta.AppConfigId=7d4f432b-f0e0-4361-821d-71ff4dd3ff59
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Midnight Ghost Hunt
