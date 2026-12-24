@@ -101,15 +101,6 @@
         "SkipOnFailure": false
     },
     {
-        "UpdateStageName": "BepInEx Console Logging",
-        "UpdateSourcePlatform": "All",
-        "UpdateSource": "CreateFile",
-        "UpdateSourceData": "[Logging.Console]\n\nEnabled = true\n",
-        "UpdateSourceArgs": "{{$FullBaseDir}}BepInEx/config/BepInEx.cfg",
-        "OverwriteExistingFiles": false,
-        "SkipOnFailure": false
-    },
-    {
         "UpdateStageName": "BepInEx Plugins Directory Creation",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "CreateDirectory",
@@ -136,7 +127,7 @@
         "UpdateStageName": "nebula.cfg File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/2695a6782a0ca86347d76812e813afcf8e4af34b/dyson-sphere-programnebula.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dyson-sphere-programnebula.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}BepInEx/config",
         "UpdateSourceArgs": "nebula.cfg",
         "OverwriteExistingFiles": false,
@@ -146,7 +137,7 @@
         "UpdateStageName": "nebulaGameDescSettings.cfg File Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/2695a6782a0ca86347d76812e813afcf8e4af34b/dyson-sphere-programnebulagds.cfg",
+        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/dyson-sphere-programnebulagds.cfg",
         "UpdateSourceTarget": "{{$FullBaseDir}}BepInEx/config",
         "UpdateSourceArgs": "nebulaGameDescSettings.cfg",
         "OverwriteExistingFiles": false,
