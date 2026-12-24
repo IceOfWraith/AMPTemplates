@@ -1,4 +1,4 @@
-Meta.DisplayName=Dyson Sphere Program [bot]
+Meta.DisplayName=Dyson Sphere Program
 Meta.Description=Dyson Sphere Program Dedicated Server using the Nebula Multiplayer Mod
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=34ceed0a-6497-4bec-a614-eba24aa8ad47
+Meta.AppConfigId=6f11f8c3-6fcc-4474-a2e4-e19b50ef1e65
 Meta.ImportableExtensions=[]
 App.DisplayName=Dyson Sphere Program
 App.RootDir=./dsp/
@@ -33,7 +33,7 @@ App.SteamWorkshopDownloadLocation=
 App.ExecutableWin=$PATH\cmd.exe
 App.ExecutableLinux=/usr/bin/xvfb-run
 App.WorkingDir=1366540
-App.LinuxCommandLineArgs=-a /bin/bash -c "unset USERPROFILE; args=(); for a in \"$@\"; do if [[ \"$a\" == '!DSP_AUTO!' ]]; then if ls \"{{$FullBaseDir}}userprofile/Documents/Dyson Sphere Program/Save/\"*.dsv > /dev/null 2>&1; then args+=(-load-latest); else args+=(-newgame-cfg); fi; else args+=(\"$a\"); fi; done; echo DBG id=$(id) home=$HOME user=$USER; /usr/bin/wine --version; ls -la DSPGAME_Data/Plugins/x86_64/steam_api64.dll; WINEDEBUG=err+all,fixme-all /usr/bin/wine ./DSPGAME.exe \"${args[@]}\"; echo DBG exit=$?" amp-launch
+App.LinuxCommandLineArgs=-a /bin/bash -c "unset USERPROFILE; args=(); for a in \"$@\"; do if [[ \"$a\" == '!DSP_AUTO!' ]]; then if ls \"{{$FullBaseDir}}userprofile/Documents/Dyson Sphere Program/Save/\"*.dsv > /dev/null 2>&1; then args+=(-load-latest); else args+=(-newgame-cfg); fi; else args+=(\"$a\"); fi; done; { echo DBG id=$(id); /usr/bin/wine --version; cat /etc/os-release; } > dbg.txt 2>&1; ls -la DSPGAME_Data/Plugins/x86_64/steam_api64.dll; WINEDEBUG=err+all,fixme-all /usr/bin/wine ./DSPGAME.exe \"${args[@]}\"; echo DBG exit=$?" amp-launch
 App.WindowsCommandLineArgs=/D /V:ON /C (if exist "{{$FullBaseDir}}userprofile\Documents\Dyson Sphere Program\Save\*.dsv" (set DSP_AUTO=-load-latest) else (set DSP_AUTO=-newgame-cfg)) & DSPGAME.exe
 App.CommandLineArgs={{$PlatformArgs}} -batchmode -nographics -nebula-server {{StartMode}} {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
