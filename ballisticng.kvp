@@ -1,4 +1,4 @@
-Meta.DisplayName=BallisticNG
+Meta.DisplayName=BallisticNG [bot]
 Meta.Description=BallisticNG Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=2
 Meta.ReleaseNotes=Runs the server in a terminal so it reaches the lobby, detects Ready from the lobby, stops with svrquit and exposes all server settings
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=07555e43-0d30-4e23-b9d0-77d511af2f80
+Meta.AppConfigId=62699a31-8e9a-4411-98f4-e389c2132a29
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=BallisticNG
