@@ -1,0 +1,150 @@
+[
+    {
+        "UpdateStageName": "Create Folders",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Create Folders",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullRootDir}}data",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Create Folders",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullRootDir}}volumes",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerImage}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/image",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerDataPath}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/data_path",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerFolders}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/folders",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerMounts}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/mounts",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerEnv}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/env",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerPort1}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/port1",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerPort2}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/port2",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerPort3}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/port3",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerUser}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/user",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerMemory}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/memory",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerCPUs}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/cpus",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "{{ContainerGPU}}",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set/gpu",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Prepare Script",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "#!/bin/bash\n# Validates the instance's settings and creates its container. AMP then only runs \"engine start -a <name>\".\n# Settings are read from files in control/set, so nothing a user types is ever parsed by a shell.\n# Arguments, all supplied by AMP: root dir, instance ID, bind IP, host port 1, 2 and 3.\nset -euo pipefail\nexport LC_ALL=C XDG_RUNTIME_DIR=\"/run/user/$(id -u)\"\nunset LD_LIBRARY_PATH LD_PRELOAD\numask 077\nexec 3>&1\n\nroot=$(realpath \"$1\") id=$2 ip=$3\nhost_ports=(\"$4\" \"$5\" \"$6\")\ncontrol=$root/control engine=$root/control/engine\npolicy=/etc/amp-docker-container.conf\nname=amp-ct-$4\n\nfail() { echo \"ERROR: $*\" >&3; exit 1; }\n\n# Single-line setting\nvalue() {\n  local v\n  v=$(<\"$control/set/$1\")\n  [[ $v != *[[:cntrl:]]* ]] || fail \"Setting '$1' contains control characters\"\n  printf '%s' \"$v\"\n}\n\n# Multi-line setting, without blank lines and comments\nlines() { tr -d '\\r' < \"$control/set/$1\" | grep -vE '^[[:space:]]*(#|$)' || true; }\n\ncontainer_path() {\n  [[ $1 =~ ^/[A-Za-z0-9._/-]*[A-Za-z0-9_-]$ && $1/ != */../* && $1/ != */./* ]] || fail \"'$1' is not a valid container path\"\n}\n\n[ \"$(id -u)\" != 0 ] || fail \"AMP must not run as root\"\n[[ $id =~ ^[0-9a-fA-F-]{36}$ ]] || fail \"Unexpected instance ID\"\n[[ $ip =~ ^[0-9]+(\\.[0-9]+){3}$ ]] || fail \"The IP binding must be an IPv4 address\"\n[[ $root != *[:,]* ]] || fail \"The instance path must not contain ':' or ','\"\n[ -x \"$engine\" ] || fail \"Podman or Docker was not found. Install one, then run Update\"\nrootless=no\n[ \"$(basename \"$(realpath \"$engine\")\")\" != podman ] || rootless=podman\n\n# Host policy: only root can grant host paths, limit registries or allow the image's own user\nregistries=() mounts=() image_user=no browsable=no\nif [ -e \"$policy\" ]; then\n  [ -n \"$(find -L \"$policy\" -maxdepth 0 -type f -user 0 ! -perm /022)\" ] || fail \"$policy must be owned by root and writable only by root\"\n  while IFS='=' read -r key val; do\n    case $key in\n      registry) registries+=(\"$val\") ;;\n      mount) mounts+=(\"$val\") ;;\n      allow_image_user) image_user=$val ;;\n      browsable_data) browsable=$val ;;\n      ''|'#'*) ;;\n      *) fail \"Unknown entry '$key' in $policy\" ;;\n    esac\n  done < <(tr -d '\\r' < \"$policy\")\nfi\n\nimage=$(value image)\n[ -n \"$image\" ] || fail \"Set the Container Image first\"\nfirst=${image%%/*}\nif [[ $image != */* ]]; then image=docker.io/library/$image\nelif [[ $first != *[.:]* && $first != localhost ]]; then image=docker.io/$image; fi\npart='[a-z0-9]+(([._]|__|-+)[a-z0-9]+)*'\n[[ $image =~ ^[a-z0-9]([a-z0-9.-]*[a-z0-9])?(:[0-9]+)?(/$part)+(:[A-Za-z0-9_][A-Za-z0-9._-]*)?(@sha256:[0-9a-f]{64})?$ ]] || fail \"'$image' is not a valid image name\"\nregistry=${image%%/*}\n[[ $registry != localhost ]] || fail \"Local images are not allowed\"\nif [ ${#registries[@]} -gt 0 ]; then\n  [[ \" ${registries[*]} \" == *\" $registry \"* ]] || fail \"Registry '$registry' is not allowed by $policy\"\nfi\n\nargs=(--name \"$name\" --label \"com.cubecoders.amp.instance=$id\" --log-driver none\n      --security-opt no-new-privileges --cap-drop ALL --pids-limit 4096)\n\ncase $(value user) in\n  amp)\n    args+=(--user \"$(id -u):$(id -g)\")\n    [ $rootless = no ] || args+=(--userns keep-id) ;;\n  image)\n    # With a root daemon, container root could leave root-owned setuid files in the instance folder\n    [ $rootless = podman ] || [ \"$image_user\" = yes ] || fail \"'Image default' user needs rootless Podman, or allow_image_user=yes in $policy\"\n    for cap in CHOWN DAC_OVERRIDE FOWNER KILL NET_BIND_SERVICE SETGID SETUID; do args+=(--cap-add \"$cap\"); done ;;\n  *) fail \"Invalid container user\" ;;\nesac\n\ndata=$root/data\n[ -d \"$data\" ] && [ ! -L \"$data\" ] || fail \"The data folder is missing or is a link\"\ndata_path=$(value data_path)\ncontainer_path \"$data_path\"\n\n# Volumes live outside data/, so nothing in File Manager can swap one for a link between this check and the start\nvolume() {\n  container_path \"$1\"\n  local dir=$root/volumes/${1//\\//_}\n  mkdir -p \"$dir\"\n  args+=(-v \"$dir:$1:z\")\n}\n\n# File Manager follows links, so a container that can write to data/ could expose the rest of AMP's files through one\nif [ \"$browsable\" = yes ]; then\n  args+=(-v \"$data:$data_path:z\")\nelse\n  [ -z \"$(find \"$data\" -type l -print -quit)\" ] || fail \"Remove the links from the instance's files first\"\n  volume \"$data_path\"\n  args+=(-v \"$data:/amp-files:ro,z\")\nfi\nwhile IFS= read -r path; do volume \"$path\"; done < <(lines folders)\n\n# Host paths must match a policy entry exactly: a subfolder could be swapped for a link by another container\nwhile IFS= read -r line; do\n  IFS=: read -r src dst mode extra <<< \"$line\"\n  [ -z \"$extra\" ] && [[ ${mode:=ro} =~ ^(ro|rw)$ ]] || fail \"Mounts must be host-path:container-path[:ro|rw]\"\n  container_path \"$dst\"\n  allowed=no\n  for entry in \"${mounts[@]}\"; do\n    if [ \"$entry\" = \"$src\" ] || { [ \"$entry\" = \"$src:ro\" ] && [ \"$mode\" = ro ]; }; then allowed=yes; fi\n  done\n  [ $allowed = yes ] || fail \"Host path '$src' ($mode) is not allowed by $policy\"\n  [ -e \"$src\" ] || fail \"Host path '$src' does not exist\"\n  args+=(-v \"$src:$dst:$mode\")\ndone < <(lines mounts)\n\nlines env > \"$control/env\"\nif grep -qvE '^[A-Za-z_][A-Za-z0-9_.-]*=' \"$control/env\"; then fail \"Environment variables must be NAME=value, one per line\"; fi\nargs+=(--env-file \"$control/env\")\n\nfor i in 0 1 2; do\n  port=$(value \"port$((i + 1))\")\n  [ -n \"$port\" ] && [ \"$port\" != 0 ] || continue\n  [[ $port =~ ^[1-9][0-9]{0,4}$ ]] && [ \"$port\" -le 65535 ] || fail \"'$port' is not a valid container port\"\n  [[ ${host_ports[i]} =~ ^[0-9]+$ ]] || fail \"Unexpected host port\"\n  args+=(-p \"$ip:${host_ports[i]}:$port/tcp\" -p \"$ip:${host_ports[i]}:$port/udp\")\ndone\n\nmemory=$(value memory) cpus=$(value cpus)\n[[ $memory =~ ^[0-9]{1,8}$ ]] || fail \"The memory limit must be a whole number\"\n[[ $cpus =~ ^[0-9]{1,4}(\\.[0-9]{1,2})?$ ]] || fail \"The CPU limit must be a number\"\n[ \"$memory\" = 0 ] || args+=(--memory \"${memory}m\")\n[[ $cpus =~ ^[0.]+$ ]] || args+=(--cpus \"$cpus\")\n\nif [ \"$(value gpu)\" = true ]; then\n  [ -d /dev/dri ] || fail \"This host has no /dev/dri graphics device\"\n  args+=(--device /dev/dri)\n  if [ $rootless = podman ]; then args+=(--group-add keep-groups)\n  else for gid in $(find /dev/dri -type c -exec stat -c '%g' {} + | sort -u); do args+=(--group-add \"$gid\"); done; fi\nfi\n\n# Everything is valid: replace whatever an earlier run left behind\nfor old in $(\"$engine\" ps -aq --filter \"label=com.cubecoders.amp.instance=$id\"); do\n  \"$engine\" stop -t 10 \"$old\" >/dev/null 2>&1 || true\n  \"$engine\" rm -f -v \"$old\" >/dev/null\ndone\n\nif [ -e \"$control/pull\" ] || ! \"$engine\" image inspect \"$image\" >/dev/null 2>&1; then\n  echo \"Pulling $image\"\n  \"$engine\" pull -q \"$image\" || fail \"Could not pull $image\"\n  rm -f \"$control/pull\"\nfi\n\ncid=$(\"$engine\" create \"${args[@]}\" \"$image\" | tail -n 1)\n[[ $cid =~ ^[0-9a-f]{64}$ ]] || fail \"The container could not be created\"\n\n\"$engine\" inspect \"$cid\" | awk -F'\"' '/\"Type\": \"volume\"/ { v = 1 } v && /\"Destination\"/ { print \"WARNING: \" $4 \" is not saved between restarts. Add it to Extra Data Folders to keep it\"; v = 0 }'\n\n# If AMP has to kill the attached client, the container would keep running: stop it once the client is gone\nsetsid -f bash -c '\n  for i in {1..30}; do pgrep -f \"start -a $2\\$\" >/dev/null && break; sleep 1; done\n  while pgrep -f \"start -a $2\\$\" >/dev/null; do sleep 2; done\n  \"$1\" stop -t 10 \"$3\"' watch \"$engine\" \"$name\" \"$cid\" </dev/null >/dev/null 2>&1 3>&-\n\necho \"Container $name is ready to start\"\n",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/prepare.sh",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Prepare Container",
+        "UpdateStageDescription": "Checks the settings and creates the container",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "\"{{$FullRootDir}}control/prepare.sh\" \"{{$FullRootDir}}.\" {{$InstanceID}} {{$ApplicationIPBinding}} {{$AppPort}} {{$ExtraPort1}} {{$ExtraPort2}}",
+        "ProcessToolOutput": true,
+        "SkipOnFailure": false
+    }
+]

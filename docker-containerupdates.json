@@ -1,0 +1,43 @@
+[
+    {
+        "UpdateStageName": "Create Folders",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/set",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Create Folders",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullRootDir}}data",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Create Folders",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullRootDir}}volumes",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Find Container Engine",
+        "UpdateStageDescription": "Uses Podman if installed, otherwise Docker, the same choice AMP makes",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"e=$(command -v podman || command -v docker) || { echo 'Podman or Docker must be installed on this host'; exit 1; }; chmod 700 '{{$FullRootDir}}control' '{{$FullRootDir}}volumes' && ln -sfn $e '{{$FullRootDir}}control/engine' && echo Using $e\"",
+        "ProcessToolOutput": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Request Image Update",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceData": "",
+        "UpdateSourceArgs": "{{$FullRootDir}}control/pull",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false,
+        "UpdateStageDescription": "Makes the next start pull the image again"
+    }
+]
