@@ -1,4 +1,4 @@
-Meta.DisplayName=TerraTech Worlds
+Meta.DisplayName=TerraTech Worlds [bot]
 Meta.Description=TerraTech Worlds Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Emulated
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=5
 Meta.ReleaseNotes=Config update, added the current server parameters and removed the dedicated server config file. The config file downloaded with server is correct now.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=5936cadc-a3cd-43f0-b06a-df8e829f665f
+Meta.AppConfigId=6988c949-3c25-4f73-a153-427da3ce267d
 Meta.ImportableExtensions=[]
 App.DisplayName=TerraTech Worlds
 App.RootDir=./terratech-worlds/
