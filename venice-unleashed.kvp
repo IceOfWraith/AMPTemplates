@@ -1,4 +1,4 @@
-Meta.DisplayName=Venice Unleashed
+Meta.DisplayName=Venice Unleashed [bot]
 Meta.Description=Venice Unleashed dedicated server, the community server and modding platform for Battlefield 3 (requires your own copy of Battlefield 3 and a VU server key)
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unsupported
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=5d0c7a8e-3f1b-4c62-9a57-2e8b6d41f9c3
+Meta.AppConfigId=db21f14b-35a6-4811-8289-0dcbbe2d1c9b
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=Battlefield 3 Source now defaults to Steam download, and the server checks for the Battlefield 3 game files before it starts
 Meta.BreakingReleaseNotes=
