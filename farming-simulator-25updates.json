@@ -7,14 +7,6 @@
         "SkipOnFailure": false
     },
     {
-        "UpdateStageName": "DIAG",
-        "UpdateSourcePlatform": "Linux",
-        "UpdateSource": "Executable",
-        "UpdateSourceData": "/bin/bash",
-        "UpdateSourceArgs": "-c \"#!/bin/bash\nR=\\\"{{$FullRootDir}}\\\"; L=\\\"/tmp/fs25-diag\\\"; rm -rf \\\"$L\\\"; mkdir -p \\\"$L/run\\\"\nexec > >(tee \\\"${R}work/diag.txt\\\") 2>&1\nexport WINEPREFIX=\\\"$L/wine\\\" WINEARCH=win64\nU=\\\"${R}work/fs25_unpack\\\"; S=\\\"$(ls \\\"$U\\\" | grep -i '^setup.exe$')\\\"\nWINEDEBUG=-all /usr/bin/wineboot --init --update >/dev/null 2>&1; echo \\\"DIAG wineboot rc=$? syswow64 files: $(ls \\\"$L/wine/drive_c/windows/syswow64\\\" | wc -l)\\\"\ncp \\\"$U/$S\\\" \\\"$L/run/\\\"; for f in \\\"$U\\\"/*; do [[ \\\"${f##*/}\\\" == \\\"$S\\\" ]] || ln -s \\\"$f\\\" \\\"$L/run/\\\"; done\nXvfb :97 -screen 0 1024x768x24 >/dev/null 2>&1 & XP=$!; export DISPLAY=:97; sleep 2\nexport WINEDEBUG=-all\nG1=\\\"$(/usr/bin/winepath -w \\\"${R}game\\\")\\\"; G2=\\\"$(/usr/bin/winepath -w \\\"$L/game\\\")\\\"; L1=\\\"$(/usr/bin/winepath -w \\\"${R}work/fs25_install.log\\\")\\\"; L2=\\\"$(/usr/bin/winepath -w \\\"$L/inst.log\\\")\\\"; echo \\\"DIAG paths $G1 $G2 $L1 $L2\\\"\nrun() { local tag=\\\"$1\\\"; shift; local t0=$SECONDS; timeout 60 /usr/bin/wine \\\"$@\\\" > \\\"$L/$tag.log\\\" 2>&1; local rc=$?; echo \\\"DIAG $tag rc=$rc t=$((SECONDS-t0))s $(head -c 300 \\\"$L/$tag.log\\\" | tr '\\n' ' ')\\\"; /usr/bin/wineserver -k 2>/dev/null; sleep 2; }\nrun A \\\"$L/run/$S\\\" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /NOCANCEL /SP- \\\"/DIR=$G1\\\" \\\"/LOG=$L1\\\"\nrun B \\\"$L/run/$S\\\" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /NOCANCEL /SP- \\\"/DIR=$G2\\\" \\\"/LOG=$L1\\\"\nrun C \\\"$L/run/$S\\\" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /NOCANCEL /SP- \\\"/DIR=$G1\\\" \\\"/LOG=$L2\\\"\nrun D \\\"$L/run/$S\\\" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /NOCANCEL /SP- \\\"/DIR=$G2\\\" \\\"/LOG=$L2\\\"\nkill $XP 2>/dev/null; rm -rf \\\"$L\\\"\nexit 1\n\"",
-        "SkipOnFailure": false
-    },
-    {
         "UpdateStageName": "Initialise Wine",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "Executable",
