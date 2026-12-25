@@ -1,4 +1,4 @@
-Meta.DisplayName=Farming Simulator 25 [bot]
+Meta.DisplayName=Farming Simulator 25
 Meta.Description=Farming Simulator 25 Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Emulated
@@ -22,9 +22,9 @@ Meta.ExtraContainerPackages=["xdotool","p7zip-full"]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=True
 Meta.ConfigVersion=6
-Meta.ReleaseNotes=Optional GIANTS DLC installation from named DLC product keys, looked up at the GIANTS download portal or taken from direct HTTPS or uploaded EXE/IMG installers. Run Update while stopped after changing DLC settings, then start. Select installed DLCs for the savegame in the GIANTS web interface.
+Meta.ReleaseNotes=Optional GIANTS DLC installation from named DLC product keys, looked up at the GIANTS download portal or taken from direct HTTPS or uploaded EXE/IMG installers. Run Update while stopped after changing DLC settings, then start. Select installed DLCs for the savegame in the GIANTS web interface. Windows (container): the Wine prefix and the game, installer and DLC programs now run from the container disk, because Wine cannot load programs from the instance folder there; the prefix is archived in the instance and restored on start.
 Meta.BreakingReleaseNotes=Linux now uses Wine instead of Proton GE. Existing container instances: change the image to cubecoders/ampbase:wine-stable. Native hosts: install Wine. Until then the old Proton GE install keeps working but is no longer updated. Savegames and activation are kept in the instance.
-Meta.AppConfigId=d8ab5131-fa8b-4ce8-965e-12867a7b1603
+Meta.AppConfigId=0245cfc5-5fb5-4919-9cb8-c51cccbe31ae
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Farming Simulator 25
@@ -36,7 +36,7 @@ App.StoreDownloadLocations={}
 App.ExecutableWin=
 App.ExecutableLinux=/bin/bash
 App.WorkingDir=game
-App.LinuxCommandLineArgs=-c "if [[ -x /usr/bin/wine ]]; then exec /usr/bin/wine \"{{$FullBaseDir}}game/dedicatedServer.exe\" \"$@\"; elif [[ -x \"{{$FullRootDir}}.proton/proton\" ]]; then unset WINEPREFIX WINEARCH; export STEAM_COMPAT_DATA_PATH=\"{{$FullRootDir}}.proton/compatdata\" STEAM_COMPAT_CLIENT_INSTALL_PATH=\"{{$FullBaseDir}}.steam/steam\" HOME=\"{{$FullBaseDir}}\"; exec \"{{$FullRootDir}}.proton/proton\" runinprefix \"{{$FullBaseDir}}game/dedicatedServer.exe\" \"$@\"; else echo \"ERROR: Wine was not found at /usr/bin/wine, and this instance has no Proton GE runtime to fall back to.\"; exit 1; fi" amp-launch
+App.LinuxCommandLineArgs=-c "if [[ -x /usr/bin/wine ]]; then e=\"{{$FullBaseDir}}game/dedicatedServer.exe\"; r=\"/tmp/fs25-$(printf %s \"{{$FullRootDir}}.wine\" | md5sum | cut -c1-12)/game\"; if [[ \"$(stat -f -c %T \"{{$FullBaseDir}}\" 2>/dev/null)\" == v9fs && -f \"$r/dedicatedServer.exe\" ]]; then e=\"$r/dedicatedServer.exe\"; cd \"$r\"; fi; exec /usr/bin/wine \"$e\" \"$@\"; elif [[ -x \"{{$FullRootDir}}.proton/proton\" ]]; then unset WINEPREFIX WINEARCH; export STEAM_COMPAT_DATA_PATH=\"{{$FullRootDir}}.proton/compatdata\" STEAM_COMPAT_CLIENT_INSTALL_PATH=\"{{$FullBaseDir}}.steam/steam\" HOME=\"{{$FullBaseDir}}\"; exec \"{{$FullRootDir}}.proton/proton\" runinprefix \"{{$FullBaseDir}}game/dedicatedServer.exe\" \"$@\"; else echo \"ERROR: Wine was not found at /usr/bin/wine, and this instance has no Proton GE runtime to fall back to.\"; exit 1; fi" amp-launch
 App.WindowsCommandLineArgs=
 App.CommandLineArgs={{$PlatformArgs}} {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
