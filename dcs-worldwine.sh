@@ -32,10 +32,6 @@ fi
 export WINEPREFIX="$PREFIX" WINEARCH=win64 WINEDEBUG=-all
 export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
 
-# Top-level folders of a DCS server install. On a shared Windows drive they're created in the
-# instance before an install, so the updater writes straight into them.
-INSTALL_DIRS="API Bazar Config CoreMods Data DCSWorld FUI LuaSocket MissionEditor Mods Movies Scripts Sounds Tools Missions Doc dxgi_cache WebGui"
-
 reg() { wine reg add "$@" /f >/dev/null 2>&1; }
 
 init_prefix() {
@@ -69,50 +65,38 @@ init_prefix() {
 }
 
 run_updater() {
-    # $1 = bin folder to run the updater from, $2 = terrains to uninstall, $3 = terrains to install
-    cd "$1" || return 1
-    [[ -f DCS_updater.exe ]] || { echo "ERROR: DCS_updater.exe is missing."; return 1; }
-    mv -f DCS_updater.exe DCS_updater_initial.exe
+    # $1 = updater to run (relative to the current folder, or a Windows path), $2 = terrains to uninstall, $3 = terrains to install
     echo "Installing/updating DCS World. This may take a while ..."
-    /usr/bin/xvfb-run -a sh -c 'wine DCS_updater_initial.exe --quiet update; [ -n "$1" ] && wine DCS_updater_initial.exe --quiet uninstall $1; [ -n "$2" ] && wine DCS_updater_initial.exe --quiet install $2; wineserver -w' _ "$2" "$3"
-    mv -f DCS_updater_initial.exe DCS_updater.exe
+    /usr/bin/xvfb-run -a sh -c 'wine "$0" --quiet update; [ -n "$1" ] && wine "$0" --quiet uninstall $1; [ -n "$2" ] && wine "$0" --quiet install $2; wineserver -w' "$1" "$2" "$3"
 }
 
 update() {
     local uninstall="${1:-}" install="${2:-}"
     init_prefix || return 1
-    mkdir -p "$INSTALL/bin"
+    [[ -f "$INSTALL/bin/DCS_updater.exe" ]] || { echo "ERROR: DCS_updater.exe is missing."; return 1; }
     if [[ $LOCAL -eq 0 ]]; then
-        run_updater "$INSTALL/bin" "$uninstall" "$install"
+        cd "$INSTALL/bin" || return 1
+        mv -f DCS_updater.exe DCS_updater_initial.exe
+        run_updater DCS_updater_initial.exe "$uninstall" "$install"
+        mv -f "$INSTALL/bin/DCS_updater_initial.exe" "$INSTALL/bin/DCS_updater.exe"
     else
-        # The updater runs from a copy of bin on the container's disk; every other top-level
-        # entry is a link into the instance, so downloads land in the instance.
-        local upd="$WORK/update/DCSWorld" e name
-        rm -rf "$WORK/update"
-        mkdir -p "$upd"
-        cp -a "$INSTALL/bin" "$upd/bin" || return 1
-        for name in $INSTALL_DIRS; do mkdir -p "$INSTALL/$name"; done
-        for e in "$INSTALL"/* "$INSTALL"/.[!.]*; do
-            [[ -e "$e" ]] || continue
-            name="${e##*/}"
-            [[ "$name" == "bin" ]] && continue
-            ln -s "$e" "$upd/$name"
-        done
-        run_updater "$upd/bin" "$uninstall" "$install"
-        # Move anything the updater created or replaced locally back into the instance.
-        for e in "$upd"/* "$upd"/.[!.]*; do
-            [[ -e "$e" || -L "$e" ]] || continue
-            name="${e##*/}"
-            [[ "$name" == "bin" || -L "$e" ]] && continue
-            rm -rf "${INSTALL:?}/$name"
-            cp -a "$e" "$INSTALL/$name" || return 1
-        done
-        rm -rf "$INSTALL/bin.new"
-        cp -a "$upd/bin" "$INSTALL/bin.new" || return 1
-        rm -rf "$INSTALL/bin" && mv "$INSTALL/bin.new" "$INSTALL/bin" || return 1
-        rm -rf "$WORK/update" "$RUNBASE"
-        # Remove empty folders created above that this DCS version doesn't use.
-        for name in $INSTALL_DIRS; do rmdir "$INSTALL/$name" 2>/dev/null; done
+        # The updater installs into the folder above its own. A copy of it on the container's
+        # disk is reached through a link inside the install, so it loads from the local disk
+        # while everything it downloads and moves stays in the instance.
+        local link="$INSTALL/.amp-updater" copy="$WORK/updater"
+        rm -rf "$copy" "$link"
+        mkdir -p "$copy"
+        cp -p "$INSTALL/bin/DCS_updater.exe" "$copy/DCS_updater_initial.exe" || return 1
+        ln -s "$copy" "$link" || { echo "ERROR: Could not create a link in the instance folder."; return 1; }
+        # Pass a Windows path through the link (not the resolved /tmp path), so the updater
+        # sees the install as its parent folder.
+        cd "$INSTALL" || return 1
+        local winexe
+        winexe="Z:$(printf '%s' "$link/DCS_updater_initial.exe" | tr '/' '\134')"
+        run_updater "$winexe" "$uninstall" "$install"
+        cd "$ROOT" || return 1
+        rm -f "$link"
+        rm -rf "$copy" "$RUNBASE"
     fi
     date +%s%N > "$INSTALL/$STAMP_NAME"
     [[ -f "$INSTALL/bin/DCS_server.exe" ]] || { echo "ERROR: The DCS install did not complete (DCS_server.exe is missing)."; return 1; }
