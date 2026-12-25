@@ -1,4 +1,4 @@
-Meta.DisplayName=Path of Titans
+Meta.DisplayName=Path of Titans [bot]
 Meta.Description=Path of Titans Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=11
 Meta.ReleaseNotes=New Server API settings (Enable Server API, Server API Key) to enable the built-in REST API on the game port + 1 (Reserved Port) and write the [AlderonServerAPI] section of Game.ini
 Meta.BreakingReleaseNotes=AMP now rewrites GameUserSettings.ini on every start. If you edited that file by hand (e.g. EnabledMods lines), copy its contents into the new Mods setting before starting the server
-Meta.AppConfigId=b7a9a499-80a5-4f04-b781-92c11f72ed9a
+Meta.AppConfigId=61d07c76-33d5-4594-b69c-c4a108447a07
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=True
 App.DisplayName=Path of Titans
