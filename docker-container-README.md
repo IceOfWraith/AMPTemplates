@@ -35,7 +35,7 @@ Changing `browsable_data` switches to a different folder. Move existing data bet
 
 ## Known limits
 
-- AMP's CPU and memory graphs show the Podman or Docker client, not the container.
+- AMP's own CPU and memory graphs show the Podman or Docker client. Use **Container CPU Percent** (share of the whole host) and **Container RAM MB** instead. They cover every process in the container, update about every 10 seconds, and keep their last value after a stop.
 - Memory and CPU limits are ignored by rootless Podman on hosts that still use cgroups v1.
 - The instance shows as ready as soon as the container starts.
 - The console is read-only.

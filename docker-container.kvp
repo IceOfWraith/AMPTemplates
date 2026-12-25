@@ -98,7 +98,8 @@ Console.UserJoinRegex=^$
 Console.UserLeaveRegex=^$
 Console.UserChatRegex=^$
 Console.UpdateAvailableRegex=^$
-Console.MetricsRegex=
+Console.MetricsRegex=^\[AMP stats\] cpu=(?<Container_CPU_Percent>\d+) ram=(?<Container_RAM_MB>\d+)$
+Console.HideFromConsoleRegex=^\[AMP stats\] .*$
 Console.SuppressLogAtStart=False
 Console.UserActions={}
 Limits.SleepMode=False
