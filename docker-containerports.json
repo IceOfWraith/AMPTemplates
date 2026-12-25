@@ -1,0 +1,23 @@
+[
+    {
+        "Protocol": "Both",
+        "Port": 8080,
+        "Ref": "AppPort",
+        "Name": "Application Port",
+        "Description": "Host port published to Container Port"
+    },
+    {
+        "Protocol": "Both",
+        "Port": 8081,
+        "Ref": "ExtraPort1",
+        "Name": "Extra Port 1",
+        "Description": "Host port published to Extra Container Port 1, if used"
+    },
+    {
+        "Protocol": "Both",
+        "Port": 8082,
+        "Ref": "ExtraPort2",
+        "Name": "Extra Port 2",
+        "Description": "Host port published to Extra Container Port 2, if used"
+    }
+]
