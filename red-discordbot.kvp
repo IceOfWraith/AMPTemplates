@@ -1,4 +1,4 @@
-Meta.DisplayName=Red-DiscordBot
+Meta.DisplayName=Red-DiscordBot [bot]
 Meta.Description=Red, a self-hosted modular Discord bot written in Python
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=793945bc-16aa-42d2-9147-3d754095a407
+Meta.AppConfigId=50448ab1-a491-4200-b86a-85a71d19ea68
 Meta.ImportableExtensions=[]
 App.DisplayName=Red-DiscordBot
 App.RootDir=./red-discordbot/
