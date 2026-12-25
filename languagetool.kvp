@@ -1,4 +1,4 @@
-Meta.DisplayName=LanguageTool Server
+Meta.DisplayName=LanguageTool Server [bot]
 Meta.Description=Self-hosted LanguageTool HTTP server for grammar, style and spell checking in over 20 languages
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=Java is now downloaded from Eclipse Temurin's GitHub releases, since the Adoptium API download no longer works
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=c89ecace-e22a-4635-a8d5-964132944058
+Meta.AppConfigId=b7fba6e9-be47-4d09-aa4d-bebfd29c38fb
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=LanguageTool Server
