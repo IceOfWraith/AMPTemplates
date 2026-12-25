@@ -7,6 +7,14 @@
         "SkipOnFailure": false
     },
     {
+        "UpdateStageName": "DIAG",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"#!/bin/bash\nR=\\\"{{$FullRootDir}}\\\"; P=\\\"${R}.wine\\\"; L=\\\"/tmp/fs25-$(printf %s \\\"$P\\\" | md5sum | cut -c1-12)\\\"\necho \\\"DIAG uname: $(uname -r) | wine: $(/usr/bin/wine --version 2>&1) | fs root: $(stat -f -c %T \\\"$R\\\") | fs tmp: $(stat -f -c %T /tmp) | L: $L fs $(stat -f -c %T \\\"$L\\\" 2>&1)\\\"\necho \\\"DIAG mmap_min_addr: $(cat /proc/sys/vm/mmap_min_addr) | cpu: $(grep -m1 'model name' /proc/cpuinfo) | flags avx2: $(grep -c avx2 /proc/cpuinfo)\\\"\nU=\\\"${R}work/fs25_unpack\\\"; S=\\\"$(ls \\\"$U\\\" | grep -i '^setup.exe$')\\\"\necho \\\"DIAG share md5: $(md5sum < \\\"$U/$S\\\")\\\"\nT=\\\"$(mktemp -d \\\"$L/diag.XXXX\\\")\\\"; cp \\\"$U/$S\\\" \\\"$T/setup.exe\\\"; echo \\\"DIAG local md5: $(md5sum < \\\"$T/setup.exe\\\")\\\"\ncat \\\"$U/$S\\\" > \\\"$T/setup2.exe\\\"; echo \\\"DIAG cat md5: $(md5sum < \\\"$T/setup2.exe\\\")\\\"\nls -la \\\"$L\\\" \\\"$L/wine\\\" 2>&1 | head -20\nexport WINEPREFIX=\\\"$L/wine\\\" WINEARCH=win64\nXvfb :97 -screen 0 1024x768x24 >/dev/null 2>&1 & XP=$!; export DISPLAY=:97; sleep 2\ncd \\\"$T\\\"; WINEDEBUG=+module,+loaddll,+seh timeout 60 /usr/bin/wine \\\"$T/setup.exe\\\" /VERYSILENT /SUPPRESSMSGBOXES /DIR=Z:\\tmp\\fs25diag > \\\"$T/out.log\\\" 2>&1; echo \\\"DIAG rc=$?\\\"\ngrep -v \\\"^0024:trace:seh:dispatch_exception\\b\\\" \\\"$T/out.log\\\" | grep -iE \\\"fault|err|setup|warn:module|exception|loaddll.*setup|tmp\\\" | head -60\necho \\\"DIAG tail:\\\"; tail -25 \\\"$T/out.log\\\"\nkill $XP; /usr/bin/wineserver -k; rm -rf \\\"$T\\\"\nexit 1\n\"",
+        "SkipOnFailure": false
+    },
+    {
         "UpdateStageName": "Initialise Wine",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "Executable",
