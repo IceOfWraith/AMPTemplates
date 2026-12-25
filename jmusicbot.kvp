@@ -1,4 +1,4 @@
-Meta.DisplayName=JMusicBot
+Meta.DisplayName=JMusicBot [bot]
 Meta.Description=Self-hosted Discord music bot
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -20,7 +20,7 @@ Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
-Meta.AppConfigId=ba891d67-c290-4bd1-83e5-d746c2bbe4e7
+Meta.AppConfigId=1ceaed46-0290-4b59-8920-a3ab00a887a7
 App.DisplayName=JMusicBot
 App.RootDir=./jmusicbot/
 App.BaseDirectory=./jmusicbot/

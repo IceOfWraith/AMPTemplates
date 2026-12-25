@@ -31,7 +31,7 @@
         "UpdateStageName": "Config Template Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/jmusicbot-config.txt",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/ffebd3864a95e7b4d6809c9b919f27ed3c0a12dd/jmusicbot-config.txt",
         "UpdateSourceArgs": "AMP_config.txt",
         "UpdateSourceTarget": "{{$FullBaseDir}}",
         "OverwriteExistingFiles": true,
