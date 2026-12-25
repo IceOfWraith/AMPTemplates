@@ -1,4 +1,4 @@
-Meta.DisplayName=HogWarp (Hogwarts Legacy)
+Meta.DisplayName=HogWarp (Hogwarts Legacy) [bot]
 Meta.Description=Dedicated server for HogWarp, the Hogwarts Legacy multiplayer mod. Needs the HogWarp release zip from Nexus Mods uploaded to the instance's upload folder, and a server API key from the HogWarp control panel
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unsupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=True
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release (Linux via Wine)
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=43ef8c2b-4f57-4490-871a-f694ab3e7e83
+Meta.AppConfigId=9cc6732c-43c6-43a7-b97b-11b80d74d7b5
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=HogWarp (Hogwarts Legacy)
