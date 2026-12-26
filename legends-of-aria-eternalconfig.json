@@ -239,18 +239,19 @@
         "EnumValues": {}
     },
     {
-        "DisplayName": "Auto Restart",
+        "DisplayName": "Auto Restart Interval",
         "Category": "Legends of Aria:stadia_controller",
         "Subcategory": "Saves and Restarts:save:3",
-        "Description": "How often the server restarts itself: a number of minutes, or a daily UTC time as HH:mm. 0 disables it",
-        "Keywords": "restart,schedule,AutoRestart",
+        "Description": "How often the server restarts itself, with in-game warnings during the last 5 minutes. 0 disables it",
+        "Keywords": "restart,schedule,interval,AutoRestart",
         "FieldName": "AutoRestart",
-        "InputType": "text",
+        "InputType": "number",
+        "MinValue": "0",
         "IsFlagArgument": false,
         "ParamFieldName": "/ClusterConfig/AutoRestart",
         "IncludeInCommandLine": false,
         "DefaultValue": "0",
-        "Placeholder": "0",
+        "Suffix": "minutes",
         "EnumValues": {}
     },
     {
