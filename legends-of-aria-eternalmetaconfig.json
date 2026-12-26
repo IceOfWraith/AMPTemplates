@@ -1,7 +1,0 @@
-[
-    {
-        "ConfigFile": "Server/ClusterConfig.xml",
-        "AutoMap": true,
-        "ConfigType": "xml"
-    }
-]
