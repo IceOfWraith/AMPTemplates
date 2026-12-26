@@ -65,7 +65,7 @@
         "UpdateStageName": "ClusterConfig.xml Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/legends-of-aria-eternalclusterconfig.xml",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/ef681a67709bce47c85ced2792dee8c247bf2264/legends-of-aria-eternalclusterconfig.xml",
         "UpdateSourceArgs": "ClusterConfig.xml",
         "UpdateSourceTarget": "{{$FullRootDir}}Server",
         "OverwriteExistingFiles": false,
