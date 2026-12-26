@@ -307,7 +307,7 @@
         "DisplayName": "Game Files",
         "Category": "Moon Sweepers:stadia_controller",
         "Subcategory": "Installation:download:5",
-        "Description": "Where the game comes from. SteamCMD needs a Steam login that owns Moon Sweepers (set it in the instance's Steam settings). With Upload, put a copy of your own game folder (MoonSweepers.exe, GameAssembly.dll ...) into moon-sweepers/5335510 before updating.",
+        "Description": "Where the game comes from. SteamCMD needs a Steam login that owns Moon Sweepers (set it in the instance's Steam settings). With Upload, put the contents of your own game folder (MoonSweepers.exe, GameAssembly.dll ...) in the top folder of the file manager before updating.",
         "Keywords": "steam,upload,game",
         "FieldName": "GameSource",
         "InputType": "enum",
