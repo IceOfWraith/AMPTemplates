@@ -1,4 +1,4 @@
-Meta.DisplayName=Moon Sweepers
+Meta.DisplayName=Moon Sweepers [bot]
 Meta.Description=Moon Sweepers dedicated server, using the community moon-ds server kit to run the game headless with BepInEx. Needs your own copy of the game and the Moon Sweepers BepInEx Patcher from Nexus Mods.
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=5171a262-d7ce-4107-8a30-fd1261f2e22d
+Meta.AppConfigId=36134a0d-d2e3-4bd5-9426-ad362c5d052c
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Moon Sweepers
