@@ -1,4 +1,4 @@
-Meta.DisplayName=ExoGrid Industry
+Meta.DisplayName=ExoGrid Industry [bot]
 Meta.Description=ExoGrid Industry Dedicated Server (round Earth-size voxel planets, ships, factories)
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=0f8fe50e-0a5b-4d73-bdcc-ad3adc3ce541
+Meta.AppConfigId=4a1befd4-aa11-46ff-9b37-be9bd089a8d7
 Meta.AppIsMultiIPAware=True
 App.DisplayName=ExoGrid Industry
 App.RootDir=./exogrid/
