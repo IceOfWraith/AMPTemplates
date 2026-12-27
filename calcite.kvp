@@ -1,4 +1,4 @@
-Meta.DisplayName=Calcite [bot]
+Meta.DisplayName=Calcite
 Meta.Description=Minecraft: Java Edition server written from scratch in Calx. Vanilla-compatible worlds, players and commands, multithreaded, with a plugin system. Single native binary - no Java required. Not an official Minecraft product.
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release: stable/nightly/Legacy-CPU download channels, EULA gate, console-style=vanilla seeding (Calcite 1.0.0 floods redirected stdout in auto mode), namespaced World Type options (Calcite 26.4.1 level-type IDs), server.properties and calcite.properties settings. Tested against Calcite v1.0.0 (Minecraft 26.4.1) on Ubuntu Linux with AMP 2.8.0.12 (update, start, Ready state, player join); Windows archive layout verified by manual run.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=8a8b9c1a-d186-4e15-9117-8fda5cc0e081
+Meta.AppConfigId=5e95bbc6-76a3-4686-999b-95d465b27130
 Meta.ImportableExtensions=[]
 App.DisplayName=Calcite
 App.RootDir=./Calcite/

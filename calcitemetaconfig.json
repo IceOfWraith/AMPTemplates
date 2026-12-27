@@ -37,7 +37,8 @@
                     "heartbeat": "heartbeat",
                     "parallel-regions": "parallel-regions",
                     "login-throttle": "login-throttle",
-                    "pending-connections-per-address": "pending-connections-per-address"
+                    "pending-connections-per-address": "pending-connections-per-address",
+                    "console-style": "vanilla"
                 }
             }
         ]
