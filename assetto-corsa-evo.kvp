@@ -1,4 +1,4 @@
-Meta.DisplayName=Assetto Corsa EVO
+Meta.DisplayName=Assetto Corsa EVO [bot]
 Meta.Description=Assetto Corsa EVO Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=Listed the layouts for each track; added a date to the default session times, which only new instances get: on an existing instance, delete seasondefinition.json and run Update to regenerate it
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=eb656e59-2e8f-44ed-9857-677eda663c7d
+Meta.AppConfigId=a10c9b26-713e-4b2f-a6ac-7b0457b9d275
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Assetto Corsa EVO
