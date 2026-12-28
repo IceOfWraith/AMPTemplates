@@ -1,4 +1,4 @@
-Meta.DisplayName=Fistful of Frags
+Meta.DisplayName=Fistful of Frags [bot]
 Meta.Description=Fistful of Frags Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Emulated
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=8ad0565c-2fb9-4303-b43d-479c0b915030
+Meta.AppConfigId=ebe86a42-47e7-4e00-9324-ed2b6c0b1ed1
 Meta.ConfigVersion=4
 Meta.ReleaseNotes=Runs on aarch64 hosts under box64 emulation using the 64-bit server, with the x86-64 steamclient.so from the Steamworks SDK.
 Meta.BreakingReleaseNotes=
