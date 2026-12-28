@@ -1,4 +1,4 @@
-Meta.DisplayName=Farming Simulator 25
+Meta.DisplayName=Farming Simulator 25 [bot]
 Meta.Description=Farming Simulator 25 Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Emulated
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=True
 Meta.ConfigVersion=6
 Meta.ReleaseNotes=Tested on aarch64 hosts under box64 emulation.
 Meta.BreakingReleaseNotes=Linux now uses Wine instead of Proton GE. Existing container instances: change the image to cubecoders/ampbase:wine-stable. Native hosts: install Wine. Until then the old Proton GE install keeps working but is no longer updated. Savegames and activation are kept in the instance.
-Meta.AppConfigId=0245cfc5-5fb5-4919-9cb8-c51cccbe31ae
+Meta.AppConfigId=97cd4d4c-e134-41ce-a492-eb11ea69c4f9
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Farming Simulator 25
