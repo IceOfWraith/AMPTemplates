@@ -27,7 +27,7 @@
     "UpdateStageName": "Default Config Download",
     "UpdateSourcePlatform": "All",
     "UpdateSource": "FetchURL",
-    "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/7599eed7b07fc4eeb8cfa6dcabb5cd62d8e1c016/open77server.jsonc",
+    "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/open77server.jsonc",
     "UpdateSourceTarget": "{{$FullBaseDir}}",
     "UpdateSourceArgs": "server.jsonc",
     "OverwriteExistingFiles": false,
@@ -48,7 +48,7 @@
     "UpdateSourcePlatform": "Windows",
     "UpdateSource": "Executable",
     "UpdateSourceData": "powershell.exe",
-    "UpdateSourceArgs": "-NoProfile -Command \"Set-Location -Path '{{$FullBaseDir}}'; $b = [int](Get-Content -Raw 'latest.json' | ConvertFrom-Json).gameBuild; if ($b -gt 0) { $c = [IO.File]::ReadAllText('server.jsonc'); $c = $c -replace '(\\\"expectedGameBuild\\\"\\s*:\\s*)\\d+', ('${1}' + $b); [IO.File]::WriteAllText('server.jsonc', $c) }\"",
+    "UpdateSourceArgs": "-NoProfile -Command \"Set-Location -Path '{{$FullBaseDir}}'; $b = [int](Get-Content -Raw 'latest.json' | ConvertFrom-Json).gameBuild; if ($b -gt 0) { $c = [IO.File]::ReadAllText((Join-Path (Get-Location) 'server.jsonc')); $c = $c -replace '(\\\"expectedGameBuild\\\"\\s*:\\s*)\\d+', ('${1}' + $b); [IO.File]::WriteAllText((Join-Path (Get-Location) 'server.jsonc'), $c) }\"",
     "SkipOnFailure": false
   },
   {
