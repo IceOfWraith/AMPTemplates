@@ -19,7 +19,7 @@
   "simulation": {
     "tickRate": 30,
     "snapshotRate": 20,
-    "expectedGameBuild": 25000,
+    "expectedGameBuild": 24000,
     "helloTimeoutSeconds": 10
   },
   "resources": {
