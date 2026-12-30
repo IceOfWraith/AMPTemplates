@@ -27,7 +27,7 @@
     "UpdateStageName": "Default Config Download",
     "UpdateSourcePlatform": "All",
     "UpdateSource": "FetchURL",
-    "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/f0d25b77a0cc315ff9e00f3270ecb04a9612c765/open77server.jsonc",
+    "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/open77server.jsonc",
     "UpdateSourceTarget": "{{$FullBaseDir}}",
     "UpdateSourceArgs": "server.jsonc",
     "OverwriteExistingFiles": false,

@@ -170,23 +170,6 @@
     "EnumValues": {}
   },
   {
-    "DisplayName": "Master Server Enrollment",
-    "Category": "OPEN//77:location_city",
-    "Subcategory": "Server:dns:1",
-    "Description": "If enabled, the server enrolls with the OPEN//77 master server so it can be listed and players can find it. Needs the license key. Turn it off only for a private server with no key",
-    "Keywords": "master,enroll,listing,license,masterServer.enabled",
-    "FieldName": "MasterServerEnabled",
-    "InputType": "checkbox",
-    "IsFlagArgument": false,
-    "ParamFieldName": "MasterServerEnabled",
-    "IncludeInCommandLine": false,
-    "DefaultValue": "true",
-    "EnumValues": {
-      "False": "false",
-      "True": "true"
-    }
-  },
-  {
     "DisplayName": "Publish Player List",
     "Category": "OPEN//77:location_city",
     "Subcategory": "Server:dns:1",
@@ -239,6 +222,21 @@
       "warn": "Warning",
       "error": "Error"
     }
+  },
+  {
+    "DisplayName": "Additional Arguments",
+    "Category": "OPEN//77:location_city",
+    "Subcategory": "Server:dns:1",
+    "Description": "Sets extra command-line arguments. Any server.jsonc field can be overridden as --section.field value, e.g. --voice.quality high",
+    "Keywords": "custom,arguments,args,set,override",
+    "FieldName": "CustomArgs",
+    "InputType": "text",
+    "IsFlagArgument": false,
+    "ParamFieldName": "CustomArgs",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "",
+    "Placeholder": "--voice.quality high",
+    "EnumValues": {}
   },
   {
     "DisplayName": "Public IP Selection Mode",
