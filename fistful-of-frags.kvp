@@ -1,4 +1,4 @@
-Meta.DisplayName=Fistful of Frags [bot]
+Meta.DisplayName=Fistful of Frags
 Meta.Description=Fistful of Frags Dedicated Server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Emulated
@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
-Meta.AppConfigId=61cadc7c-77a2-427c-b4ba-474664efc4cf
+Meta.AppConfigId=8ad0565c-2fb9-4303-b43d-479c0b915030
 Meta.ConfigVersion=5
 Meta.ReleaseNotes=Updated Windows and Linux to use the 64-bit dedicated server executables, install the Steam client library on all Linux architectures, and use log/RCON for console handling.
 Meta.BreakingReleaseNotes=
