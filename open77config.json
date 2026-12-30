@@ -170,6 +170,23 @@
     "EnumValues": {}
   },
   {
+    "DisplayName": "Master Server Enrollment",
+    "Category": "OPEN//77:location_city",
+    "Subcategory": "Server:dns:1",
+    "Description": "If enabled, the server enrolls with the OPEN//77 master server so it can be listed and players can find it. Needs the license key. Turn it off only for a private server with no key",
+    "Keywords": "master,enroll,listing,license,masterServer.enabled",
+    "FieldName": "MasterServerEnabled",
+    "InputType": "checkbox",
+    "IsFlagArgument": false,
+    "ParamFieldName": "MasterServerEnabled",
+    "IncludeInCommandLine": false,
+    "DefaultValue": "true",
+    "EnumValues": {
+      "False": "false",
+      "True": "true"
+    }
+  },
+  {
     "DisplayName": "Publish Player List",
     "Category": "OPEN//77:location_city",
     "Subcategory": "Server:dns:1",
