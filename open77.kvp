@@ -1,4 +1,4 @@
-Meta.DisplayName=OPEN//77 (Cyberpunk 2077)
+Meta.DisplayName=OPEN//77 (Cyberpunk 2077) [bot]
 Meta.Description=Dedicated server for OPEN//77, the community multiplayer platform for Cyberpunk 2077. Needs a free license key from your OPEN//77 account to be listed
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unsupported
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=cc836bc5-0b89-498d-bdc2-aa809ef14942
+Meta.AppConfigId=660178fc-9a35-4a9b-8ece-d4a257cac5c9
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=OPEN//77 (Cyberpunk 2077)
