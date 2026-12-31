@@ -1,4 +1,4 @@
-Meta.DisplayName=Deno App Runner
+Meta.DisplayName=Deno App Runner [bot]
 Meta.Description=Deno App Runner
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=3
 Meta.ReleaseNotes=Linux updates read GitHub release data with jq, so they work whether GitHub returns it on one line or several
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=948fa5ab-5a0a-427f-ab4d-9edbd2269ae5
+Meta.AppConfigId=6c6e0d84-cb10-4e14-aed9-b3840a543e86
 Meta.ImportableExtensions=[]
 App.DisplayName=Deno App Runner
 App.RootDir=./deno-server/

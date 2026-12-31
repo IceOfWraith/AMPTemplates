@@ -1,4 +1,4 @@
-Meta.DisplayName=Vintage Story 1.18.8+
+Meta.DisplayName=Vintage Story 1.18.8+ [bot]
 Meta.Description=Vintage Story Dedicated Server, from v1.18.8+. Optionally runs Stratum, a server-side performance fork
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -19,7 +19,7 @@ Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=False
 Meta.ConfigVersion=19
 Meta.ReleaseNotes=Linux updates read GitHub release data with jq, so they work whether GitHub returns it on one line or several
-Meta.AppConfigId=161f1dcd-f9c5-47d8-b191-f9dceecd4fc6
+Meta.AppConfigId=43b80f02-b74f-4101-8148-17e1a99742ab
 App.DisplayName=Vintage Story
 App.RootDir=./vintage-story/
 App.BaseDirectory=./vintage-story/
