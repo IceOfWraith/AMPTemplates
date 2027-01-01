@@ -25,7 +25,7 @@
         "UpdateStageName": "Download AMP Settings Template",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "FetchURL",
-        "UpdateSourceData": "https://cdn-repo.c7rs.com/AMPTemplates/solarsim-civsettings.yml",
+        "UpdateSourceData": "https://raw.githubusercontent.com/IceOfWraith/AMPTemplates/50fd08b8239ef0be8ef60a94e7b4a989700bb7ca/solarsim-civsettings.yml",
         "UpdateSourceArgs": "AMP_settings.yml",
         "UpdateSourceTarget": "{{$FullRootDir}}",
         "OverwriteExistingFiles": true,
