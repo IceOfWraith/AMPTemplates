@@ -1,4 +1,4 @@
-Meta.DisplayName=SolarSim Civ
+Meta.DisplayName=SolarSim Civ [bot]
 Meta.Description=Launch probes along real orbital paths, settle worlds, and grow a civilization across a procedurally generated galaxy.
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Unknown
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=10
 Meta.ReleaseNotes=Initial release
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=a13b39d4-829c-4f2b-946e-1d64f2714c83
+Meta.AppConfigId=057395ad-d9d5-4898-be71-a67afc657ed2
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=SolarSim Civ
