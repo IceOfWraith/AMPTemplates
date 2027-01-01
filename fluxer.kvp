@@ -1,4 +1,4 @@
-Meta.DisplayName=Fluxer
+Meta.DisplayName=Fluxer [bot]
 Meta.Description=Fluxer self-hosted text, voice and video chat server
 Meta.OS=Windows, Linux
 Meta.AarchSupport=Native
@@ -24,7 +24,7 @@ Meta.NoCommercialUsage=False
 Meta.ConfigVersion=1
 Meta.ReleaseNotes=Initial release.
 Meta.BreakingReleaseNotes=
-Meta.AppConfigId=2add002d-aa1a-4817-9e89-1a3a8c77b060
+Meta.AppConfigId=744a22d6-b307-4882-9e66-e48b0dc33bb8
 Meta.ImportableExtensions=[]
 App.DisplayName=Fluxer
 App.RootDir=./fluxer/
