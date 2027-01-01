@@ -472,14 +472,13 @@
     "DisplayName": "Public Port",
     "Category": "Fluxer:forum",
     "Subcategory": "Edge and HTTPS:https:6",
-    "Description": "The port people use in Fluxer's address. Set it when it differs from 443, for example when the HTTPS port is changed and people connect to it directly.",
+    "Description": "The port people use in Fluxer's address. When empty, the HTTPS Port is used. Set it when people connect on another port, for example 443 forwarded by a router or a reverse proxy to this server's HTTPS Port.",
     "Keywords": "public,port",
     "FieldName": "FLUXER_PUBLIC_PORT",
     "InputType": "text",
     "ParamFieldName": "FLUXER_PUBLIC_PORT",
     "IncludeInCommandLine": false,
     "DefaultValue": "",
-    "Placeholder": "443",
     "EnumValues": {}
   },
   {
