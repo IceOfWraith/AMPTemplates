@@ -530,5 +530,33 @@
         "IncludeInCommandLine": false,
         "DefaultValue": "",
         "EnumValues": {}
+    },
+    {
+        "DisplayName": "Game Port",
+        "Category": "SolarSim Civ:settings",
+        "Subcategory": "Server:server:1",
+        "Description": "Follows the AMP-assigned Main Game Port",
+        "Keywords": "port,game",
+        "FieldName": "server_port",
+        "InputType": "text",
+        "ParamFieldName": "server_port",
+        "IncludeInCommandLine": false,
+        "DefaultValue": "{{$MainGamePort}}",
+        "EnumValues": {},
+        "Hidden": true
+    },
+    {
+        "DisplayName": "Galaxy Map Port",
+        "Category": "SolarSim Civ:settings",
+        "Subcategory": "Galaxy Map:map:4",
+        "Description": "Follows the AMP-assigned Galaxy Map Port",
+        "Keywords": "port,map",
+        "FieldName": "map_port",
+        "InputType": "text",
+        "ParamFieldName": "map_port",
+        "IncludeInCommandLine": false,
+        "DefaultValue": "{{$GalaxyMapPort}}",
+        "EnumValues": {},
+        "Hidden": true
     }
 ]
