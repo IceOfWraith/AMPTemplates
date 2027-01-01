@@ -1,9 +1,0 @@
-[
-  {
-    "ConfigFile": "settings.yml",
-    "ConfigType": "template",
-    "ConfigFileTemplate": "solarsim-civ/AMP_settings.yml",
-    "AutoMap": true,
-    "Importable": false
-  }
-]
